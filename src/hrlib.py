@@ -1,4 +1,4 @@
-"""Shared loading, typing and HR-metric helpers used by all three analyses."""
+"""Shared loading, typing and HR-metric helpers used by all the analyses."""
 
 from __future__ import annotations
 

@@ -42,6 +42,7 @@ equal-value pay ranges and the workforce cost model in this portfolio.
 | **SLA attainment is 76.4% against a 90% target**, and it collapses to 53% in January — the correlation between monthly volume and attainment is **r = −0.91**. | Cases that miss SLA **and** get reopened average **2.27 CSAT** against **4.69** for a clean resolution — and those reopened cases predict resignations nine months later. |
 | **Tested on quarters it never saw, the attrition model keeps an AUC of 0.75** (0.72-0.79), and its top 10% of scores catches **38%** of the next quarter's resignations. | Counting the same eight warning signs gets **0.72**; the generator's own truth, latent traits included, gets **0.80**. The model closes **84%** of the gap between chance and that ceiling. |
 | **The fairness audit finds the model's real flaw:** it over-reads Germany, **3.6%** predicted against **2.2%** resigning, **2.9** standard errors out, because country is not an input. | Of flagged people, **88%** stay. The [model card](docs/model_card.md) answers, as the provider, the 14 questions the [AI Act register](https://github.com/D0M3N1C0X/ai-act-hr-readiness-kit) asks of this high-risk system. |
+| **A retention programme that worked can look like it barely did.** On a simulated panel with a planted 25% cut, comparing enrolled teams with the others afterwards gives **−7%**, and **+11%** on average over 200 organisations: managers enrolled the teams losing most. | **The difference in differences recovers −25%** (90% interval −41% to −6%); a placebo dated before the programme finds nothing, and the [event study](reports/findings.md#4-did-the-retention-programme-work) shows when the same method would be fooled. |
 
 ![Voluntary turnover by department](reports/figures/01_turnover_by_department.svg)
 
@@ -104,7 +105,7 @@ excel-twin recalc deliverables/people_analytics.xlsx build/ && excel-twin check 
 python3 src/run_all.py
 ```
 
-That regenerates the data, rebuilds the SQLite warehouse, runs the three analyses and the
+That regenerates the data, rebuilds the SQLite warehouse, runs the four analyses and the
 out-of-time test, the fairness audit and the survival analysis, writes 18 charts and assembles [`reports/findings.md`](reports/findings.md) plus a self-contained
 [`reports/findings.html`](reports/findings.html) with every chart inlined. It takes a few
 seconds and needs **no packages installed** — Python 3.10 or newer and nothing else.
@@ -140,6 +141,7 @@ run the tests, also with no packages installed: the second checks the browser to
 │   ├── analysis_validation.py    module 1b: the attrition model on quarters it never saw
 │   ├── analysis_fairness.py      module 1c: who the model reads right and who it does not
 │   ├── analysis_survival.py      module 1d: how long people stay, on tenure time
+│   ├── analysis_programme.py     module 4: did a retention programme work? four answers against a planted truth
 │   ├── build_model_card.py       docs/model_card.md, from the same numbers
 │   ├── tool_reference.py         the browser tool's calculations, and the cases it is checked on
 │   ├── build_report_html.py      findings.md -> one self-contained HTML file
@@ -149,7 +151,7 @@ run the tests, also with no packages installed: the second checks the browser to
 └── reports/
     ├── findings.md               the written report
     ├── findings.html             the same report as one shareable file
-    └── figures/                  18 SVG charts
+    └── figures/                  19 SVG charts
 docs/
     └── model_card.md             instructions for use, in the AI Act register's order
 web/                              the retention check: index.html, app.js, engine.js, shared design
@@ -160,7 +162,7 @@ deliverables/people_analytics.xlsx  121 figures as formulas, reconciled with Pyt
 
 ---
 
-## The three modules
+## The four modules
 
 ### 1. Attrition & retention
 
@@ -245,6 +247,18 @@ and CSAT, ending in three costed recommendations.
 
 Capacity is flat, demand is not. The desk misses its promise precisely in the months when the
 questions are about pay, tax and contracts.
+
+### 4. Did the retention programme work?
+
+The question every programme meets a year later, asked of a panel where the answer is known: the organisation's
+own teams, resignations simulated for two years with a planted 25% cut from a coaching programme that managers
+opted their teams into, while the market raised resignations for everyone. After-only comparisons, before-and-after
+and difference in differences, each with a bootstrap interval over teams; a placebo and an event study to check the
+comparison; and 200 organisations drawn the same way, to show which methods are wrong by design and which only
+unlucky. The lesson for a real programme: plan the comparison before the start, ideally a staggered rollout drawn
+at random.
+
+![Event study](reports/figures/programme_event_study.svg)
 
 ---
 

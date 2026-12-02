@@ -5,7 +5,7 @@ Run the whole pipeline with one command:
 
     1. regenerate the synthetic datasets      -> data/*.csv
     2. rebuild the SQLite warehouse           -> data/hr.db
-    3. run the three analyses                 -> reports/figures/*.svg
+    3. run the four analyses                  -> reports/figures/*.svg
     4. assemble the findings report           -> reports/findings.md + .html
 
 Output is deterministic: same seed, same numbers, same charts, every time.
@@ -21,6 +21,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import analysis_attrition
 import analysis_fairness
 import analysis_pay_gap
+import analysis_programme
 import analysis_service_desk
 import analysis_survival
 import analysis_validation
@@ -34,6 +35,16 @@ from hrlib import ROOT, SNAPSHOT, WINDOW_START
 REPORT = ROOT / "reports" / "findings.md"
 SITE = "https://d0m3n1c0x.github.io/hr-people-analytics"
 REPO = "https://github.com/D0M3N1C0X/hr-people-analytics"
+
+
+def _prog_true() -> str:
+    return f"{abs(analysis_programme.TRUE_EFFECT):.0%} fewer resignations"
+
+
+def _prog_did() -> str:
+    r = analysis_programme.evaluate("lasting")
+    lo, hi = r["ci"]["did"]
+    return f"{r['point']['did']:+.0%} (90% interval {lo:+.0%} to {hi:+.0%})".replace("-", "−")
 
 
 def summary() -> str:
@@ -61,6 +72,9 @@ def summary() -> str:
         f"**{adjusted:.1f}%** like for like: most of it is who holds the senior jobs.",
         f"- **Does HR service work?** **{sla:.1%}** of cases meet their SLA against a 90% target, and it breaks at "
         "the January peak.",
+        f"- **Did the retention programme work?** On a panel with the answer planted ({_prog_true()}), only the "
+        f"difference in differences finds it: **{_prog_did()}**. Comparing enrolled teams with the others after "
+        "the programme points the wrong way, because managers enrolled the teams losing most people.",
         "",
         f"[Try it on your own file]({SITE}/tool/) · [Model card]({REPO}/blob/main/docs/model_card.md) · "
         f"[The workbook]({REPO}/blob/main/deliverables/people_analytics.xlsx) · [The code]({REPO})",
@@ -111,6 +125,8 @@ the latent trait the published data leaves out. One limit is specific to synthet
 engagement and rating are single values per person, so in the test they are as current as they would be
 in a well-kept HRIS. In real data each must be taken as it stood on the scoring date.
 
+**The programme evaluation** runs on a separate simulated panel: the organisation's teams and departmental turnover, resignations drawn afresh for two years with a planted effect, so each method's error can be measured against the truth. Intervals are percentiles of 2,000 bootstrap resamples of teams within each group; the difference in differences is a ratio of rate ratios, so it reads as a relative change in resignations. The 200 organisations of the robustness table use the same design with different seeds.
+
 **The fairness audit** breaks the two unseen quarters down by sex, age band, country and working time.
 For each group it compares predicted and observed resignations (with the gap in standard errors, from
 the sum of p(1 - p) over the group), the AUC inside the group, and at one company-wide cut, the top 10%
@@ -157,7 +173,8 @@ def main() -> None:
                          ("fairness audit", analysis_fairness),
                          ("survival on tenure time", analysis_survival),
                          ("pay equity", analysis_pay_gap),
-                         ("service desk", analysis_service_desk)):
+                         ("service desk", analysis_service_desk),
+                         ("retention programme", analysis_programme)):
         sections.append(module.run())
         print(f"     - {name}")
 
