@@ -1,0 +1,2857 @@
+team,country,department,level,month,label,headcount,enrolled,exits
+DE-Customer Service-L1,DE,Customer Service,L1,1,Jul 24,53,0,0
+DE-Customer Service-L1,DE,Customer Service,L1,2,Aug 24,53,0,1
+DE-Customer Service-L1,DE,Customer Service,L1,3,Sep 24,53,0,0
+DE-Customer Service-L1,DE,Customer Service,L1,4,Oct 24,53,0,1
+DE-Customer Service-L1,DE,Customer Service,L1,5,Nov 24,53,0,0
+DE-Customer Service-L1,DE,Customer Service,L1,6,Dec 24,53,0,1
+DE-Customer Service-L1,DE,Customer Service,L1,7,Jan 25,53,0,0
+DE-Customer Service-L1,DE,Customer Service,L1,8,Feb 25,53,0,0
+DE-Customer Service-L1,DE,Customer Service,L1,9,Mar 25,53,0,3
+DE-Customer Service-L1,DE,Customer Service,L1,10,Apr 25,53,0,1
+DE-Customer Service-L1,DE,Customer Service,L1,11,May 25,53,0,2
+DE-Customer Service-L1,DE,Customer Service,L1,12,Jun 25,53,0,1
+DE-Customer Service-L1,DE,Customer Service,L1,13,Jul 25,53,0,1
+DE-Customer Service-L1,DE,Customer Service,L1,14,Aug 25,53,0,1
+DE-Customer Service-L1,DE,Customer Service,L1,15,Sep 25,53,0,2
+DE-Customer Service-L1,DE,Customer Service,L1,16,Oct 25,53,0,0
+DE-Customer Service-L1,DE,Customer Service,L1,17,Nov 25,53,0,1
+DE-Customer Service-L1,DE,Customer Service,L1,18,Dec 25,53,0,1
+DE-Customer Service-L1,DE,Customer Service,L1,19,Jan 26,53,0,1
+DE-Customer Service-L1,DE,Customer Service,L1,20,Feb 26,53,0,0
+DE-Customer Service-L1,DE,Customer Service,L1,21,Mar 26,53,0,1
+DE-Customer Service-L1,DE,Customer Service,L1,22,Apr 26,53,0,0
+DE-Customer Service-L1,DE,Customer Service,L1,23,May 26,53,0,0
+DE-Customer Service-L1,DE,Customer Service,L1,24,Jun 26,53,0,0
+DE-Customer Service-L2,DE,Customer Service,L2,1,Jul 24,62,0,0
+DE-Customer Service-L2,DE,Customer Service,L2,2,Aug 24,62,0,1
+DE-Customer Service-L2,DE,Customer Service,L2,3,Sep 24,62,0,1
+DE-Customer Service-L2,DE,Customer Service,L2,4,Oct 24,62,0,0
+DE-Customer Service-L2,DE,Customer Service,L2,5,Nov 24,62,0,0
+DE-Customer Service-L2,DE,Customer Service,L2,6,Dec 24,62,0,0
+DE-Customer Service-L2,DE,Customer Service,L2,7,Jan 25,62,0,0
+DE-Customer Service-L2,DE,Customer Service,L2,8,Feb 25,62,0,0
+DE-Customer Service-L2,DE,Customer Service,L2,9,Mar 25,62,0,1
+DE-Customer Service-L2,DE,Customer Service,L2,10,Apr 25,62,0,1
+DE-Customer Service-L2,DE,Customer Service,L2,11,May 25,62,0,1
+DE-Customer Service-L2,DE,Customer Service,L2,12,Jun 25,62,0,0
+DE-Customer Service-L2,DE,Customer Service,L2,13,Jul 25,62,0,3
+DE-Customer Service-L2,DE,Customer Service,L2,14,Aug 25,62,0,2
+DE-Customer Service-L2,DE,Customer Service,L2,15,Sep 25,62,0,0
+DE-Customer Service-L2,DE,Customer Service,L2,16,Oct 25,62,0,1
+DE-Customer Service-L2,DE,Customer Service,L2,17,Nov 25,62,0,1
+DE-Customer Service-L2,DE,Customer Service,L2,18,Dec 25,62,0,1
+DE-Customer Service-L2,DE,Customer Service,L2,19,Jan 26,62,0,0
+DE-Customer Service-L2,DE,Customer Service,L2,20,Feb 26,62,0,3
+DE-Customer Service-L2,DE,Customer Service,L2,21,Mar 26,62,0,2
+DE-Customer Service-L2,DE,Customer Service,L2,22,Apr 26,62,0,1
+DE-Customer Service-L2,DE,Customer Service,L2,23,May 26,62,0,1
+DE-Customer Service-L2,DE,Customer Service,L2,24,Jun 26,62,0,1
+DE-Customer Service-L3,DE,Customer Service,L3,1,Jul 24,45,0,1
+DE-Customer Service-L3,DE,Customer Service,L3,2,Aug 24,45,0,0
+DE-Customer Service-L3,DE,Customer Service,L3,3,Sep 24,45,0,0
+DE-Customer Service-L3,DE,Customer Service,L3,4,Oct 24,45,0,0
+DE-Customer Service-L3,DE,Customer Service,L3,5,Nov 24,45,0,3
+DE-Customer Service-L3,DE,Customer Service,L3,6,Dec 24,45,0,1
+DE-Customer Service-L3,DE,Customer Service,L3,7,Jan 25,45,0,2
+DE-Customer Service-L3,DE,Customer Service,L3,8,Feb 25,45,0,1
+DE-Customer Service-L3,DE,Customer Service,L3,9,Mar 25,45,0,0
+DE-Customer Service-L3,DE,Customer Service,L3,10,Apr 25,45,0,2
+DE-Customer Service-L3,DE,Customer Service,L3,11,May 25,45,0,0
+DE-Customer Service-L3,DE,Customer Service,L3,12,Jun 25,45,0,0
+DE-Customer Service-L3,DE,Customer Service,L3,13,Jul 25,45,0,0
+DE-Customer Service-L3,DE,Customer Service,L3,14,Aug 25,45,0,0
+DE-Customer Service-L3,DE,Customer Service,L3,15,Sep 25,45,0,0
+DE-Customer Service-L3,DE,Customer Service,L3,16,Oct 25,45,0,1
+DE-Customer Service-L3,DE,Customer Service,L3,17,Nov 25,45,0,0
+DE-Customer Service-L3,DE,Customer Service,L3,18,Dec 25,45,0,1
+DE-Customer Service-L3,DE,Customer Service,L3,19,Jan 26,45,0,0
+DE-Customer Service-L3,DE,Customer Service,L3,20,Feb 26,45,0,0
+DE-Customer Service-L3,DE,Customer Service,L3,21,Mar 26,45,0,2
+DE-Customer Service-L3,DE,Customer Service,L3,22,Apr 26,45,0,0
+DE-Customer Service-L3,DE,Customer Service,L3,23,May 26,45,0,0
+DE-Customer Service-L3,DE,Customer Service,L3,24,Jun 26,45,0,0
+DE-Customer Service-L4,DE,Customer Service,L4,1,Jul 24,31,1,0
+DE-Customer Service-L4,DE,Customer Service,L4,2,Aug 24,31,1,0
+DE-Customer Service-L4,DE,Customer Service,L4,3,Sep 24,31,1,1
+DE-Customer Service-L4,DE,Customer Service,L4,4,Oct 24,31,1,0
+DE-Customer Service-L4,DE,Customer Service,L4,5,Nov 24,31,1,1
+DE-Customer Service-L4,DE,Customer Service,L4,6,Dec 24,31,1,1
+DE-Customer Service-L4,DE,Customer Service,L4,7,Jan 25,31,1,1
+DE-Customer Service-L4,DE,Customer Service,L4,8,Feb 25,31,1,1
+DE-Customer Service-L4,DE,Customer Service,L4,9,Mar 25,31,1,0
+DE-Customer Service-L4,DE,Customer Service,L4,10,Apr 25,31,1,0
+DE-Customer Service-L4,DE,Customer Service,L4,11,May 25,31,1,0
+DE-Customer Service-L4,DE,Customer Service,L4,12,Jun 25,31,1,1
+DE-Customer Service-L4,DE,Customer Service,L4,13,Jul 25,31,1,1
+DE-Customer Service-L4,DE,Customer Service,L4,14,Aug 25,31,1,0
+DE-Customer Service-L4,DE,Customer Service,L4,15,Sep 25,31,1,1
+DE-Customer Service-L4,DE,Customer Service,L4,16,Oct 25,31,1,0
+DE-Customer Service-L4,DE,Customer Service,L4,17,Nov 25,31,1,0
+DE-Customer Service-L4,DE,Customer Service,L4,18,Dec 25,31,1,1
+DE-Customer Service-L4,DE,Customer Service,L4,19,Jan 26,31,1,3
+DE-Customer Service-L4,DE,Customer Service,L4,20,Feb 26,31,1,0
+DE-Customer Service-L4,DE,Customer Service,L4,21,Mar 26,31,1,0
+DE-Customer Service-L4,DE,Customer Service,L4,22,Apr 26,31,1,0
+DE-Customer Service-L4,DE,Customer Service,L4,23,May 26,31,1,0
+DE-Customer Service-L4,DE,Customer Service,L4,24,Jun 26,31,1,1
+DE-Customer Service-L5,DE,Customer Service,L5,1,Jul 24,13,1,3
+DE-Customer Service-L5,DE,Customer Service,L5,2,Aug 24,13,1,1
+DE-Customer Service-L5,DE,Customer Service,L5,3,Sep 24,13,1,0
+DE-Customer Service-L5,DE,Customer Service,L5,4,Oct 24,13,1,0
+DE-Customer Service-L5,DE,Customer Service,L5,5,Nov 24,13,1,0
+DE-Customer Service-L5,DE,Customer Service,L5,6,Dec 24,13,1,0
+DE-Customer Service-L5,DE,Customer Service,L5,7,Jan 25,13,1,0
+DE-Customer Service-L5,DE,Customer Service,L5,8,Feb 25,13,1,3
+DE-Customer Service-L5,DE,Customer Service,L5,9,Mar 25,13,1,2
+DE-Customer Service-L5,DE,Customer Service,L5,10,Apr 25,13,1,0
+DE-Customer Service-L5,DE,Customer Service,L5,11,May 25,13,1,0
+DE-Customer Service-L5,DE,Customer Service,L5,12,Jun 25,13,1,0
+DE-Customer Service-L5,DE,Customer Service,L5,13,Jul 25,13,1,1
+DE-Customer Service-L5,DE,Customer Service,L5,14,Aug 25,13,1,0
+DE-Customer Service-L5,DE,Customer Service,L5,15,Sep 25,13,1,0
+DE-Customer Service-L5,DE,Customer Service,L5,16,Oct 25,13,1,0
+DE-Customer Service-L5,DE,Customer Service,L5,17,Nov 25,13,1,0
+DE-Customer Service-L5,DE,Customer Service,L5,18,Dec 25,13,1,1
+DE-Customer Service-L5,DE,Customer Service,L5,19,Jan 26,13,1,1
+DE-Customer Service-L5,DE,Customer Service,L5,20,Feb 26,13,1,0
+DE-Customer Service-L5,DE,Customer Service,L5,21,Mar 26,13,1,0
+DE-Customer Service-L5,DE,Customer Service,L5,22,Apr 26,13,1,1
+DE-Customer Service-L5,DE,Customer Service,L5,23,May 26,13,1,0
+DE-Customer Service-L5,DE,Customer Service,L5,24,Jun 26,13,1,0
+DE-Customer Service-L6,DE,Customer Service,L6,1,Jul 24,5,0,0
+DE-Customer Service-L6,DE,Customer Service,L6,2,Aug 24,5,0,0
+DE-Customer Service-L6,DE,Customer Service,L6,3,Sep 24,5,0,0
+DE-Customer Service-L6,DE,Customer Service,L6,4,Oct 24,5,0,0
+DE-Customer Service-L6,DE,Customer Service,L6,5,Nov 24,5,0,0
+DE-Customer Service-L6,DE,Customer Service,L6,6,Dec 24,5,0,0
+DE-Customer Service-L6,DE,Customer Service,L6,7,Jan 25,5,0,0
+DE-Customer Service-L6,DE,Customer Service,L6,8,Feb 25,5,0,0
+DE-Customer Service-L6,DE,Customer Service,L6,9,Mar 25,5,0,0
+DE-Customer Service-L6,DE,Customer Service,L6,10,Apr 25,5,0,0
+DE-Customer Service-L6,DE,Customer Service,L6,11,May 25,5,0,0
+DE-Customer Service-L6,DE,Customer Service,L6,12,Jun 25,5,0,0
+DE-Customer Service-L6,DE,Customer Service,L6,13,Jul 25,5,0,0
+DE-Customer Service-L6,DE,Customer Service,L6,14,Aug 25,5,0,0
+DE-Customer Service-L6,DE,Customer Service,L6,15,Sep 25,5,0,0
+DE-Customer Service-L6,DE,Customer Service,L6,16,Oct 25,5,0,0
+DE-Customer Service-L6,DE,Customer Service,L6,17,Nov 25,5,0,0
+DE-Customer Service-L6,DE,Customer Service,L6,18,Dec 25,5,0,0
+DE-Customer Service-L6,DE,Customer Service,L6,19,Jan 26,5,0,0
+DE-Customer Service-L6,DE,Customer Service,L6,20,Feb 26,5,0,0
+DE-Customer Service-L6,DE,Customer Service,L6,21,Mar 26,5,0,0
+DE-Customer Service-L6,DE,Customer Service,L6,22,Apr 26,5,0,0
+DE-Customer Service-L6,DE,Customer Service,L6,23,May 26,5,0,0
+DE-Customer Service-L6,DE,Customer Service,L6,24,Jun 26,5,0,1
+DE-Finance-L1,DE,Finance,L1,1,Jul 24,20,1,0
+DE-Finance-L1,DE,Finance,L1,2,Aug 24,20,1,0
+DE-Finance-L1,DE,Finance,L1,3,Sep 24,20,1,0
+DE-Finance-L1,DE,Finance,L1,4,Oct 24,20,1,0
+DE-Finance-L1,DE,Finance,L1,5,Nov 24,20,1,0
+DE-Finance-L1,DE,Finance,L1,6,Dec 24,20,1,0
+DE-Finance-L1,DE,Finance,L1,7,Jan 25,20,1,0
+DE-Finance-L1,DE,Finance,L1,8,Feb 25,20,1,1
+DE-Finance-L1,DE,Finance,L1,9,Mar 25,20,1,0
+DE-Finance-L1,DE,Finance,L1,10,Apr 25,20,1,0
+DE-Finance-L1,DE,Finance,L1,11,May 25,20,1,0
+DE-Finance-L1,DE,Finance,L1,12,Jun 25,20,1,0
+DE-Finance-L1,DE,Finance,L1,13,Jul 25,20,1,0
+DE-Finance-L1,DE,Finance,L1,14,Aug 25,20,1,0
+DE-Finance-L1,DE,Finance,L1,15,Sep 25,20,1,0
+DE-Finance-L1,DE,Finance,L1,16,Oct 25,20,1,0
+DE-Finance-L1,DE,Finance,L1,17,Nov 25,20,1,0
+DE-Finance-L1,DE,Finance,L1,18,Dec 25,20,1,0
+DE-Finance-L1,DE,Finance,L1,19,Jan 26,20,1,0
+DE-Finance-L1,DE,Finance,L1,20,Feb 26,20,1,1
+DE-Finance-L1,DE,Finance,L1,21,Mar 26,20,1,0
+DE-Finance-L1,DE,Finance,L1,22,Apr 26,20,1,0
+DE-Finance-L1,DE,Finance,L1,23,May 26,20,1,0
+DE-Finance-L1,DE,Finance,L1,24,Jun 26,20,1,1
+DE-Finance-L2,DE,Finance,L2,1,Jul 24,24,1,1
+DE-Finance-L2,DE,Finance,L2,2,Aug 24,24,1,0
+DE-Finance-L2,DE,Finance,L2,3,Sep 24,24,1,0
+DE-Finance-L2,DE,Finance,L2,4,Oct 24,24,1,0
+DE-Finance-L2,DE,Finance,L2,5,Nov 24,24,1,0
+DE-Finance-L2,DE,Finance,L2,6,Dec 24,24,1,0
+DE-Finance-L2,DE,Finance,L2,7,Jan 25,24,1,1
+DE-Finance-L2,DE,Finance,L2,8,Feb 25,24,1,0
+DE-Finance-L2,DE,Finance,L2,9,Mar 25,24,1,0
+DE-Finance-L2,DE,Finance,L2,10,Apr 25,24,1,2
+DE-Finance-L2,DE,Finance,L2,11,May 25,24,1,1
+DE-Finance-L2,DE,Finance,L2,12,Jun 25,24,1,0
+DE-Finance-L2,DE,Finance,L2,13,Jul 25,24,1,1
+DE-Finance-L2,DE,Finance,L2,14,Aug 25,24,1,0
+DE-Finance-L2,DE,Finance,L2,15,Sep 25,24,1,0
+DE-Finance-L2,DE,Finance,L2,16,Oct 25,24,1,0
+DE-Finance-L2,DE,Finance,L2,17,Nov 25,24,1,1
+DE-Finance-L2,DE,Finance,L2,18,Dec 25,24,1,0
+DE-Finance-L2,DE,Finance,L2,19,Jan 26,24,1,0
+DE-Finance-L2,DE,Finance,L2,20,Feb 26,24,1,0
+DE-Finance-L2,DE,Finance,L2,21,Mar 26,24,1,0
+DE-Finance-L2,DE,Finance,L2,22,Apr 26,24,1,0
+DE-Finance-L2,DE,Finance,L2,23,May 26,24,1,0
+DE-Finance-L2,DE,Finance,L2,24,Jun 26,24,1,1
+DE-Finance-L3,DE,Finance,L3,1,Jul 24,18,1,0
+DE-Finance-L3,DE,Finance,L3,2,Aug 24,18,1,0
+DE-Finance-L3,DE,Finance,L3,3,Sep 24,18,1,2
+DE-Finance-L3,DE,Finance,L3,4,Oct 24,18,1,0
+DE-Finance-L3,DE,Finance,L3,5,Nov 24,18,1,1
+DE-Finance-L3,DE,Finance,L3,6,Dec 24,18,1,1
+DE-Finance-L3,DE,Finance,L3,7,Jan 25,18,1,0
+DE-Finance-L3,DE,Finance,L3,8,Feb 25,18,1,0
+DE-Finance-L3,DE,Finance,L3,9,Mar 25,18,1,0
+DE-Finance-L3,DE,Finance,L3,10,Apr 25,18,1,0
+DE-Finance-L3,DE,Finance,L3,11,May 25,18,1,0
+DE-Finance-L3,DE,Finance,L3,12,Jun 25,18,1,0
+DE-Finance-L3,DE,Finance,L3,13,Jul 25,18,1,1
+DE-Finance-L3,DE,Finance,L3,14,Aug 25,18,1,1
+DE-Finance-L3,DE,Finance,L3,15,Sep 25,18,1,0
+DE-Finance-L3,DE,Finance,L3,16,Oct 25,18,1,0
+DE-Finance-L3,DE,Finance,L3,17,Nov 25,18,1,0
+DE-Finance-L3,DE,Finance,L3,18,Dec 25,18,1,0
+DE-Finance-L3,DE,Finance,L3,19,Jan 26,18,1,1
+DE-Finance-L3,DE,Finance,L3,20,Feb 26,18,1,0
+DE-Finance-L3,DE,Finance,L3,21,Mar 26,18,1,0
+DE-Finance-L3,DE,Finance,L3,22,Apr 26,18,1,0
+DE-Finance-L3,DE,Finance,L3,23,May 26,18,1,0
+DE-Finance-L3,DE,Finance,L3,24,Jun 26,18,1,0
+DE-Finance-L4,DE,Finance,L4,1,Jul 24,13,0,0
+DE-Finance-L4,DE,Finance,L4,2,Aug 24,13,0,0
+DE-Finance-L4,DE,Finance,L4,3,Sep 24,13,0,0
+DE-Finance-L4,DE,Finance,L4,4,Oct 24,13,0,0
+DE-Finance-L4,DE,Finance,L4,5,Nov 24,13,0,0
+DE-Finance-L4,DE,Finance,L4,6,Dec 24,13,0,0
+DE-Finance-L4,DE,Finance,L4,7,Jan 25,13,0,0
+DE-Finance-L4,DE,Finance,L4,8,Feb 25,13,0,0
+DE-Finance-L4,DE,Finance,L4,9,Mar 25,13,0,0
+DE-Finance-L4,DE,Finance,L4,10,Apr 25,13,0,2
+DE-Finance-L4,DE,Finance,L4,11,May 25,13,0,0
+DE-Finance-L4,DE,Finance,L4,12,Jun 25,13,0,0
+DE-Finance-L4,DE,Finance,L4,13,Jul 25,13,0,0
+DE-Finance-L4,DE,Finance,L4,14,Aug 25,13,0,0
+DE-Finance-L4,DE,Finance,L4,15,Sep 25,13,0,0
+DE-Finance-L4,DE,Finance,L4,16,Oct 25,13,0,0
+DE-Finance-L4,DE,Finance,L4,17,Nov 25,13,0,0
+DE-Finance-L4,DE,Finance,L4,18,Dec 25,13,0,0
+DE-Finance-L4,DE,Finance,L4,19,Jan 26,13,0,0
+DE-Finance-L4,DE,Finance,L4,20,Feb 26,13,0,0
+DE-Finance-L4,DE,Finance,L4,21,Mar 26,13,0,0
+DE-Finance-L4,DE,Finance,L4,22,Apr 26,13,0,0
+DE-Finance-L4,DE,Finance,L4,23,May 26,13,0,0
+DE-Finance-L4,DE,Finance,L4,24,Jun 26,13,0,0
+DE-HR-L1,DE,HR,L1,1,Jul 24,14,1,0
+DE-HR-L1,DE,HR,L1,2,Aug 24,14,1,0
+DE-HR-L1,DE,HR,L1,3,Sep 24,14,1,0
+DE-HR-L1,DE,HR,L1,4,Oct 24,14,1,1
+DE-HR-L1,DE,HR,L1,5,Nov 24,14,1,0
+DE-HR-L1,DE,HR,L1,6,Dec 24,14,1,0
+DE-HR-L1,DE,HR,L1,7,Jan 25,14,1,0
+DE-HR-L1,DE,HR,L1,8,Feb 25,14,1,0
+DE-HR-L1,DE,HR,L1,9,Mar 25,14,1,0
+DE-HR-L1,DE,HR,L1,10,Apr 25,14,1,0
+DE-HR-L1,DE,HR,L1,11,May 25,14,1,0
+DE-HR-L1,DE,HR,L1,12,Jun 25,14,1,0
+DE-HR-L1,DE,HR,L1,13,Jul 25,14,1,0
+DE-HR-L1,DE,HR,L1,14,Aug 25,14,1,0
+DE-HR-L1,DE,HR,L1,15,Sep 25,14,1,0
+DE-HR-L1,DE,HR,L1,16,Oct 25,14,1,0
+DE-HR-L1,DE,HR,L1,17,Nov 25,14,1,1
+DE-HR-L1,DE,HR,L1,18,Dec 25,14,1,0
+DE-HR-L1,DE,HR,L1,19,Jan 26,14,1,0
+DE-HR-L1,DE,HR,L1,20,Feb 26,14,1,0
+DE-HR-L1,DE,HR,L1,21,Mar 26,14,1,0
+DE-HR-L1,DE,HR,L1,22,Apr 26,14,1,0
+DE-HR-L1,DE,HR,L1,23,May 26,14,1,0
+DE-HR-L1,DE,HR,L1,24,Jun 26,14,1,0
+DE-HR-L2,DE,HR,L2,1,Jul 24,27,0,0
+DE-HR-L2,DE,HR,L2,2,Aug 24,27,0,0
+DE-HR-L2,DE,HR,L2,3,Sep 24,27,0,0
+DE-HR-L2,DE,HR,L2,4,Oct 24,27,0,0
+DE-HR-L2,DE,HR,L2,5,Nov 24,27,0,0
+DE-HR-L2,DE,HR,L2,6,Dec 24,27,0,0
+DE-HR-L2,DE,HR,L2,7,Jan 25,27,0,0
+DE-HR-L2,DE,HR,L2,8,Feb 25,27,0,0
+DE-HR-L2,DE,HR,L2,9,Mar 25,27,0,1
+DE-HR-L2,DE,HR,L2,10,Apr 25,27,0,0
+DE-HR-L2,DE,HR,L2,11,May 25,27,0,0
+DE-HR-L2,DE,HR,L2,12,Jun 25,27,0,0
+DE-HR-L2,DE,HR,L2,13,Jul 25,27,0,0
+DE-HR-L2,DE,HR,L2,14,Aug 25,27,0,0
+DE-HR-L2,DE,HR,L2,15,Sep 25,27,0,0
+DE-HR-L2,DE,HR,L2,16,Oct 25,27,0,0
+DE-HR-L2,DE,HR,L2,17,Nov 25,27,0,1
+DE-HR-L2,DE,HR,L2,18,Dec 25,27,0,0
+DE-HR-L2,DE,HR,L2,19,Jan 26,27,0,0
+DE-HR-L2,DE,HR,L2,20,Feb 26,27,0,0
+DE-HR-L2,DE,HR,L2,21,Mar 26,27,0,0
+DE-HR-L2,DE,HR,L2,22,Apr 26,27,0,0
+DE-HR-L2,DE,HR,L2,23,May 26,27,0,0
+DE-HR-L2,DE,HR,L2,24,Jun 26,27,0,0
+DE-HR-L3,DE,HR,L3,1,Jul 24,16,0,0
+DE-HR-L3,DE,HR,L3,2,Aug 24,16,0,0
+DE-HR-L3,DE,HR,L3,3,Sep 24,16,0,0
+DE-HR-L3,DE,HR,L3,4,Oct 24,16,0,0
+DE-HR-L3,DE,HR,L3,5,Nov 24,16,0,0
+DE-HR-L3,DE,HR,L3,6,Dec 24,16,0,0
+DE-HR-L3,DE,HR,L3,7,Jan 25,16,0,0
+DE-HR-L3,DE,HR,L3,8,Feb 25,16,0,0
+DE-HR-L3,DE,HR,L3,9,Mar 25,16,0,0
+DE-HR-L3,DE,HR,L3,10,Apr 25,16,0,1
+DE-HR-L3,DE,HR,L3,11,May 25,16,0,0
+DE-HR-L3,DE,HR,L3,12,Jun 25,16,0,0
+DE-HR-L3,DE,HR,L3,13,Jul 25,16,0,0
+DE-HR-L3,DE,HR,L3,14,Aug 25,16,0,0
+DE-HR-L3,DE,HR,L3,15,Sep 25,16,0,1
+DE-HR-L3,DE,HR,L3,16,Oct 25,16,0,0
+DE-HR-L3,DE,HR,L3,17,Nov 25,16,0,0
+DE-HR-L3,DE,HR,L3,18,Dec 25,16,0,0
+DE-HR-L3,DE,HR,L3,19,Jan 26,16,0,0
+DE-HR-L3,DE,HR,L3,20,Feb 26,16,0,0
+DE-HR-L3,DE,HR,L3,21,Mar 26,16,0,0
+DE-HR-L3,DE,HR,L3,22,Apr 26,16,0,0
+DE-HR-L3,DE,HR,L3,23,May 26,16,0,0
+DE-HR-L3,DE,HR,L3,24,Jun 26,16,0,0
+DE-HR-L4,DE,HR,L4,1,Jul 24,11,1,0
+DE-HR-L4,DE,HR,L4,2,Aug 24,11,1,0
+DE-HR-L4,DE,HR,L4,3,Sep 24,11,1,0
+DE-HR-L4,DE,HR,L4,4,Oct 24,11,1,0
+DE-HR-L4,DE,HR,L4,5,Nov 24,11,1,0
+DE-HR-L4,DE,HR,L4,6,Dec 24,11,1,0
+DE-HR-L4,DE,HR,L4,7,Jan 25,11,1,0
+DE-HR-L4,DE,HR,L4,8,Feb 25,11,1,0
+DE-HR-L4,DE,HR,L4,9,Mar 25,11,1,0
+DE-HR-L4,DE,HR,L4,10,Apr 25,11,1,1
+DE-HR-L4,DE,HR,L4,11,May 25,11,1,0
+DE-HR-L4,DE,HR,L4,12,Jun 25,11,1,0
+DE-HR-L4,DE,HR,L4,13,Jul 25,11,1,0
+DE-HR-L4,DE,HR,L4,14,Aug 25,11,1,0
+DE-HR-L4,DE,HR,L4,15,Sep 25,11,1,0
+DE-HR-L4,DE,HR,L4,16,Oct 25,11,1,1
+DE-HR-L4,DE,HR,L4,17,Nov 25,11,1,0
+DE-HR-L4,DE,HR,L4,18,Dec 25,11,1,0
+DE-HR-L4,DE,HR,L4,19,Jan 26,11,1,0
+DE-HR-L4,DE,HR,L4,20,Feb 26,11,1,0
+DE-HR-L4,DE,HR,L4,21,Mar 26,11,1,0
+DE-HR-L4,DE,HR,L4,22,Apr 26,11,1,0
+DE-HR-L4,DE,HR,L4,23,May 26,11,1,1
+DE-HR-L4,DE,HR,L4,24,Jun 26,11,1,0
+DE-HR-L5,DE,HR,L5,1,Jul 24,5,0,0
+DE-HR-L5,DE,HR,L5,2,Aug 24,5,0,0
+DE-HR-L5,DE,HR,L5,3,Sep 24,5,0,0
+DE-HR-L5,DE,HR,L5,4,Oct 24,5,0,0
+DE-HR-L5,DE,HR,L5,5,Nov 24,5,0,0
+DE-HR-L5,DE,HR,L5,6,Dec 24,5,0,0
+DE-HR-L5,DE,HR,L5,7,Jan 25,5,0,0
+DE-HR-L5,DE,HR,L5,8,Feb 25,5,0,0
+DE-HR-L5,DE,HR,L5,9,Mar 25,5,0,1
+DE-HR-L5,DE,HR,L5,10,Apr 25,5,0,0
+DE-HR-L5,DE,HR,L5,11,May 25,5,0,0
+DE-HR-L5,DE,HR,L5,12,Jun 25,5,0,0
+DE-HR-L5,DE,HR,L5,13,Jul 25,5,0,1
+DE-HR-L5,DE,HR,L5,14,Aug 25,5,0,0
+DE-HR-L5,DE,HR,L5,15,Sep 25,5,0,0
+DE-HR-L5,DE,HR,L5,16,Oct 25,5,0,0
+DE-HR-L5,DE,HR,L5,17,Nov 25,5,0,0
+DE-HR-L5,DE,HR,L5,18,Dec 25,5,0,0
+DE-HR-L5,DE,HR,L5,19,Jan 26,5,0,0
+DE-HR-L5,DE,HR,L5,20,Feb 26,5,0,0
+DE-HR-L5,DE,HR,L5,21,Mar 26,5,0,0
+DE-HR-L5,DE,HR,L5,22,Apr 26,5,0,0
+DE-HR-L5,DE,HR,L5,23,May 26,5,0,0
+DE-HR-L5,DE,HR,L5,24,Jun 26,5,0,0
+DE-Operations-L1,DE,Operations,L1,1,Jul 24,40,0,0
+DE-Operations-L1,DE,Operations,L1,2,Aug 24,40,0,0
+DE-Operations-L1,DE,Operations,L1,3,Sep 24,40,0,0
+DE-Operations-L1,DE,Operations,L1,4,Oct 24,40,0,2
+DE-Operations-L1,DE,Operations,L1,5,Nov 24,40,0,2
+DE-Operations-L1,DE,Operations,L1,6,Dec 24,40,0,3
+DE-Operations-L1,DE,Operations,L1,7,Jan 25,40,0,1
+DE-Operations-L1,DE,Operations,L1,8,Feb 25,40,0,1
+DE-Operations-L1,DE,Operations,L1,9,Mar 25,40,0,1
+DE-Operations-L1,DE,Operations,L1,10,Apr 25,40,0,0
+DE-Operations-L1,DE,Operations,L1,11,May 25,40,0,0
+DE-Operations-L1,DE,Operations,L1,12,Jun 25,40,0,0
+DE-Operations-L1,DE,Operations,L1,13,Jul 25,40,0,2
+DE-Operations-L1,DE,Operations,L1,14,Aug 25,40,0,0
+DE-Operations-L1,DE,Operations,L1,15,Sep 25,40,0,0
+DE-Operations-L1,DE,Operations,L1,16,Oct 25,40,0,0
+DE-Operations-L1,DE,Operations,L1,17,Nov 25,40,0,1
+DE-Operations-L1,DE,Operations,L1,18,Dec 25,40,0,1
+DE-Operations-L1,DE,Operations,L1,19,Jan 26,40,0,1
+DE-Operations-L1,DE,Operations,L1,20,Feb 26,40,0,0
+DE-Operations-L1,DE,Operations,L1,21,Mar 26,40,0,0
+DE-Operations-L1,DE,Operations,L1,22,Apr 26,40,0,0
+DE-Operations-L1,DE,Operations,L1,23,May 26,40,0,0
+DE-Operations-L1,DE,Operations,L1,24,Jun 26,40,0,0
+DE-Operations-L2,DE,Operations,L2,1,Jul 24,58,0,1
+DE-Operations-L2,DE,Operations,L2,2,Aug 24,58,0,0
+DE-Operations-L2,DE,Operations,L2,3,Sep 24,58,0,0
+DE-Operations-L2,DE,Operations,L2,4,Oct 24,58,0,1
+DE-Operations-L2,DE,Operations,L2,5,Nov 24,58,0,2
+DE-Operations-L2,DE,Operations,L2,6,Dec 24,58,0,0
+DE-Operations-L2,DE,Operations,L2,7,Jan 25,58,0,0
+DE-Operations-L2,DE,Operations,L2,8,Feb 25,58,0,0
+DE-Operations-L2,DE,Operations,L2,9,Mar 25,58,0,0
+DE-Operations-L2,DE,Operations,L2,10,Apr 25,58,0,1
+DE-Operations-L2,DE,Operations,L2,11,May 25,58,0,0
+DE-Operations-L2,DE,Operations,L2,12,Jun 25,58,0,0
+DE-Operations-L2,DE,Operations,L2,13,Jul 25,58,0,2
+DE-Operations-L2,DE,Operations,L2,14,Aug 25,58,0,2
+DE-Operations-L2,DE,Operations,L2,15,Sep 25,58,0,1
+DE-Operations-L2,DE,Operations,L2,16,Oct 25,58,0,0
+DE-Operations-L2,DE,Operations,L2,17,Nov 25,58,0,1
+DE-Operations-L2,DE,Operations,L2,18,Dec 25,58,0,0
+DE-Operations-L2,DE,Operations,L2,19,Jan 26,58,0,2
+DE-Operations-L2,DE,Operations,L2,20,Feb 26,58,0,0
+DE-Operations-L2,DE,Operations,L2,21,Mar 26,58,0,2
+DE-Operations-L2,DE,Operations,L2,22,Apr 26,58,0,2
+DE-Operations-L2,DE,Operations,L2,23,May 26,58,0,1
+DE-Operations-L2,DE,Operations,L2,24,Jun 26,58,0,2
+DE-Operations-L3,DE,Operations,L3,1,Jul 24,40,0,0
+DE-Operations-L3,DE,Operations,L3,2,Aug 24,40,0,1
+DE-Operations-L3,DE,Operations,L3,3,Sep 24,40,0,0
+DE-Operations-L3,DE,Operations,L3,4,Oct 24,40,0,0
+DE-Operations-L3,DE,Operations,L3,5,Nov 24,40,0,0
+DE-Operations-L3,DE,Operations,L3,6,Dec 24,40,0,0
+DE-Operations-L3,DE,Operations,L3,7,Jan 25,40,0,0
+DE-Operations-L3,DE,Operations,L3,8,Feb 25,40,0,1
+DE-Operations-L3,DE,Operations,L3,9,Mar 25,40,0,0
+DE-Operations-L3,DE,Operations,L3,10,Apr 25,40,0,0
+DE-Operations-L3,DE,Operations,L3,11,May 25,40,0,1
+DE-Operations-L3,DE,Operations,L3,12,Jun 25,40,0,0
+DE-Operations-L3,DE,Operations,L3,13,Jul 25,40,0,1
+DE-Operations-L3,DE,Operations,L3,14,Aug 25,40,0,0
+DE-Operations-L3,DE,Operations,L3,15,Sep 25,40,0,0
+DE-Operations-L3,DE,Operations,L3,16,Oct 25,40,0,0
+DE-Operations-L3,DE,Operations,L3,17,Nov 25,40,0,2
+DE-Operations-L3,DE,Operations,L3,18,Dec 25,40,0,1
+DE-Operations-L3,DE,Operations,L3,19,Jan 26,40,0,0
+DE-Operations-L3,DE,Operations,L3,20,Feb 26,40,0,0
+DE-Operations-L3,DE,Operations,L3,21,Mar 26,40,0,0
+DE-Operations-L3,DE,Operations,L3,22,Apr 26,40,0,0
+DE-Operations-L3,DE,Operations,L3,23,May 26,40,0,0
+DE-Operations-L3,DE,Operations,L3,24,Jun 26,40,0,2
+DE-Operations-L4,DE,Operations,L4,1,Jul 24,28,1,0
+DE-Operations-L4,DE,Operations,L4,2,Aug 24,28,1,0
+DE-Operations-L4,DE,Operations,L4,3,Sep 24,28,1,0
+DE-Operations-L4,DE,Operations,L4,4,Oct 24,28,1,0
+DE-Operations-L4,DE,Operations,L4,5,Nov 24,28,1,1
+DE-Operations-L4,DE,Operations,L4,6,Dec 24,28,1,0
+DE-Operations-L4,DE,Operations,L4,7,Jan 25,28,1,0
+DE-Operations-L4,DE,Operations,L4,8,Feb 25,28,1,0
+DE-Operations-L4,DE,Operations,L4,9,Mar 25,28,1,0
+DE-Operations-L4,DE,Operations,L4,10,Apr 25,28,1,0
+DE-Operations-L4,DE,Operations,L4,11,May 25,28,1,1
+DE-Operations-L4,DE,Operations,L4,12,Jun 25,28,1,1
+DE-Operations-L4,DE,Operations,L4,13,Jul 25,28,1,2
+DE-Operations-L4,DE,Operations,L4,14,Aug 25,28,1,0
+DE-Operations-L4,DE,Operations,L4,15,Sep 25,28,1,1
+DE-Operations-L4,DE,Operations,L4,16,Oct 25,28,1,1
+DE-Operations-L4,DE,Operations,L4,17,Nov 25,28,1,0
+DE-Operations-L4,DE,Operations,L4,18,Dec 25,28,1,0
+DE-Operations-L4,DE,Operations,L4,19,Jan 26,28,1,1
+DE-Operations-L4,DE,Operations,L4,20,Feb 26,28,1,0
+DE-Operations-L4,DE,Operations,L4,21,Mar 26,28,1,0
+DE-Operations-L4,DE,Operations,L4,22,Apr 26,28,1,0
+DE-Operations-L4,DE,Operations,L4,23,May 26,28,1,1
+DE-Operations-L4,DE,Operations,L4,24,Jun 26,28,1,0
+DE-Operations-L5,DE,Operations,L5,1,Jul 24,14,1,0
+DE-Operations-L5,DE,Operations,L5,2,Aug 24,14,1,2
+DE-Operations-L5,DE,Operations,L5,3,Sep 24,14,1,0
+DE-Operations-L5,DE,Operations,L5,4,Oct 24,14,1,0
+DE-Operations-L5,DE,Operations,L5,5,Nov 24,14,1,0
+DE-Operations-L5,DE,Operations,L5,6,Dec 24,14,1,0
+DE-Operations-L5,DE,Operations,L5,7,Jan 25,14,1,0
+DE-Operations-L5,DE,Operations,L5,8,Feb 25,14,1,0
+DE-Operations-L5,DE,Operations,L5,9,Mar 25,14,1,0
+DE-Operations-L5,DE,Operations,L5,10,Apr 25,14,1,0
+DE-Operations-L5,DE,Operations,L5,11,May 25,14,1,0
+DE-Operations-L5,DE,Operations,L5,12,Jun 25,14,1,0
+DE-Operations-L5,DE,Operations,L5,13,Jul 25,14,1,0
+DE-Operations-L5,DE,Operations,L5,14,Aug 25,14,1,1
+DE-Operations-L5,DE,Operations,L5,15,Sep 25,14,1,0
+DE-Operations-L5,DE,Operations,L5,16,Oct 25,14,1,0
+DE-Operations-L5,DE,Operations,L5,17,Nov 25,14,1,1
+DE-Operations-L5,DE,Operations,L5,18,Dec 25,14,1,0
+DE-Operations-L5,DE,Operations,L5,19,Jan 26,14,1,0
+DE-Operations-L5,DE,Operations,L5,20,Feb 26,14,1,0
+DE-Operations-L5,DE,Operations,L5,21,Mar 26,14,1,0
+DE-Operations-L5,DE,Operations,L5,22,Apr 26,14,1,0
+DE-Operations-L5,DE,Operations,L5,23,May 26,14,1,0
+DE-Operations-L5,DE,Operations,L5,24,Jun 26,14,1,1
+DE-Operations-L6,DE,Operations,L6,1,Jul 24,5,1,0
+DE-Operations-L6,DE,Operations,L6,2,Aug 24,5,1,0
+DE-Operations-L6,DE,Operations,L6,3,Sep 24,5,1,1
+DE-Operations-L6,DE,Operations,L6,4,Oct 24,5,1,0
+DE-Operations-L6,DE,Operations,L6,5,Nov 24,5,1,0
+DE-Operations-L6,DE,Operations,L6,6,Dec 24,5,1,0
+DE-Operations-L6,DE,Operations,L6,7,Jan 25,5,1,0
+DE-Operations-L6,DE,Operations,L6,8,Feb 25,5,1,0
+DE-Operations-L6,DE,Operations,L6,9,Mar 25,5,1,0
+DE-Operations-L6,DE,Operations,L6,10,Apr 25,5,1,1
+DE-Operations-L6,DE,Operations,L6,11,May 25,5,1,0
+DE-Operations-L6,DE,Operations,L6,12,Jun 25,5,1,0
+DE-Operations-L6,DE,Operations,L6,13,Jul 25,5,1,0
+DE-Operations-L6,DE,Operations,L6,14,Aug 25,5,1,0
+DE-Operations-L6,DE,Operations,L6,15,Sep 25,5,1,0
+DE-Operations-L6,DE,Operations,L6,16,Oct 25,5,1,0
+DE-Operations-L6,DE,Operations,L6,17,Nov 25,5,1,1
+DE-Operations-L6,DE,Operations,L6,18,Dec 25,5,1,0
+DE-Operations-L6,DE,Operations,L6,19,Jan 26,5,1,0
+DE-Operations-L6,DE,Operations,L6,20,Feb 26,5,1,0
+DE-Operations-L6,DE,Operations,L6,21,Mar 26,5,1,0
+DE-Operations-L6,DE,Operations,L6,22,Apr 26,5,1,0
+DE-Operations-L6,DE,Operations,L6,23,May 26,5,1,0
+DE-Operations-L6,DE,Operations,L6,24,Jun 26,5,1,0
+DE-Sales-L1,DE,Sales,L1,1,Jul 24,27,0,0
+DE-Sales-L1,DE,Sales,L1,2,Aug 24,27,0,0
+DE-Sales-L1,DE,Sales,L1,3,Sep 24,27,0,0
+DE-Sales-L1,DE,Sales,L1,4,Oct 24,27,0,0
+DE-Sales-L1,DE,Sales,L1,5,Nov 24,27,0,0
+DE-Sales-L1,DE,Sales,L1,6,Dec 24,27,0,1
+DE-Sales-L1,DE,Sales,L1,7,Jan 25,27,0,1
+DE-Sales-L1,DE,Sales,L1,8,Feb 25,27,0,0
+DE-Sales-L1,DE,Sales,L1,9,Mar 25,27,0,0
+DE-Sales-L1,DE,Sales,L1,10,Apr 25,27,0,0
+DE-Sales-L1,DE,Sales,L1,11,May 25,27,0,1
+DE-Sales-L1,DE,Sales,L1,12,Jun 25,27,0,0
+DE-Sales-L1,DE,Sales,L1,13,Jul 25,27,0,0
+DE-Sales-L1,DE,Sales,L1,14,Aug 25,27,0,0
+DE-Sales-L1,DE,Sales,L1,15,Sep 25,27,0,0
+DE-Sales-L1,DE,Sales,L1,16,Oct 25,27,0,0
+DE-Sales-L1,DE,Sales,L1,17,Nov 25,27,0,1
+DE-Sales-L1,DE,Sales,L1,18,Dec 25,27,0,0
+DE-Sales-L1,DE,Sales,L1,19,Jan 26,27,0,0
+DE-Sales-L1,DE,Sales,L1,20,Feb 26,27,0,0
+DE-Sales-L1,DE,Sales,L1,21,Mar 26,27,0,0
+DE-Sales-L1,DE,Sales,L1,22,Apr 26,27,0,1
+DE-Sales-L1,DE,Sales,L1,23,May 26,27,0,0
+DE-Sales-L1,DE,Sales,L1,24,Jun 26,27,0,0
+DE-Sales-L2,DE,Sales,L2,1,Jul 24,33,0,0
+DE-Sales-L2,DE,Sales,L2,2,Aug 24,33,0,0
+DE-Sales-L2,DE,Sales,L2,3,Sep 24,33,0,0
+DE-Sales-L2,DE,Sales,L2,4,Oct 24,33,0,0
+DE-Sales-L2,DE,Sales,L2,5,Nov 24,33,0,0
+DE-Sales-L2,DE,Sales,L2,6,Dec 24,33,0,1
+DE-Sales-L2,DE,Sales,L2,7,Jan 25,33,0,1
+DE-Sales-L2,DE,Sales,L2,8,Feb 25,33,0,0
+DE-Sales-L2,DE,Sales,L2,9,Mar 25,33,0,0
+DE-Sales-L2,DE,Sales,L2,10,Apr 25,33,0,0
+DE-Sales-L2,DE,Sales,L2,11,May 25,33,0,0
+DE-Sales-L2,DE,Sales,L2,12,Jun 25,33,0,0
+DE-Sales-L2,DE,Sales,L2,13,Jul 25,33,0,2
+DE-Sales-L2,DE,Sales,L2,14,Aug 25,33,0,0
+DE-Sales-L2,DE,Sales,L2,15,Sep 25,33,0,0
+DE-Sales-L2,DE,Sales,L2,16,Oct 25,33,0,0
+DE-Sales-L2,DE,Sales,L2,17,Nov 25,33,0,0
+DE-Sales-L2,DE,Sales,L2,18,Dec 25,33,0,1
+DE-Sales-L2,DE,Sales,L2,19,Jan 26,33,0,2
+DE-Sales-L2,DE,Sales,L2,20,Feb 26,33,0,0
+DE-Sales-L2,DE,Sales,L2,21,Mar 26,33,0,0
+DE-Sales-L2,DE,Sales,L2,22,Apr 26,33,0,0
+DE-Sales-L2,DE,Sales,L2,23,May 26,33,0,2
+DE-Sales-L2,DE,Sales,L2,24,Jun 26,33,0,0
+DE-Sales-L3,DE,Sales,L3,1,Jul 24,17,1,0
+DE-Sales-L3,DE,Sales,L3,2,Aug 24,17,1,0
+DE-Sales-L3,DE,Sales,L3,3,Sep 24,17,1,0
+DE-Sales-L3,DE,Sales,L3,4,Oct 24,17,1,0
+DE-Sales-L3,DE,Sales,L3,5,Nov 24,17,1,0
+DE-Sales-L3,DE,Sales,L3,6,Dec 24,17,1,0
+DE-Sales-L3,DE,Sales,L3,7,Jan 25,17,1,1
+DE-Sales-L3,DE,Sales,L3,8,Feb 25,17,1,0
+DE-Sales-L3,DE,Sales,L3,9,Mar 25,17,1,0
+DE-Sales-L3,DE,Sales,L3,10,Apr 25,17,1,0
+DE-Sales-L3,DE,Sales,L3,11,May 25,17,1,0
+DE-Sales-L3,DE,Sales,L3,12,Jun 25,17,1,1
+DE-Sales-L3,DE,Sales,L3,13,Jul 25,17,1,1
+DE-Sales-L3,DE,Sales,L3,14,Aug 25,17,1,0
+DE-Sales-L3,DE,Sales,L3,15,Sep 25,17,1,0
+DE-Sales-L3,DE,Sales,L3,16,Oct 25,17,1,0
+DE-Sales-L3,DE,Sales,L3,17,Nov 25,17,1,0
+DE-Sales-L3,DE,Sales,L3,18,Dec 25,17,1,0
+DE-Sales-L3,DE,Sales,L3,19,Jan 26,17,1,0
+DE-Sales-L3,DE,Sales,L3,20,Feb 26,17,1,0
+DE-Sales-L3,DE,Sales,L3,21,Mar 26,17,1,1
+DE-Sales-L3,DE,Sales,L3,22,Apr 26,17,1,0
+DE-Sales-L3,DE,Sales,L3,23,May 26,17,1,0
+DE-Sales-L3,DE,Sales,L3,24,Jun 26,17,1,0
+DE-Sales-L4,DE,Sales,L4,1,Jul 24,9,0,0
+DE-Sales-L4,DE,Sales,L4,2,Aug 24,9,0,0
+DE-Sales-L4,DE,Sales,L4,3,Sep 24,9,0,0
+DE-Sales-L4,DE,Sales,L4,4,Oct 24,9,0,0
+DE-Sales-L4,DE,Sales,L4,5,Nov 24,9,0,0
+DE-Sales-L4,DE,Sales,L4,6,Dec 24,9,0,0
+DE-Sales-L4,DE,Sales,L4,7,Jan 25,9,0,0
+DE-Sales-L4,DE,Sales,L4,8,Feb 25,9,0,0
+DE-Sales-L4,DE,Sales,L4,9,Mar 25,9,0,0
+DE-Sales-L4,DE,Sales,L4,10,Apr 25,9,0,0
+DE-Sales-L4,DE,Sales,L4,11,May 25,9,0,0
+DE-Sales-L4,DE,Sales,L4,12,Jun 25,9,0,0
+DE-Sales-L4,DE,Sales,L4,13,Jul 25,9,0,0
+DE-Sales-L4,DE,Sales,L4,14,Aug 25,9,0,0
+DE-Sales-L4,DE,Sales,L4,15,Sep 25,9,0,0
+DE-Sales-L4,DE,Sales,L4,16,Oct 25,9,0,0
+DE-Sales-L4,DE,Sales,L4,17,Nov 25,9,0,0
+DE-Sales-L4,DE,Sales,L4,18,Dec 25,9,0,0
+DE-Sales-L4,DE,Sales,L4,19,Jan 26,9,0,0
+DE-Sales-L4,DE,Sales,L4,20,Feb 26,9,0,0
+DE-Sales-L4,DE,Sales,L4,21,Mar 26,9,0,0
+DE-Sales-L4,DE,Sales,L4,22,Apr 26,9,0,0
+DE-Sales-L4,DE,Sales,L4,23,May 26,9,0,0
+DE-Sales-L4,DE,Sales,L4,24,Jun 26,9,0,0
+DE-Tech-L1,DE,Tech,L1,1,Jul 24,31,1,1
+DE-Tech-L1,DE,Tech,L1,2,Aug 24,31,1,0
+DE-Tech-L1,DE,Tech,L1,3,Sep 24,31,1,3
+DE-Tech-L1,DE,Tech,L1,4,Oct 24,31,1,0
+DE-Tech-L1,DE,Tech,L1,5,Nov 24,31,1,0
+DE-Tech-L1,DE,Tech,L1,6,Dec 24,31,1,1
+DE-Tech-L1,DE,Tech,L1,7,Jan 25,31,1,0
+DE-Tech-L1,DE,Tech,L1,8,Feb 25,31,1,0
+DE-Tech-L1,DE,Tech,L1,9,Mar 25,31,1,0
+DE-Tech-L1,DE,Tech,L1,10,Apr 25,31,1,0
+DE-Tech-L1,DE,Tech,L1,11,May 25,31,1,1
+DE-Tech-L1,DE,Tech,L1,12,Jun 25,31,1,2
+DE-Tech-L1,DE,Tech,L1,13,Jul 25,31,1,1
+DE-Tech-L1,DE,Tech,L1,14,Aug 25,31,1,0
+DE-Tech-L1,DE,Tech,L1,15,Sep 25,31,1,1
+DE-Tech-L1,DE,Tech,L1,16,Oct 25,31,1,1
+DE-Tech-L1,DE,Tech,L1,17,Nov 25,31,1,0
+DE-Tech-L1,DE,Tech,L1,18,Dec 25,31,1,0
+DE-Tech-L1,DE,Tech,L1,19,Jan 26,31,1,1
+DE-Tech-L1,DE,Tech,L1,20,Feb 26,31,1,0
+DE-Tech-L1,DE,Tech,L1,21,Mar 26,31,1,0
+DE-Tech-L1,DE,Tech,L1,22,Apr 26,31,1,0
+DE-Tech-L1,DE,Tech,L1,23,May 26,31,1,0
+DE-Tech-L1,DE,Tech,L1,24,Jun 26,31,1,1
+DE-Tech-L2,DE,Tech,L2,1,Jul 24,23,0,0
+DE-Tech-L2,DE,Tech,L2,2,Aug 24,23,0,0
+DE-Tech-L2,DE,Tech,L2,3,Sep 24,23,0,0
+DE-Tech-L2,DE,Tech,L2,4,Oct 24,23,0,0
+DE-Tech-L2,DE,Tech,L2,5,Nov 24,23,0,0
+DE-Tech-L2,DE,Tech,L2,6,Dec 24,23,0,0
+DE-Tech-L2,DE,Tech,L2,7,Jan 25,23,0,0
+DE-Tech-L2,DE,Tech,L2,8,Feb 25,23,0,0
+DE-Tech-L2,DE,Tech,L2,9,Mar 25,23,0,1
+DE-Tech-L2,DE,Tech,L2,10,Apr 25,23,0,0
+DE-Tech-L2,DE,Tech,L2,11,May 25,23,0,0
+DE-Tech-L2,DE,Tech,L2,12,Jun 25,23,0,0
+DE-Tech-L2,DE,Tech,L2,13,Jul 25,23,0,1
+DE-Tech-L2,DE,Tech,L2,14,Aug 25,23,0,0
+DE-Tech-L2,DE,Tech,L2,15,Sep 25,23,0,1
+DE-Tech-L2,DE,Tech,L2,16,Oct 25,23,0,0
+DE-Tech-L2,DE,Tech,L2,17,Nov 25,23,0,0
+DE-Tech-L2,DE,Tech,L2,18,Dec 25,23,0,0
+DE-Tech-L2,DE,Tech,L2,19,Jan 26,23,0,2
+DE-Tech-L2,DE,Tech,L2,20,Feb 26,23,0,0
+DE-Tech-L2,DE,Tech,L2,21,Mar 26,23,0,0
+DE-Tech-L2,DE,Tech,L2,22,Apr 26,23,0,0
+DE-Tech-L2,DE,Tech,L2,23,May 26,23,0,0
+DE-Tech-L2,DE,Tech,L2,24,Jun 26,23,0,0
+DE-Tech-L3,DE,Tech,L3,1,Jul 24,22,0,0
+DE-Tech-L3,DE,Tech,L3,2,Aug 24,22,0,0
+DE-Tech-L3,DE,Tech,L3,3,Sep 24,22,0,0
+DE-Tech-L3,DE,Tech,L3,4,Oct 24,22,0,0
+DE-Tech-L3,DE,Tech,L3,5,Nov 24,22,0,0
+DE-Tech-L3,DE,Tech,L3,6,Dec 24,22,0,0
+DE-Tech-L3,DE,Tech,L3,7,Jan 25,22,0,0
+DE-Tech-L3,DE,Tech,L3,8,Feb 25,22,0,0
+DE-Tech-L3,DE,Tech,L3,9,Mar 25,22,0,0
+DE-Tech-L3,DE,Tech,L3,10,Apr 25,22,0,0
+DE-Tech-L3,DE,Tech,L3,11,May 25,22,0,1
+DE-Tech-L3,DE,Tech,L3,12,Jun 25,22,0,0
+DE-Tech-L3,DE,Tech,L3,13,Jul 25,22,0,0
+DE-Tech-L3,DE,Tech,L3,14,Aug 25,22,0,1
+DE-Tech-L3,DE,Tech,L3,15,Sep 25,22,0,0
+DE-Tech-L3,DE,Tech,L3,16,Oct 25,22,0,0
+DE-Tech-L3,DE,Tech,L3,17,Nov 25,22,0,0
+DE-Tech-L3,DE,Tech,L3,18,Dec 25,22,0,1
+DE-Tech-L3,DE,Tech,L3,19,Jan 26,22,0,0
+DE-Tech-L3,DE,Tech,L3,20,Feb 26,22,0,1
+DE-Tech-L3,DE,Tech,L3,21,Mar 26,22,0,0
+DE-Tech-L3,DE,Tech,L3,22,Apr 26,22,0,0
+DE-Tech-L3,DE,Tech,L3,23,May 26,22,0,0
+DE-Tech-L3,DE,Tech,L3,24,Jun 26,22,0,0
+DE-Tech-L4,DE,Tech,L4,1,Jul 24,20,0,0
+DE-Tech-L4,DE,Tech,L4,2,Aug 24,20,0,0
+DE-Tech-L4,DE,Tech,L4,3,Sep 24,20,0,0
+DE-Tech-L4,DE,Tech,L4,4,Oct 24,20,0,0
+DE-Tech-L4,DE,Tech,L4,5,Nov 24,20,0,1
+DE-Tech-L4,DE,Tech,L4,6,Dec 24,20,0,0
+DE-Tech-L4,DE,Tech,L4,7,Jan 25,20,0,1
+DE-Tech-L4,DE,Tech,L4,8,Feb 25,20,0,1
+DE-Tech-L4,DE,Tech,L4,9,Mar 25,20,0,0
+DE-Tech-L4,DE,Tech,L4,10,Apr 25,20,0,0
+DE-Tech-L4,DE,Tech,L4,11,May 25,20,0,0
+DE-Tech-L4,DE,Tech,L4,12,Jun 25,20,0,0
+DE-Tech-L4,DE,Tech,L4,13,Jul 25,20,0,0
+DE-Tech-L4,DE,Tech,L4,14,Aug 25,20,0,0
+DE-Tech-L4,DE,Tech,L4,15,Sep 25,20,0,0
+DE-Tech-L4,DE,Tech,L4,16,Oct 25,20,0,1
+DE-Tech-L4,DE,Tech,L4,17,Nov 25,20,0,0
+DE-Tech-L4,DE,Tech,L4,18,Dec 25,20,0,1
+DE-Tech-L4,DE,Tech,L4,19,Jan 26,20,0,1
+DE-Tech-L4,DE,Tech,L4,20,Feb 26,20,0,0
+DE-Tech-L4,DE,Tech,L4,21,Mar 26,20,0,0
+DE-Tech-L4,DE,Tech,L4,22,Apr 26,20,0,0
+DE-Tech-L4,DE,Tech,L4,23,May 26,20,0,0
+DE-Tech-L4,DE,Tech,L4,24,Jun 26,20,0,1
+ES-Customer Service-L1,ES,Customer Service,L1,1,Jul 24,38,1,1
+ES-Customer Service-L1,ES,Customer Service,L1,2,Aug 24,38,1,1
+ES-Customer Service-L1,ES,Customer Service,L1,3,Sep 24,38,1,2
+ES-Customer Service-L1,ES,Customer Service,L1,4,Oct 24,38,1,0
+ES-Customer Service-L1,ES,Customer Service,L1,5,Nov 24,38,1,0
+ES-Customer Service-L1,ES,Customer Service,L1,6,Dec 24,38,1,0
+ES-Customer Service-L1,ES,Customer Service,L1,7,Jan 25,38,1,1
+ES-Customer Service-L1,ES,Customer Service,L1,8,Feb 25,38,1,0
+ES-Customer Service-L1,ES,Customer Service,L1,9,Mar 25,38,1,1
+ES-Customer Service-L1,ES,Customer Service,L1,10,Apr 25,38,1,1
+ES-Customer Service-L1,ES,Customer Service,L1,11,May 25,38,1,1
+ES-Customer Service-L1,ES,Customer Service,L1,12,Jun 25,38,1,1
+ES-Customer Service-L1,ES,Customer Service,L1,13,Jul 25,38,1,0
+ES-Customer Service-L1,ES,Customer Service,L1,14,Aug 25,38,1,0
+ES-Customer Service-L1,ES,Customer Service,L1,15,Sep 25,38,1,1
+ES-Customer Service-L1,ES,Customer Service,L1,16,Oct 25,38,1,0
+ES-Customer Service-L1,ES,Customer Service,L1,17,Nov 25,38,1,0
+ES-Customer Service-L1,ES,Customer Service,L1,18,Dec 25,38,1,0
+ES-Customer Service-L1,ES,Customer Service,L1,19,Jan 26,38,1,0
+ES-Customer Service-L1,ES,Customer Service,L1,20,Feb 26,38,1,0
+ES-Customer Service-L1,ES,Customer Service,L1,21,Mar 26,38,1,0
+ES-Customer Service-L1,ES,Customer Service,L1,22,Apr 26,38,1,1
+ES-Customer Service-L1,ES,Customer Service,L1,23,May 26,38,1,1
+ES-Customer Service-L1,ES,Customer Service,L1,24,Jun 26,38,1,1
+ES-Customer Service-L2,ES,Customer Service,L2,1,Jul 24,44,1,1
+ES-Customer Service-L2,ES,Customer Service,L2,2,Aug 24,44,1,1
+ES-Customer Service-L2,ES,Customer Service,L2,3,Sep 24,44,1,1
+ES-Customer Service-L2,ES,Customer Service,L2,4,Oct 24,44,1,0
+ES-Customer Service-L2,ES,Customer Service,L2,5,Nov 24,44,1,3
+ES-Customer Service-L2,ES,Customer Service,L2,6,Dec 24,44,1,0
+ES-Customer Service-L2,ES,Customer Service,L2,7,Jan 25,44,1,3
+ES-Customer Service-L2,ES,Customer Service,L2,8,Feb 25,44,1,1
+ES-Customer Service-L2,ES,Customer Service,L2,9,Mar 25,44,1,3
+ES-Customer Service-L2,ES,Customer Service,L2,10,Apr 25,44,1,0
+ES-Customer Service-L2,ES,Customer Service,L2,11,May 25,44,1,1
+ES-Customer Service-L2,ES,Customer Service,L2,12,Jun 25,44,1,1
+ES-Customer Service-L2,ES,Customer Service,L2,13,Jul 25,44,1,0
+ES-Customer Service-L2,ES,Customer Service,L2,14,Aug 25,44,1,1
+ES-Customer Service-L2,ES,Customer Service,L2,15,Sep 25,44,1,0
+ES-Customer Service-L2,ES,Customer Service,L2,16,Oct 25,44,1,1
+ES-Customer Service-L2,ES,Customer Service,L2,17,Nov 25,44,1,1
+ES-Customer Service-L2,ES,Customer Service,L2,18,Dec 25,44,1,1
+ES-Customer Service-L2,ES,Customer Service,L2,19,Jan 26,44,1,0
+ES-Customer Service-L2,ES,Customer Service,L2,20,Feb 26,44,1,1
+ES-Customer Service-L2,ES,Customer Service,L2,21,Mar 26,44,1,0
+ES-Customer Service-L2,ES,Customer Service,L2,22,Apr 26,44,1,0
+ES-Customer Service-L2,ES,Customer Service,L2,23,May 26,44,1,1
+ES-Customer Service-L2,ES,Customer Service,L2,24,Jun 26,44,1,1
+ES-Customer Service-L3,ES,Customer Service,L3,1,Jul 24,34,0,0
+ES-Customer Service-L3,ES,Customer Service,L3,2,Aug 24,34,0,0
+ES-Customer Service-L3,ES,Customer Service,L3,3,Sep 24,34,0,0
+ES-Customer Service-L3,ES,Customer Service,L3,4,Oct 24,34,0,0
+ES-Customer Service-L3,ES,Customer Service,L3,5,Nov 24,34,0,0
+ES-Customer Service-L3,ES,Customer Service,L3,6,Dec 24,34,0,0
+ES-Customer Service-L3,ES,Customer Service,L3,7,Jan 25,34,0,2
+ES-Customer Service-L3,ES,Customer Service,L3,8,Feb 25,34,0,2
+ES-Customer Service-L3,ES,Customer Service,L3,9,Mar 25,34,0,1
+ES-Customer Service-L3,ES,Customer Service,L3,10,Apr 25,34,0,0
+ES-Customer Service-L3,ES,Customer Service,L3,11,May 25,34,0,0
+ES-Customer Service-L3,ES,Customer Service,L3,12,Jun 25,34,0,0
+ES-Customer Service-L3,ES,Customer Service,L3,13,Jul 25,34,0,1
+ES-Customer Service-L3,ES,Customer Service,L3,14,Aug 25,34,0,1
+ES-Customer Service-L3,ES,Customer Service,L3,15,Sep 25,34,0,2
+ES-Customer Service-L3,ES,Customer Service,L3,16,Oct 25,34,0,1
+ES-Customer Service-L3,ES,Customer Service,L3,17,Nov 25,34,0,2
+ES-Customer Service-L3,ES,Customer Service,L3,18,Dec 25,34,0,2
+ES-Customer Service-L3,ES,Customer Service,L3,19,Jan 26,34,0,0
+ES-Customer Service-L3,ES,Customer Service,L3,20,Feb 26,34,0,2
+ES-Customer Service-L3,ES,Customer Service,L3,21,Mar 26,34,0,1
+ES-Customer Service-L3,ES,Customer Service,L3,22,Apr 26,34,0,2
+ES-Customer Service-L3,ES,Customer Service,L3,23,May 26,34,0,0
+ES-Customer Service-L3,ES,Customer Service,L3,24,Jun 26,34,0,0
+ES-Customer Service-L4,ES,Customer Service,L4,1,Jul 24,22,0,0
+ES-Customer Service-L4,ES,Customer Service,L4,2,Aug 24,22,0,0
+ES-Customer Service-L4,ES,Customer Service,L4,3,Sep 24,22,0,1
+ES-Customer Service-L4,ES,Customer Service,L4,4,Oct 24,22,0,0
+ES-Customer Service-L4,ES,Customer Service,L4,5,Nov 24,22,0,0
+ES-Customer Service-L4,ES,Customer Service,L4,6,Dec 24,22,0,0
+ES-Customer Service-L4,ES,Customer Service,L4,7,Jan 25,22,0,0
+ES-Customer Service-L4,ES,Customer Service,L4,8,Feb 25,22,0,0
+ES-Customer Service-L4,ES,Customer Service,L4,9,Mar 25,22,0,0
+ES-Customer Service-L4,ES,Customer Service,L4,10,Apr 25,22,0,2
+ES-Customer Service-L4,ES,Customer Service,L4,11,May 25,22,0,0
+ES-Customer Service-L4,ES,Customer Service,L4,12,Jun 25,22,0,0
+ES-Customer Service-L4,ES,Customer Service,L4,13,Jul 25,22,0,1
+ES-Customer Service-L4,ES,Customer Service,L4,14,Aug 25,22,0,0
+ES-Customer Service-L4,ES,Customer Service,L4,15,Sep 25,22,0,0
+ES-Customer Service-L4,ES,Customer Service,L4,16,Oct 25,22,0,0
+ES-Customer Service-L4,ES,Customer Service,L4,17,Nov 25,22,0,0
+ES-Customer Service-L4,ES,Customer Service,L4,18,Dec 25,22,0,0
+ES-Customer Service-L4,ES,Customer Service,L4,19,Jan 26,22,0,0
+ES-Customer Service-L4,ES,Customer Service,L4,20,Feb 26,22,0,1
+ES-Customer Service-L4,ES,Customer Service,L4,21,Mar 26,22,0,0
+ES-Customer Service-L4,ES,Customer Service,L4,22,Apr 26,22,0,0
+ES-Customer Service-L4,ES,Customer Service,L4,23,May 26,22,0,0
+ES-Customer Service-L4,ES,Customer Service,L4,24,Jun 26,22,0,0
+ES-Customer Service-L5,ES,Customer Service,L5,1,Jul 24,8,0,0
+ES-Customer Service-L5,ES,Customer Service,L5,2,Aug 24,8,0,0
+ES-Customer Service-L5,ES,Customer Service,L5,3,Sep 24,8,0,0
+ES-Customer Service-L5,ES,Customer Service,L5,4,Oct 24,8,0,0
+ES-Customer Service-L5,ES,Customer Service,L5,5,Nov 24,8,0,0
+ES-Customer Service-L5,ES,Customer Service,L5,6,Dec 24,8,0,0
+ES-Customer Service-L5,ES,Customer Service,L5,7,Jan 25,8,0,1
+ES-Customer Service-L5,ES,Customer Service,L5,8,Feb 25,8,0,0
+ES-Customer Service-L5,ES,Customer Service,L5,9,Mar 25,8,0,0
+ES-Customer Service-L5,ES,Customer Service,L5,10,Apr 25,8,0,0
+ES-Customer Service-L5,ES,Customer Service,L5,11,May 25,8,0,0
+ES-Customer Service-L5,ES,Customer Service,L5,12,Jun 25,8,0,0
+ES-Customer Service-L5,ES,Customer Service,L5,13,Jul 25,8,0,0
+ES-Customer Service-L5,ES,Customer Service,L5,14,Aug 25,8,0,0
+ES-Customer Service-L5,ES,Customer Service,L5,15,Sep 25,8,0,0
+ES-Customer Service-L5,ES,Customer Service,L5,16,Oct 25,8,0,0
+ES-Customer Service-L5,ES,Customer Service,L5,17,Nov 25,8,0,0
+ES-Customer Service-L5,ES,Customer Service,L5,18,Dec 25,8,0,0
+ES-Customer Service-L5,ES,Customer Service,L5,19,Jan 26,8,0,0
+ES-Customer Service-L5,ES,Customer Service,L5,20,Feb 26,8,0,0
+ES-Customer Service-L5,ES,Customer Service,L5,21,Mar 26,8,0,0
+ES-Customer Service-L5,ES,Customer Service,L5,22,Apr 26,8,0,0
+ES-Customer Service-L5,ES,Customer Service,L5,23,May 26,8,0,0
+ES-Customer Service-L5,ES,Customer Service,L5,24,Jun 26,8,0,1
+ES-Finance-L1,ES,Finance,L1,1,Jul 24,12,1,0
+ES-Finance-L1,ES,Finance,L1,2,Aug 24,12,1,1
+ES-Finance-L1,ES,Finance,L1,3,Sep 24,12,1,0
+ES-Finance-L1,ES,Finance,L1,4,Oct 24,12,1,0
+ES-Finance-L1,ES,Finance,L1,5,Nov 24,12,1,1
+ES-Finance-L1,ES,Finance,L1,6,Dec 24,12,1,0
+ES-Finance-L1,ES,Finance,L1,7,Jan 25,12,1,0
+ES-Finance-L1,ES,Finance,L1,8,Feb 25,12,1,0
+ES-Finance-L1,ES,Finance,L1,9,Mar 25,12,1,0
+ES-Finance-L1,ES,Finance,L1,10,Apr 25,12,1,0
+ES-Finance-L1,ES,Finance,L1,11,May 25,12,1,0
+ES-Finance-L1,ES,Finance,L1,12,Jun 25,12,1,1
+ES-Finance-L1,ES,Finance,L1,13,Jul 25,12,1,0
+ES-Finance-L1,ES,Finance,L1,14,Aug 25,12,1,0
+ES-Finance-L1,ES,Finance,L1,15,Sep 25,12,1,0
+ES-Finance-L1,ES,Finance,L1,16,Oct 25,12,1,1
+ES-Finance-L1,ES,Finance,L1,17,Nov 25,12,1,1
+ES-Finance-L1,ES,Finance,L1,18,Dec 25,12,1,1
+ES-Finance-L1,ES,Finance,L1,19,Jan 26,12,1,0
+ES-Finance-L1,ES,Finance,L1,20,Feb 26,12,1,1
+ES-Finance-L1,ES,Finance,L1,21,Mar 26,12,1,0
+ES-Finance-L1,ES,Finance,L1,22,Apr 26,12,1,0
+ES-Finance-L1,ES,Finance,L1,23,May 26,12,1,0
+ES-Finance-L1,ES,Finance,L1,24,Jun 26,12,1,0
+ES-Finance-L2,ES,Finance,L2,1,Jul 24,14,0,0
+ES-Finance-L2,ES,Finance,L2,2,Aug 24,14,0,0
+ES-Finance-L2,ES,Finance,L2,3,Sep 24,14,0,1
+ES-Finance-L2,ES,Finance,L2,4,Oct 24,14,0,0
+ES-Finance-L2,ES,Finance,L2,5,Nov 24,14,0,0
+ES-Finance-L2,ES,Finance,L2,6,Dec 24,14,0,2
+ES-Finance-L2,ES,Finance,L2,7,Jan 25,14,0,0
+ES-Finance-L2,ES,Finance,L2,8,Feb 25,14,0,1
+ES-Finance-L2,ES,Finance,L2,9,Mar 25,14,0,0
+ES-Finance-L2,ES,Finance,L2,10,Apr 25,14,0,0
+ES-Finance-L2,ES,Finance,L2,11,May 25,14,0,0
+ES-Finance-L2,ES,Finance,L2,12,Jun 25,14,0,0
+ES-Finance-L2,ES,Finance,L2,13,Jul 25,14,0,0
+ES-Finance-L2,ES,Finance,L2,14,Aug 25,14,0,0
+ES-Finance-L2,ES,Finance,L2,15,Sep 25,14,0,0
+ES-Finance-L2,ES,Finance,L2,16,Oct 25,14,0,0
+ES-Finance-L2,ES,Finance,L2,17,Nov 25,14,0,0
+ES-Finance-L2,ES,Finance,L2,18,Dec 25,14,0,0
+ES-Finance-L2,ES,Finance,L2,19,Jan 26,14,0,0
+ES-Finance-L2,ES,Finance,L2,20,Feb 26,14,0,0
+ES-Finance-L2,ES,Finance,L2,21,Mar 26,14,0,0
+ES-Finance-L2,ES,Finance,L2,22,Apr 26,14,0,0
+ES-Finance-L2,ES,Finance,L2,23,May 26,14,0,0
+ES-Finance-L2,ES,Finance,L2,24,Jun 26,14,0,0
+ES-Finance-L3,ES,Finance,L3,1,Jul 24,8,0,0
+ES-Finance-L3,ES,Finance,L3,2,Aug 24,8,0,1
+ES-Finance-L3,ES,Finance,L3,3,Sep 24,8,0,1
+ES-Finance-L3,ES,Finance,L3,4,Oct 24,8,0,0
+ES-Finance-L3,ES,Finance,L3,5,Nov 24,8,0,0
+ES-Finance-L3,ES,Finance,L3,6,Dec 24,8,0,0
+ES-Finance-L3,ES,Finance,L3,7,Jan 25,8,0,0
+ES-Finance-L3,ES,Finance,L3,8,Feb 25,8,0,0
+ES-Finance-L3,ES,Finance,L3,9,Mar 25,8,0,0
+ES-Finance-L3,ES,Finance,L3,10,Apr 25,8,0,0
+ES-Finance-L3,ES,Finance,L3,11,May 25,8,0,0
+ES-Finance-L3,ES,Finance,L3,12,Jun 25,8,0,0
+ES-Finance-L3,ES,Finance,L3,13,Jul 25,8,0,0
+ES-Finance-L3,ES,Finance,L3,14,Aug 25,8,0,1
+ES-Finance-L3,ES,Finance,L3,15,Sep 25,8,0,1
+ES-Finance-L3,ES,Finance,L3,16,Oct 25,8,0,0
+ES-Finance-L3,ES,Finance,L3,17,Nov 25,8,0,0
+ES-Finance-L3,ES,Finance,L3,18,Dec 25,8,0,0
+ES-Finance-L3,ES,Finance,L3,19,Jan 26,8,0,0
+ES-Finance-L3,ES,Finance,L3,20,Feb 26,8,0,0
+ES-Finance-L3,ES,Finance,L3,21,Mar 26,8,0,0
+ES-Finance-L3,ES,Finance,L3,22,Apr 26,8,0,0
+ES-Finance-L3,ES,Finance,L3,23,May 26,8,0,0
+ES-Finance-L3,ES,Finance,L3,24,Jun 26,8,0,0
+ES-Finance-L4,ES,Finance,L4,1,Jul 24,6,1,0
+ES-Finance-L4,ES,Finance,L4,2,Aug 24,6,1,0
+ES-Finance-L4,ES,Finance,L4,3,Sep 24,6,1,0
+ES-Finance-L4,ES,Finance,L4,4,Oct 24,6,1,0
+ES-Finance-L4,ES,Finance,L4,5,Nov 24,6,1,0
+ES-Finance-L4,ES,Finance,L4,6,Dec 24,6,1,0
+ES-Finance-L4,ES,Finance,L4,7,Jan 25,6,1,0
+ES-Finance-L4,ES,Finance,L4,8,Feb 25,6,1,1
+ES-Finance-L4,ES,Finance,L4,9,Mar 25,6,1,1
+ES-Finance-L4,ES,Finance,L4,10,Apr 25,6,1,0
+ES-Finance-L4,ES,Finance,L4,11,May 25,6,1,0
+ES-Finance-L4,ES,Finance,L4,12,Jun 25,6,1,0
+ES-Finance-L4,ES,Finance,L4,13,Jul 25,6,1,0
+ES-Finance-L4,ES,Finance,L4,14,Aug 25,6,1,0
+ES-Finance-L4,ES,Finance,L4,15,Sep 25,6,1,0
+ES-Finance-L4,ES,Finance,L4,16,Oct 25,6,1,0
+ES-Finance-L4,ES,Finance,L4,17,Nov 25,6,1,0
+ES-Finance-L4,ES,Finance,L4,18,Dec 25,6,1,0
+ES-Finance-L4,ES,Finance,L4,19,Jan 26,6,1,0
+ES-Finance-L4,ES,Finance,L4,20,Feb 26,6,1,0
+ES-Finance-L4,ES,Finance,L4,21,Mar 26,6,1,0
+ES-Finance-L4,ES,Finance,L4,22,Apr 26,6,1,0
+ES-Finance-L4,ES,Finance,L4,23,May 26,6,1,0
+ES-Finance-L4,ES,Finance,L4,24,Jun 26,6,1,0
+ES-HR-L1,ES,HR,L1,1,Jul 24,10,0,0
+ES-HR-L1,ES,HR,L1,2,Aug 24,10,0,0
+ES-HR-L1,ES,HR,L1,3,Sep 24,10,0,0
+ES-HR-L1,ES,HR,L1,4,Oct 24,10,0,0
+ES-HR-L1,ES,HR,L1,5,Nov 24,10,0,0
+ES-HR-L1,ES,HR,L1,6,Dec 24,10,0,0
+ES-HR-L1,ES,HR,L1,7,Jan 25,10,0,0
+ES-HR-L1,ES,HR,L1,8,Feb 25,10,0,0
+ES-HR-L1,ES,HR,L1,9,Mar 25,10,0,0
+ES-HR-L1,ES,HR,L1,10,Apr 25,10,0,0
+ES-HR-L1,ES,HR,L1,11,May 25,10,0,0
+ES-HR-L1,ES,HR,L1,12,Jun 25,10,0,1
+ES-HR-L1,ES,HR,L1,13,Jul 25,10,0,0
+ES-HR-L1,ES,HR,L1,14,Aug 25,10,0,0
+ES-HR-L1,ES,HR,L1,15,Sep 25,10,0,0
+ES-HR-L1,ES,HR,L1,16,Oct 25,10,0,0
+ES-HR-L1,ES,HR,L1,17,Nov 25,10,0,0
+ES-HR-L1,ES,HR,L1,18,Dec 25,10,0,0
+ES-HR-L1,ES,HR,L1,19,Jan 26,10,0,0
+ES-HR-L1,ES,HR,L1,20,Feb 26,10,0,0
+ES-HR-L1,ES,HR,L1,21,Mar 26,10,0,0
+ES-HR-L1,ES,HR,L1,22,Apr 26,10,0,0
+ES-HR-L1,ES,HR,L1,23,May 26,10,0,0
+ES-HR-L1,ES,HR,L1,24,Jun 26,10,0,0
+ES-HR-L2,ES,HR,L2,1,Jul 24,13,0,0
+ES-HR-L2,ES,HR,L2,2,Aug 24,13,0,0
+ES-HR-L2,ES,HR,L2,3,Sep 24,13,0,0
+ES-HR-L2,ES,HR,L2,4,Oct 24,13,0,0
+ES-HR-L2,ES,HR,L2,5,Nov 24,13,0,0
+ES-HR-L2,ES,HR,L2,6,Dec 24,13,0,0
+ES-HR-L2,ES,HR,L2,7,Jan 25,13,0,0
+ES-HR-L2,ES,HR,L2,8,Feb 25,13,0,1
+ES-HR-L2,ES,HR,L2,9,Mar 25,13,0,0
+ES-HR-L2,ES,HR,L2,10,Apr 25,13,0,0
+ES-HR-L2,ES,HR,L2,11,May 25,13,0,0
+ES-HR-L2,ES,HR,L2,12,Jun 25,13,0,0
+ES-HR-L2,ES,HR,L2,13,Jul 25,13,0,0
+ES-HR-L2,ES,HR,L2,14,Aug 25,13,0,0
+ES-HR-L2,ES,HR,L2,15,Sep 25,13,0,0
+ES-HR-L2,ES,HR,L2,16,Oct 25,13,0,0
+ES-HR-L2,ES,HR,L2,17,Nov 25,13,0,0
+ES-HR-L2,ES,HR,L2,18,Dec 25,13,0,0
+ES-HR-L2,ES,HR,L2,19,Jan 26,13,0,0
+ES-HR-L2,ES,HR,L2,20,Feb 26,13,0,0
+ES-HR-L2,ES,HR,L2,21,Mar 26,13,0,0
+ES-HR-L2,ES,HR,L2,22,Apr 26,13,0,0
+ES-HR-L2,ES,HR,L2,23,May 26,13,0,0
+ES-HR-L2,ES,HR,L2,24,Jun 26,13,0,0
+ES-HR-L3,ES,HR,L3,1,Jul 24,13,1,0
+ES-HR-L3,ES,HR,L3,2,Aug 24,13,1,1
+ES-HR-L3,ES,HR,L3,3,Sep 24,13,1,0
+ES-HR-L3,ES,HR,L3,4,Oct 24,13,1,0
+ES-HR-L3,ES,HR,L3,5,Nov 24,13,1,0
+ES-HR-L3,ES,HR,L3,6,Dec 24,13,1,0
+ES-HR-L3,ES,HR,L3,7,Jan 25,13,1,0
+ES-HR-L3,ES,HR,L3,8,Feb 25,13,1,0
+ES-HR-L3,ES,HR,L3,9,Mar 25,13,1,1
+ES-HR-L3,ES,HR,L3,10,Apr 25,13,1,0
+ES-HR-L3,ES,HR,L3,11,May 25,13,1,0
+ES-HR-L3,ES,HR,L3,12,Jun 25,13,1,0
+ES-HR-L3,ES,HR,L3,13,Jul 25,13,1,0
+ES-HR-L3,ES,HR,L3,14,Aug 25,13,1,0
+ES-HR-L3,ES,HR,L3,15,Sep 25,13,1,0
+ES-HR-L3,ES,HR,L3,16,Oct 25,13,1,0
+ES-HR-L3,ES,HR,L3,17,Nov 25,13,1,0
+ES-HR-L3,ES,HR,L3,18,Dec 25,13,1,0
+ES-HR-L3,ES,HR,L3,19,Jan 26,13,1,0
+ES-HR-L3,ES,HR,L3,20,Feb 26,13,1,0
+ES-HR-L3,ES,HR,L3,21,Mar 26,13,1,0
+ES-HR-L3,ES,HR,L3,22,Apr 26,13,1,0
+ES-HR-L3,ES,HR,L3,23,May 26,13,1,0
+ES-HR-L3,ES,HR,L3,24,Jun 26,13,1,0
+ES-Operations-L1,ES,Operations,L1,1,Jul 24,27,1,0
+ES-Operations-L1,ES,Operations,L1,2,Aug 24,27,1,0
+ES-Operations-L1,ES,Operations,L1,3,Sep 24,27,1,2
+ES-Operations-L1,ES,Operations,L1,4,Oct 24,27,1,0
+ES-Operations-L1,ES,Operations,L1,5,Nov 24,27,1,0
+ES-Operations-L1,ES,Operations,L1,6,Dec 24,27,1,0
+ES-Operations-L1,ES,Operations,L1,7,Jan 25,27,1,0
+ES-Operations-L1,ES,Operations,L1,8,Feb 25,27,1,0
+ES-Operations-L1,ES,Operations,L1,9,Mar 25,27,1,2
+ES-Operations-L1,ES,Operations,L1,10,Apr 25,27,1,0
+ES-Operations-L1,ES,Operations,L1,11,May 25,27,1,0
+ES-Operations-L1,ES,Operations,L1,12,Jun 25,27,1,0
+ES-Operations-L1,ES,Operations,L1,13,Jul 25,27,1,0
+ES-Operations-L1,ES,Operations,L1,14,Aug 25,27,1,0
+ES-Operations-L1,ES,Operations,L1,15,Sep 25,27,1,0
+ES-Operations-L1,ES,Operations,L1,16,Oct 25,27,1,0
+ES-Operations-L1,ES,Operations,L1,17,Nov 25,27,1,0
+ES-Operations-L1,ES,Operations,L1,18,Dec 25,27,1,0
+ES-Operations-L1,ES,Operations,L1,19,Jan 26,27,1,1
+ES-Operations-L1,ES,Operations,L1,20,Feb 26,27,1,0
+ES-Operations-L1,ES,Operations,L1,21,Mar 26,27,1,1
+ES-Operations-L1,ES,Operations,L1,22,Apr 26,27,1,1
+ES-Operations-L1,ES,Operations,L1,23,May 26,27,1,1
+ES-Operations-L1,ES,Operations,L1,24,Jun 26,27,1,0
+ES-Operations-L2,ES,Operations,L2,1,Jul 24,36,1,0
+ES-Operations-L2,ES,Operations,L2,2,Aug 24,36,1,0
+ES-Operations-L2,ES,Operations,L2,3,Sep 24,36,1,0
+ES-Operations-L2,ES,Operations,L2,4,Oct 24,36,1,0
+ES-Operations-L2,ES,Operations,L2,5,Nov 24,36,1,1
+ES-Operations-L2,ES,Operations,L2,6,Dec 24,36,1,1
+ES-Operations-L2,ES,Operations,L2,7,Jan 25,36,1,0
+ES-Operations-L2,ES,Operations,L2,8,Feb 25,36,1,0
+ES-Operations-L2,ES,Operations,L2,9,Mar 25,36,1,0
+ES-Operations-L2,ES,Operations,L2,10,Apr 25,36,1,0
+ES-Operations-L2,ES,Operations,L2,11,May 25,36,1,0
+ES-Operations-L2,ES,Operations,L2,12,Jun 25,36,1,0
+ES-Operations-L2,ES,Operations,L2,13,Jul 25,36,1,0
+ES-Operations-L2,ES,Operations,L2,14,Aug 25,36,1,0
+ES-Operations-L2,ES,Operations,L2,15,Sep 25,36,1,1
+ES-Operations-L2,ES,Operations,L2,16,Oct 25,36,1,1
+ES-Operations-L2,ES,Operations,L2,17,Nov 25,36,1,0
+ES-Operations-L2,ES,Operations,L2,18,Dec 25,36,1,2
+ES-Operations-L2,ES,Operations,L2,19,Jan 26,36,1,1
+ES-Operations-L2,ES,Operations,L2,20,Feb 26,36,1,1
+ES-Operations-L2,ES,Operations,L2,21,Mar 26,36,1,0
+ES-Operations-L2,ES,Operations,L2,22,Apr 26,36,1,0
+ES-Operations-L2,ES,Operations,L2,23,May 26,36,1,0
+ES-Operations-L2,ES,Operations,L2,24,Jun 26,36,1,0
+ES-Operations-L3,ES,Operations,L3,1,Jul 24,24,1,1
+ES-Operations-L3,ES,Operations,L3,2,Aug 24,24,1,0
+ES-Operations-L3,ES,Operations,L3,3,Sep 24,24,1,0
+ES-Operations-L3,ES,Operations,L3,4,Oct 24,24,1,1
+ES-Operations-L3,ES,Operations,L3,5,Nov 24,24,1,0
+ES-Operations-L3,ES,Operations,L3,6,Dec 24,24,1,0
+ES-Operations-L3,ES,Operations,L3,7,Jan 25,24,1,0
+ES-Operations-L3,ES,Operations,L3,8,Feb 25,24,1,0
+ES-Operations-L3,ES,Operations,L3,9,Mar 25,24,1,0
+ES-Operations-L3,ES,Operations,L3,10,Apr 25,24,1,0
+ES-Operations-L3,ES,Operations,L3,11,May 25,24,1,0
+ES-Operations-L3,ES,Operations,L3,12,Jun 25,24,1,0
+ES-Operations-L3,ES,Operations,L3,13,Jul 25,24,1,0
+ES-Operations-L3,ES,Operations,L3,14,Aug 25,24,1,0
+ES-Operations-L3,ES,Operations,L3,15,Sep 25,24,1,0
+ES-Operations-L3,ES,Operations,L3,16,Oct 25,24,1,1
+ES-Operations-L3,ES,Operations,L3,17,Nov 25,24,1,0
+ES-Operations-L3,ES,Operations,L3,18,Dec 25,24,1,0
+ES-Operations-L3,ES,Operations,L3,19,Jan 26,24,1,0
+ES-Operations-L3,ES,Operations,L3,20,Feb 26,24,1,2
+ES-Operations-L3,ES,Operations,L3,21,Mar 26,24,1,0
+ES-Operations-L3,ES,Operations,L3,22,Apr 26,24,1,1
+ES-Operations-L3,ES,Operations,L3,23,May 26,24,1,0
+ES-Operations-L3,ES,Operations,L3,24,Jun 26,24,1,1
+ES-Operations-L4,ES,Operations,L4,1,Jul 24,15,0,0
+ES-Operations-L4,ES,Operations,L4,2,Aug 24,15,0,0
+ES-Operations-L4,ES,Operations,L4,3,Sep 24,15,0,0
+ES-Operations-L4,ES,Operations,L4,4,Oct 24,15,0,0
+ES-Operations-L4,ES,Operations,L4,5,Nov 24,15,0,0
+ES-Operations-L4,ES,Operations,L4,6,Dec 24,15,0,0
+ES-Operations-L4,ES,Operations,L4,7,Jan 25,15,0,0
+ES-Operations-L4,ES,Operations,L4,8,Feb 25,15,0,0
+ES-Operations-L4,ES,Operations,L4,9,Mar 25,15,0,0
+ES-Operations-L4,ES,Operations,L4,10,Apr 25,15,0,0
+ES-Operations-L4,ES,Operations,L4,11,May 25,15,0,0
+ES-Operations-L4,ES,Operations,L4,12,Jun 25,15,0,0
+ES-Operations-L4,ES,Operations,L4,13,Jul 25,15,0,1
+ES-Operations-L4,ES,Operations,L4,14,Aug 25,15,0,0
+ES-Operations-L4,ES,Operations,L4,15,Sep 25,15,0,0
+ES-Operations-L4,ES,Operations,L4,16,Oct 25,15,0,0
+ES-Operations-L4,ES,Operations,L4,17,Nov 25,15,0,0
+ES-Operations-L4,ES,Operations,L4,18,Dec 25,15,0,0
+ES-Operations-L4,ES,Operations,L4,19,Jan 26,15,0,0
+ES-Operations-L4,ES,Operations,L4,20,Feb 26,15,0,0
+ES-Operations-L4,ES,Operations,L4,21,Mar 26,15,0,0
+ES-Operations-L4,ES,Operations,L4,22,Apr 26,15,0,1
+ES-Operations-L4,ES,Operations,L4,23,May 26,15,0,1
+ES-Operations-L4,ES,Operations,L4,24,Jun 26,15,0,0
+ES-Operations-L5,ES,Operations,L5,1,Jul 24,7,0,0
+ES-Operations-L5,ES,Operations,L5,2,Aug 24,7,0,0
+ES-Operations-L5,ES,Operations,L5,3,Sep 24,7,0,0
+ES-Operations-L5,ES,Operations,L5,4,Oct 24,7,0,0
+ES-Operations-L5,ES,Operations,L5,5,Nov 24,7,0,0
+ES-Operations-L5,ES,Operations,L5,6,Dec 24,7,0,0
+ES-Operations-L5,ES,Operations,L5,7,Jan 25,7,0,0
+ES-Operations-L5,ES,Operations,L5,8,Feb 25,7,0,0
+ES-Operations-L5,ES,Operations,L5,9,Mar 25,7,0,0
+ES-Operations-L5,ES,Operations,L5,10,Apr 25,7,0,0
+ES-Operations-L5,ES,Operations,L5,11,May 25,7,0,0
+ES-Operations-L5,ES,Operations,L5,12,Jun 25,7,0,0
+ES-Operations-L5,ES,Operations,L5,13,Jul 25,7,0,0
+ES-Operations-L5,ES,Operations,L5,14,Aug 25,7,0,0
+ES-Operations-L5,ES,Operations,L5,15,Sep 25,7,0,0
+ES-Operations-L5,ES,Operations,L5,16,Oct 25,7,0,0
+ES-Operations-L5,ES,Operations,L5,17,Nov 25,7,0,0
+ES-Operations-L5,ES,Operations,L5,18,Dec 25,7,0,0
+ES-Operations-L5,ES,Operations,L5,19,Jan 26,7,0,0
+ES-Operations-L5,ES,Operations,L5,20,Feb 26,7,0,0
+ES-Operations-L5,ES,Operations,L5,21,Mar 26,7,0,0
+ES-Operations-L5,ES,Operations,L5,22,Apr 26,7,0,0
+ES-Operations-L5,ES,Operations,L5,23,May 26,7,0,0
+ES-Operations-L5,ES,Operations,L5,24,Jun 26,7,0,0
+ES-Sales-L1,ES,Sales,L1,1,Jul 24,22,0,0
+ES-Sales-L1,ES,Sales,L1,2,Aug 24,22,0,0
+ES-Sales-L1,ES,Sales,L1,3,Sep 24,22,0,0
+ES-Sales-L1,ES,Sales,L1,4,Oct 24,22,0,0
+ES-Sales-L1,ES,Sales,L1,5,Nov 24,22,0,0
+ES-Sales-L1,ES,Sales,L1,6,Dec 24,22,0,0
+ES-Sales-L1,ES,Sales,L1,7,Jan 25,22,0,0
+ES-Sales-L1,ES,Sales,L1,8,Feb 25,22,0,0
+ES-Sales-L1,ES,Sales,L1,9,Mar 25,22,0,1
+ES-Sales-L1,ES,Sales,L1,10,Apr 25,22,0,0
+ES-Sales-L1,ES,Sales,L1,11,May 25,22,0,0
+ES-Sales-L1,ES,Sales,L1,12,Jun 25,22,0,0
+ES-Sales-L1,ES,Sales,L1,13,Jul 25,22,0,0
+ES-Sales-L1,ES,Sales,L1,14,Aug 25,22,0,0
+ES-Sales-L1,ES,Sales,L1,15,Sep 25,22,0,0
+ES-Sales-L1,ES,Sales,L1,16,Oct 25,22,0,0
+ES-Sales-L1,ES,Sales,L1,17,Nov 25,22,0,1
+ES-Sales-L1,ES,Sales,L1,18,Dec 25,22,0,0
+ES-Sales-L1,ES,Sales,L1,19,Jan 26,22,0,0
+ES-Sales-L1,ES,Sales,L1,20,Feb 26,22,0,1
+ES-Sales-L1,ES,Sales,L1,21,Mar 26,22,0,0
+ES-Sales-L1,ES,Sales,L1,22,Apr 26,22,0,0
+ES-Sales-L1,ES,Sales,L1,23,May 26,22,0,0
+ES-Sales-L1,ES,Sales,L1,24,Jun 26,22,0,0
+ES-Sales-L2,ES,Sales,L2,1,Jul 24,17,1,0
+ES-Sales-L2,ES,Sales,L2,2,Aug 24,17,1,0
+ES-Sales-L2,ES,Sales,L2,3,Sep 24,17,1,0
+ES-Sales-L2,ES,Sales,L2,4,Oct 24,17,1,0
+ES-Sales-L2,ES,Sales,L2,5,Nov 24,17,1,1
+ES-Sales-L2,ES,Sales,L2,6,Dec 24,17,1,2
+ES-Sales-L2,ES,Sales,L2,7,Jan 25,17,1,0
+ES-Sales-L2,ES,Sales,L2,8,Feb 25,17,1,0
+ES-Sales-L2,ES,Sales,L2,9,Mar 25,17,1,0
+ES-Sales-L2,ES,Sales,L2,10,Apr 25,17,1,0
+ES-Sales-L2,ES,Sales,L2,11,May 25,17,1,0
+ES-Sales-L2,ES,Sales,L2,12,Jun 25,17,1,0
+ES-Sales-L2,ES,Sales,L2,13,Jul 25,17,1,0
+ES-Sales-L2,ES,Sales,L2,14,Aug 25,17,1,0
+ES-Sales-L2,ES,Sales,L2,15,Sep 25,17,1,0
+ES-Sales-L2,ES,Sales,L2,16,Oct 25,17,1,0
+ES-Sales-L2,ES,Sales,L2,17,Nov 25,17,1,0
+ES-Sales-L2,ES,Sales,L2,18,Dec 25,17,1,0
+ES-Sales-L2,ES,Sales,L2,19,Jan 26,17,1,0
+ES-Sales-L2,ES,Sales,L2,20,Feb 26,17,1,0
+ES-Sales-L2,ES,Sales,L2,21,Mar 26,17,1,0
+ES-Sales-L2,ES,Sales,L2,22,Apr 26,17,1,0
+ES-Sales-L2,ES,Sales,L2,23,May 26,17,1,0
+ES-Sales-L2,ES,Sales,L2,24,Jun 26,17,1,0
+ES-Sales-L3,ES,Sales,L3,1,Jul 24,14,0,0
+ES-Sales-L3,ES,Sales,L3,2,Aug 24,14,0,0
+ES-Sales-L3,ES,Sales,L3,3,Sep 24,14,0,0
+ES-Sales-L3,ES,Sales,L3,4,Oct 24,14,0,0
+ES-Sales-L3,ES,Sales,L3,5,Nov 24,14,0,0
+ES-Sales-L3,ES,Sales,L3,6,Dec 24,14,0,0
+ES-Sales-L3,ES,Sales,L3,7,Jan 25,14,0,0
+ES-Sales-L3,ES,Sales,L3,8,Feb 25,14,0,0
+ES-Sales-L3,ES,Sales,L3,9,Mar 25,14,0,0
+ES-Sales-L3,ES,Sales,L3,10,Apr 25,14,0,0
+ES-Sales-L3,ES,Sales,L3,11,May 25,14,0,0
+ES-Sales-L3,ES,Sales,L3,12,Jun 25,14,0,0
+ES-Sales-L3,ES,Sales,L3,13,Jul 25,14,0,0
+ES-Sales-L3,ES,Sales,L3,14,Aug 25,14,0,0
+ES-Sales-L3,ES,Sales,L3,15,Sep 25,14,0,0
+ES-Sales-L3,ES,Sales,L3,16,Oct 25,14,0,1
+ES-Sales-L3,ES,Sales,L3,17,Nov 25,14,0,0
+ES-Sales-L3,ES,Sales,L3,18,Dec 25,14,0,0
+ES-Sales-L3,ES,Sales,L3,19,Jan 26,14,0,1
+ES-Sales-L3,ES,Sales,L3,20,Feb 26,14,0,0
+ES-Sales-L3,ES,Sales,L3,21,Mar 26,14,0,0
+ES-Sales-L3,ES,Sales,L3,22,Apr 26,14,0,0
+ES-Sales-L3,ES,Sales,L3,23,May 26,14,0,0
+ES-Sales-L3,ES,Sales,L3,24,Jun 26,14,0,0
+ES-Sales-L4,ES,Sales,L4,1,Jul 24,11,0,0
+ES-Sales-L4,ES,Sales,L4,2,Aug 24,11,0,0
+ES-Sales-L4,ES,Sales,L4,3,Sep 24,11,0,0
+ES-Sales-L4,ES,Sales,L4,4,Oct 24,11,0,0
+ES-Sales-L4,ES,Sales,L4,5,Nov 24,11,0,0
+ES-Sales-L4,ES,Sales,L4,6,Dec 24,11,0,0
+ES-Sales-L4,ES,Sales,L4,7,Jan 25,11,0,0
+ES-Sales-L4,ES,Sales,L4,8,Feb 25,11,0,0
+ES-Sales-L4,ES,Sales,L4,9,Mar 25,11,0,1
+ES-Sales-L4,ES,Sales,L4,10,Apr 25,11,0,0
+ES-Sales-L4,ES,Sales,L4,11,May 25,11,0,0
+ES-Sales-L4,ES,Sales,L4,12,Jun 25,11,0,0
+ES-Sales-L4,ES,Sales,L4,13,Jul 25,11,0,0
+ES-Sales-L4,ES,Sales,L4,14,Aug 25,11,0,0
+ES-Sales-L4,ES,Sales,L4,15,Sep 25,11,0,0
+ES-Sales-L4,ES,Sales,L4,16,Oct 25,11,0,0
+ES-Sales-L4,ES,Sales,L4,17,Nov 25,11,0,1
+ES-Sales-L4,ES,Sales,L4,18,Dec 25,11,0,0
+ES-Sales-L4,ES,Sales,L4,19,Jan 26,11,0,0
+ES-Sales-L4,ES,Sales,L4,20,Feb 26,11,0,0
+ES-Sales-L4,ES,Sales,L4,21,Mar 26,11,0,0
+ES-Sales-L4,ES,Sales,L4,22,Apr 26,11,0,0
+ES-Sales-L4,ES,Sales,L4,23,May 26,11,0,0
+ES-Sales-L4,ES,Sales,L4,24,Jun 26,11,0,0
+ES-Sales-L6,ES,Sales,L6,1,Jul 24,5,1,0
+ES-Sales-L6,ES,Sales,L6,2,Aug 24,5,1,0
+ES-Sales-L6,ES,Sales,L6,3,Sep 24,5,1,0
+ES-Sales-L6,ES,Sales,L6,4,Oct 24,5,1,0
+ES-Sales-L6,ES,Sales,L6,5,Nov 24,5,1,0
+ES-Sales-L6,ES,Sales,L6,6,Dec 24,5,1,0
+ES-Sales-L6,ES,Sales,L6,7,Jan 25,5,1,1
+ES-Sales-L6,ES,Sales,L6,8,Feb 25,5,1,0
+ES-Sales-L6,ES,Sales,L6,9,Mar 25,5,1,0
+ES-Sales-L6,ES,Sales,L6,10,Apr 25,5,1,0
+ES-Sales-L6,ES,Sales,L6,11,May 25,5,1,0
+ES-Sales-L6,ES,Sales,L6,12,Jun 25,5,1,0
+ES-Sales-L6,ES,Sales,L6,13,Jul 25,5,1,0
+ES-Sales-L6,ES,Sales,L6,14,Aug 25,5,1,0
+ES-Sales-L6,ES,Sales,L6,15,Sep 25,5,1,0
+ES-Sales-L6,ES,Sales,L6,16,Oct 25,5,1,0
+ES-Sales-L6,ES,Sales,L6,17,Nov 25,5,1,0
+ES-Sales-L6,ES,Sales,L6,18,Dec 25,5,1,0
+ES-Sales-L6,ES,Sales,L6,19,Jan 26,5,1,0
+ES-Sales-L6,ES,Sales,L6,20,Feb 26,5,1,0
+ES-Sales-L6,ES,Sales,L6,21,Mar 26,5,1,0
+ES-Sales-L6,ES,Sales,L6,22,Apr 26,5,1,0
+ES-Sales-L6,ES,Sales,L6,23,May 26,5,1,0
+ES-Sales-L6,ES,Sales,L6,24,Jun 26,5,1,0
+ES-Tech-L1,ES,Tech,L1,1,Jul 24,21,0,0
+ES-Tech-L1,ES,Tech,L1,2,Aug 24,21,0,0
+ES-Tech-L1,ES,Tech,L1,3,Sep 24,21,0,0
+ES-Tech-L1,ES,Tech,L1,4,Oct 24,21,0,0
+ES-Tech-L1,ES,Tech,L1,5,Nov 24,21,0,0
+ES-Tech-L1,ES,Tech,L1,6,Dec 24,21,0,0
+ES-Tech-L1,ES,Tech,L1,7,Jan 25,21,0,0
+ES-Tech-L1,ES,Tech,L1,8,Feb 25,21,0,1
+ES-Tech-L1,ES,Tech,L1,9,Mar 25,21,0,0
+ES-Tech-L1,ES,Tech,L1,10,Apr 25,21,0,1
+ES-Tech-L1,ES,Tech,L1,11,May 25,21,0,0
+ES-Tech-L1,ES,Tech,L1,12,Jun 25,21,0,0
+ES-Tech-L1,ES,Tech,L1,13,Jul 25,21,0,1
+ES-Tech-L1,ES,Tech,L1,14,Aug 25,21,0,1
+ES-Tech-L1,ES,Tech,L1,15,Sep 25,21,0,0
+ES-Tech-L1,ES,Tech,L1,16,Oct 25,21,0,0
+ES-Tech-L1,ES,Tech,L1,17,Nov 25,21,0,0
+ES-Tech-L1,ES,Tech,L1,18,Dec 25,21,0,0
+ES-Tech-L1,ES,Tech,L1,19,Jan 26,21,0,0
+ES-Tech-L1,ES,Tech,L1,20,Feb 26,21,0,0
+ES-Tech-L1,ES,Tech,L1,21,Mar 26,21,0,0
+ES-Tech-L1,ES,Tech,L1,22,Apr 26,21,0,0
+ES-Tech-L1,ES,Tech,L1,23,May 26,21,0,0
+ES-Tech-L1,ES,Tech,L1,24,Jun 26,21,0,0
+ES-Tech-L2,ES,Tech,L2,1,Jul 24,20,0,0
+ES-Tech-L2,ES,Tech,L2,2,Aug 24,20,0,1
+ES-Tech-L2,ES,Tech,L2,3,Sep 24,20,0,0
+ES-Tech-L2,ES,Tech,L2,4,Oct 24,20,0,0
+ES-Tech-L2,ES,Tech,L2,5,Nov 24,20,0,0
+ES-Tech-L2,ES,Tech,L2,6,Dec 24,20,0,0
+ES-Tech-L2,ES,Tech,L2,7,Jan 25,20,0,0
+ES-Tech-L2,ES,Tech,L2,8,Feb 25,20,0,0
+ES-Tech-L2,ES,Tech,L2,9,Mar 25,20,0,0
+ES-Tech-L2,ES,Tech,L2,10,Apr 25,20,0,0
+ES-Tech-L2,ES,Tech,L2,11,May 25,20,0,1
+ES-Tech-L2,ES,Tech,L2,12,Jun 25,20,0,0
+ES-Tech-L2,ES,Tech,L2,13,Jul 25,20,0,0
+ES-Tech-L2,ES,Tech,L2,14,Aug 25,20,0,0
+ES-Tech-L2,ES,Tech,L2,15,Sep 25,20,0,0
+ES-Tech-L2,ES,Tech,L2,16,Oct 25,20,0,0
+ES-Tech-L2,ES,Tech,L2,17,Nov 25,20,0,0
+ES-Tech-L2,ES,Tech,L2,18,Dec 25,20,0,0
+ES-Tech-L2,ES,Tech,L2,19,Jan 26,20,0,0
+ES-Tech-L2,ES,Tech,L2,20,Feb 26,20,0,0
+ES-Tech-L2,ES,Tech,L2,21,Mar 26,20,0,0
+ES-Tech-L2,ES,Tech,L2,22,Apr 26,20,0,1
+ES-Tech-L2,ES,Tech,L2,23,May 26,20,0,0
+ES-Tech-L2,ES,Tech,L2,24,Jun 26,20,0,0
+ES-Tech-L3,ES,Tech,L3,1,Jul 24,15,0,1
+ES-Tech-L3,ES,Tech,L3,2,Aug 24,15,0,0
+ES-Tech-L3,ES,Tech,L3,3,Sep 24,15,0,0
+ES-Tech-L3,ES,Tech,L3,4,Oct 24,15,0,1
+ES-Tech-L3,ES,Tech,L3,5,Nov 24,15,0,0
+ES-Tech-L3,ES,Tech,L3,6,Dec 24,15,0,0
+ES-Tech-L3,ES,Tech,L3,7,Jan 25,15,0,0
+ES-Tech-L3,ES,Tech,L3,8,Feb 25,15,0,1
+ES-Tech-L3,ES,Tech,L3,9,Mar 25,15,0,0
+ES-Tech-L3,ES,Tech,L3,10,Apr 25,15,0,1
+ES-Tech-L3,ES,Tech,L3,11,May 25,15,0,0
+ES-Tech-L3,ES,Tech,L3,12,Jun 25,15,0,0
+ES-Tech-L3,ES,Tech,L3,13,Jul 25,15,0,0
+ES-Tech-L3,ES,Tech,L3,14,Aug 25,15,0,0
+ES-Tech-L3,ES,Tech,L3,15,Sep 25,15,0,0
+ES-Tech-L3,ES,Tech,L3,16,Oct 25,15,0,0
+ES-Tech-L3,ES,Tech,L3,17,Nov 25,15,0,0
+ES-Tech-L3,ES,Tech,L3,18,Dec 25,15,0,0
+ES-Tech-L3,ES,Tech,L3,19,Jan 26,15,0,0
+ES-Tech-L3,ES,Tech,L3,20,Feb 26,15,0,0
+ES-Tech-L3,ES,Tech,L3,21,Mar 26,15,0,1
+ES-Tech-L3,ES,Tech,L3,22,Apr 26,15,0,0
+ES-Tech-L3,ES,Tech,L3,23,May 26,15,0,0
+ES-Tech-L3,ES,Tech,L3,24,Jun 26,15,0,0
+ES-Tech-L4,ES,Tech,L4,1,Jul 24,11,0,0
+ES-Tech-L4,ES,Tech,L4,2,Aug 24,11,0,0
+ES-Tech-L4,ES,Tech,L4,3,Sep 24,11,0,0
+ES-Tech-L4,ES,Tech,L4,4,Oct 24,11,0,0
+ES-Tech-L4,ES,Tech,L4,5,Nov 24,11,0,0
+ES-Tech-L4,ES,Tech,L4,6,Dec 24,11,0,0
+ES-Tech-L4,ES,Tech,L4,7,Jan 25,11,0,0
+ES-Tech-L4,ES,Tech,L4,8,Feb 25,11,0,0
+ES-Tech-L4,ES,Tech,L4,9,Mar 25,11,0,0
+ES-Tech-L4,ES,Tech,L4,10,Apr 25,11,0,1
+ES-Tech-L4,ES,Tech,L4,11,May 25,11,0,1
+ES-Tech-L4,ES,Tech,L4,12,Jun 25,11,0,0
+ES-Tech-L4,ES,Tech,L4,13,Jul 25,11,0,0
+ES-Tech-L4,ES,Tech,L4,14,Aug 25,11,0,0
+ES-Tech-L4,ES,Tech,L4,15,Sep 25,11,0,0
+ES-Tech-L4,ES,Tech,L4,16,Oct 25,11,0,0
+ES-Tech-L4,ES,Tech,L4,17,Nov 25,11,0,0
+ES-Tech-L4,ES,Tech,L4,18,Dec 25,11,0,0
+ES-Tech-L4,ES,Tech,L4,19,Jan 26,11,0,0
+ES-Tech-L4,ES,Tech,L4,20,Feb 26,11,0,0
+ES-Tech-L4,ES,Tech,L4,21,Mar 26,11,0,0
+ES-Tech-L4,ES,Tech,L4,22,Apr 26,11,0,0
+ES-Tech-L4,ES,Tech,L4,23,May 26,11,0,0
+ES-Tech-L4,ES,Tech,L4,24,Jun 26,11,0,0
+ES-Tech-L5,ES,Tech,L5,1,Jul 24,6,0,0
+ES-Tech-L5,ES,Tech,L5,2,Aug 24,6,0,0
+ES-Tech-L5,ES,Tech,L5,3,Sep 24,6,0,0
+ES-Tech-L5,ES,Tech,L5,4,Oct 24,6,0,0
+ES-Tech-L5,ES,Tech,L5,5,Nov 24,6,0,0
+ES-Tech-L5,ES,Tech,L5,6,Dec 24,6,0,0
+ES-Tech-L5,ES,Tech,L5,7,Jan 25,6,0,0
+ES-Tech-L5,ES,Tech,L5,8,Feb 25,6,0,0
+ES-Tech-L5,ES,Tech,L5,9,Mar 25,6,0,1
+ES-Tech-L5,ES,Tech,L5,10,Apr 25,6,0,0
+ES-Tech-L5,ES,Tech,L5,11,May 25,6,0,0
+ES-Tech-L5,ES,Tech,L5,12,Jun 25,6,0,0
+ES-Tech-L5,ES,Tech,L5,13,Jul 25,6,0,0
+ES-Tech-L5,ES,Tech,L5,14,Aug 25,6,0,0
+ES-Tech-L5,ES,Tech,L5,15,Sep 25,6,0,0
+ES-Tech-L5,ES,Tech,L5,16,Oct 25,6,0,0
+ES-Tech-L5,ES,Tech,L5,17,Nov 25,6,0,0
+ES-Tech-L5,ES,Tech,L5,18,Dec 25,6,0,0
+ES-Tech-L5,ES,Tech,L5,19,Jan 26,6,0,0
+ES-Tech-L5,ES,Tech,L5,20,Feb 26,6,0,0
+ES-Tech-L5,ES,Tech,L5,21,Mar 26,6,0,0
+ES-Tech-L5,ES,Tech,L5,22,Apr 26,6,0,0
+ES-Tech-L5,ES,Tech,L5,23,May 26,6,0,0
+ES-Tech-L5,ES,Tech,L5,24,Jun 26,6,0,0
+IT-Customer Service-L1,IT,Customer Service,L1,1,Jul 24,75,0,1
+IT-Customer Service-L1,IT,Customer Service,L1,2,Aug 24,75,0,0
+IT-Customer Service-L1,IT,Customer Service,L1,3,Sep 24,75,0,2
+IT-Customer Service-L1,IT,Customer Service,L1,4,Oct 24,75,0,1
+IT-Customer Service-L1,IT,Customer Service,L1,5,Nov 24,75,0,1
+IT-Customer Service-L1,IT,Customer Service,L1,6,Dec 24,75,0,0
+IT-Customer Service-L1,IT,Customer Service,L1,7,Jan 25,75,0,1
+IT-Customer Service-L1,IT,Customer Service,L1,8,Feb 25,75,0,2
+IT-Customer Service-L1,IT,Customer Service,L1,9,Mar 25,75,0,1
+IT-Customer Service-L1,IT,Customer Service,L1,10,Apr 25,75,0,1
+IT-Customer Service-L1,IT,Customer Service,L1,11,May 25,75,0,2
+IT-Customer Service-L1,IT,Customer Service,L1,12,Jun 25,75,0,3
+IT-Customer Service-L1,IT,Customer Service,L1,13,Jul 25,75,0,2
+IT-Customer Service-L1,IT,Customer Service,L1,14,Aug 25,75,0,2
+IT-Customer Service-L1,IT,Customer Service,L1,15,Sep 25,75,0,1
+IT-Customer Service-L1,IT,Customer Service,L1,16,Oct 25,75,0,0
+IT-Customer Service-L1,IT,Customer Service,L1,17,Nov 25,75,0,1
+IT-Customer Service-L1,IT,Customer Service,L1,18,Dec 25,75,0,1
+IT-Customer Service-L1,IT,Customer Service,L1,19,Jan 26,75,0,1
+IT-Customer Service-L1,IT,Customer Service,L1,20,Feb 26,75,0,3
+IT-Customer Service-L1,IT,Customer Service,L1,21,Mar 26,75,0,2
+IT-Customer Service-L1,IT,Customer Service,L1,22,Apr 26,75,0,1
+IT-Customer Service-L1,IT,Customer Service,L1,23,May 26,75,0,1
+IT-Customer Service-L1,IT,Customer Service,L1,24,Jun 26,75,0,2
+IT-Customer Service-L2,IT,Customer Service,L2,1,Jul 24,91,1,3
+IT-Customer Service-L2,IT,Customer Service,L2,2,Aug 24,91,1,0
+IT-Customer Service-L2,IT,Customer Service,L2,3,Sep 24,91,1,2
+IT-Customer Service-L2,IT,Customer Service,L2,4,Oct 24,91,1,2
+IT-Customer Service-L2,IT,Customer Service,L2,5,Nov 24,91,1,3
+IT-Customer Service-L2,IT,Customer Service,L2,6,Dec 24,91,1,1
+IT-Customer Service-L2,IT,Customer Service,L2,7,Jan 25,91,1,0
+IT-Customer Service-L2,IT,Customer Service,L2,8,Feb 25,91,1,0
+IT-Customer Service-L2,IT,Customer Service,L2,9,Mar 25,91,1,1
+IT-Customer Service-L2,IT,Customer Service,L2,10,Apr 25,91,1,3
+IT-Customer Service-L2,IT,Customer Service,L2,11,May 25,91,1,0
+IT-Customer Service-L2,IT,Customer Service,L2,12,Jun 25,91,1,0
+IT-Customer Service-L2,IT,Customer Service,L2,13,Jul 25,91,1,2
+IT-Customer Service-L2,IT,Customer Service,L2,14,Aug 25,91,1,2
+IT-Customer Service-L2,IT,Customer Service,L2,15,Sep 25,91,1,4
+IT-Customer Service-L2,IT,Customer Service,L2,16,Oct 25,91,1,2
+IT-Customer Service-L2,IT,Customer Service,L2,17,Nov 25,91,1,1
+IT-Customer Service-L2,IT,Customer Service,L2,18,Dec 25,91,1,1
+IT-Customer Service-L2,IT,Customer Service,L2,19,Jan 26,91,1,1
+IT-Customer Service-L2,IT,Customer Service,L2,20,Feb 26,91,1,1
+IT-Customer Service-L2,IT,Customer Service,L2,21,Mar 26,91,1,3
+IT-Customer Service-L2,IT,Customer Service,L2,22,Apr 26,91,1,0
+IT-Customer Service-L2,IT,Customer Service,L2,23,May 26,91,1,0
+IT-Customer Service-L2,IT,Customer Service,L2,24,Jun 26,91,1,0
+IT-Customer Service-L3,IT,Customer Service,L3,1,Jul 24,78,0,1
+IT-Customer Service-L3,IT,Customer Service,L3,2,Aug 24,78,0,0
+IT-Customer Service-L3,IT,Customer Service,L3,3,Sep 24,78,0,0
+IT-Customer Service-L3,IT,Customer Service,L3,4,Oct 24,78,0,0
+IT-Customer Service-L3,IT,Customer Service,L3,5,Nov 24,78,0,0
+IT-Customer Service-L3,IT,Customer Service,L3,6,Dec 24,78,0,0
+IT-Customer Service-L3,IT,Customer Service,L3,7,Jan 25,78,0,0
+IT-Customer Service-L3,IT,Customer Service,L3,8,Feb 25,78,0,0
+IT-Customer Service-L3,IT,Customer Service,L3,9,Mar 25,78,0,0
+IT-Customer Service-L3,IT,Customer Service,L3,10,Apr 25,78,0,1
+IT-Customer Service-L3,IT,Customer Service,L3,11,May 25,78,0,0
+IT-Customer Service-L3,IT,Customer Service,L3,12,Jun 25,78,0,1
+IT-Customer Service-L3,IT,Customer Service,L3,13,Jul 25,78,0,1
+IT-Customer Service-L3,IT,Customer Service,L3,14,Aug 25,78,0,0
+IT-Customer Service-L3,IT,Customer Service,L3,15,Sep 25,78,0,2
+IT-Customer Service-L3,IT,Customer Service,L3,16,Oct 25,78,0,3
+IT-Customer Service-L3,IT,Customer Service,L3,17,Nov 25,78,0,0
+IT-Customer Service-L3,IT,Customer Service,L3,18,Dec 25,78,0,2
+IT-Customer Service-L3,IT,Customer Service,L3,19,Jan 26,78,0,2
+IT-Customer Service-L3,IT,Customer Service,L3,20,Feb 26,78,0,1
+IT-Customer Service-L3,IT,Customer Service,L3,21,Mar 26,78,0,4
+IT-Customer Service-L3,IT,Customer Service,L3,22,Apr 26,78,0,1
+IT-Customer Service-L3,IT,Customer Service,L3,23,May 26,78,0,0
+IT-Customer Service-L3,IT,Customer Service,L3,24,Jun 26,78,0,1
+IT-Customer Service-L4,IT,Customer Service,L4,1,Jul 24,38,0,2
+IT-Customer Service-L4,IT,Customer Service,L4,2,Aug 24,38,0,0
+IT-Customer Service-L4,IT,Customer Service,L4,3,Sep 24,38,0,0
+IT-Customer Service-L4,IT,Customer Service,L4,4,Oct 24,38,0,0
+IT-Customer Service-L4,IT,Customer Service,L4,5,Nov 24,38,0,1
+IT-Customer Service-L4,IT,Customer Service,L4,6,Dec 24,38,0,1
+IT-Customer Service-L4,IT,Customer Service,L4,7,Jan 25,38,0,2
+IT-Customer Service-L4,IT,Customer Service,L4,8,Feb 25,38,0,2
+IT-Customer Service-L4,IT,Customer Service,L4,9,Mar 25,38,0,2
+IT-Customer Service-L4,IT,Customer Service,L4,10,Apr 25,38,0,0
+IT-Customer Service-L4,IT,Customer Service,L4,11,May 25,38,0,0
+IT-Customer Service-L4,IT,Customer Service,L4,12,Jun 25,38,0,1
+IT-Customer Service-L4,IT,Customer Service,L4,13,Jul 25,38,0,1
+IT-Customer Service-L4,IT,Customer Service,L4,14,Aug 25,38,0,2
+IT-Customer Service-L4,IT,Customer Service,L4,15,Sep 25,38,0,0
+IT-Customer Service-L4,IT,Customer Service,L4,16,Oct 25,38,0,0
+IT-Customer Service-L4,IT,Customer Service,L4,17,Nov 25,38,0,0
+IT-Customer Service-L4,IT,Customer Service,L4,18,Dec 25,38,0,1
+IT-Customer Service-L4,IT,Customer Service,L4,19,Jan 26,38,0,1
+IT-Customer Service-L4,IT,Customer Service,L4,20,Feb 26,38,0,1
+IT-Customer Service-L4,IT,Customer Service,L4,21,Mar 26,38,0,0
+IT-Customer Service-L4,IT,Customer Service,L4,22,Apr 26,38,0,1
+IT-Customer Service-L4,IT,Customer Service,L4,23,May 26,38,0,0
+IT-Customer Service-L4,IT,Customer Service,L4,24,Jun 26,38,0,0
+IT-Customer Service-L5,IT,Customer Service,L5,1,Jul 24,19,0,0
+IT-Customer Service-L5,IT,Customer Service,L5,2,Aug 24,19,0,1
+IT-Customer Service-L5,IT,Customer Service,L5,3,Sep 24,19,0,0
+IT-Customer Service-L5,IT,Customer Service,L5,4,Oct 24,19,0,0
+IT-Customer Service-L5,IT,Customer Service,L5,5,Nov 24,19,0,1
+IT-Customer Service-L5,IT,Customer Service,L5,6,Dec 24,19,0,0
+IT-Customer Service-L5,IT,Customer Service,L5,7,Jan 25,19,0,0
+IT-Customer Service-L5,IT,Customer Service,L5,8,Feb 25,19,0,1
+IT-Customer Service-L5,IT,Customer Service,L5,9,Mar 25,19,0,0
+IT-Customer Service-L5,IT,Customer Service,L5,10,Apr 25,19,0,0
+IT-Customer Service-L5,IT,Customer Service,L5,11,May 25,19,0,0
+IT-Customer Service-L5,IT,Customer Service,L5,12,Jun 25,19,0,0
+IT-Customer Service-L5,IT,Customer Service,L5,13,Jul 25,19,0,0
+IT-Customer Service-L5,IT,Customer Service,L5,14,Aug 25,19,0,0
+IT-Customer Service-L5,IT,Customer Service,L5,15,Sep 25,19,0,0
+IT-Customer Service-L5,IT,Customer Service,L5,16,Oct 25,19,0,0
+IT-Customer Service-L5,IT,Customer Service,L5,17,Nov 25,19,0,0
+IT-Customer Service-L5,IT,Customer Service,L5,18,Dec 25,19,0,0
+IT-Customer Service-L5,IT,Customer Service,L5,19,Jan 26,19,0,0
+IT-Customer Service-L5,IT,Customer Service,L5,20,Feb 26,19,0,0
+IT-Customer Service-L5,IT,Customer Service,L5,21,Mar 26,19,0,0
+IT-Customer Service-L5,IT,Customer Service,L5,22,Apr 26,19,0,0
+IT-Customer Service-L5,IT,Customer Service,L5,23,May 26,19,0,0
+IT-Customer Service-L5,IT,Customer Service,L5,24,Jun 26,19,0,1
+IT-Customer Service-L6,IT,Customer Service,L6,1,Jul 24,9,0,1
+IT-Customer Service-L6,IT,Customer Service,L6,2,Aug 24,9,0,0
+IT-Customer Service-L6,IT,Customer Service,L6,3,Sep 24,9,0,0
+IT-Customer Service-L6,IT,Customer Service,L6,4,Oct 24,9,0,0
+IT-Customer Service-L6,IT,Customer Service,L6,5,Nov 24,9,0,0
+IT-Customer Service-L6,IT,Customer Service,L6,6,Dec 24,9,0,1
+IT-Customer Service-L6,IT,Customer Service,L6,7,Jan 25,9,0,0
+IT-Customer Service-L6,IT,Customer Service,L6,8,Feb 25,9,0,0
+IT-Customer Service-L6,IT,Customer Service,L6,9,Mar 25,9,0,0
+IT-Customer Service-L6,IT,Customer Service,L6,10,Apr 25,9,0,1
+IT-Customer Service-L6,IT,Customer Service,L6,11,May 25,9,0,1
+IT-Customer Service-L6,IT,Customer Service,L6,12,Jun 25,9,0,0
+IT-Customer Service-L6,IT,Customer Service,L6,13,Jul 25,9,0,0
+IT-Customer Service-L6,IT,Customer Service,L6,14,Aug 25,9,0,0
+IT-Customer Service-L6,IT,Customer Service,L6,15,Sep 25,9,0,0
+IT-Customer Service-L6,IT,Customer Service,L6,16,Oct 25,9,0,0
+IT-Customer Service-L6,IT,Customer Service,L6,17,Nov 25,9,0,0
+IT-Customer Service-L6,IT,Customer Service,L6,18,Dec 25,9,0,0
+IT-Customer Service-L6,IT,Customer Service,L6,19,Jan 26,9,0,1
+IT-Customer Service-L6,IT,Customer Service,L6,20,Feb 26,9,0,1
+IT-Customer Service-L6,IT,Customer Service,L6,21,Mar 26,9,0,1
+IT-Customer Service-L6,IT,Customer Service,L6,22,Apr 26,9,0,0
+IT-Customer Service-L6,IT,Customer Service,L6,23,May 26,9,0,0
+IT-Customer Service-L6,IT,Customer Service,L6,24,Jun 26,9,0,0
+IT-Finance-L1,IT,Finance,L1,1,Jul 24,25,1,0
+IT-Finance-L1,IT,Finance,L1,2,Aug 24,25,1,1
+IT-Finance-L1,IT,Finance,L1,3,Sep 24,25,1,0
+IT-Finance-L1,IT,Finance,L1,4,Oct 24,25,1,1
+IT-Finance-L1,IT,Finance,L1,5,Nov 24,25,1,1
+IT-Finance-L1,IT,Finance,L1,6,Dec 24,25,1,0
+IT-Finance-L1,IT,Finance,L1,7,Jan 25,25,1,0
+IT-Finance-L1,IT,Finance,L1,8,Feb 25,25,1,0
+IT-Finance-L1,IT,Finance,L1,9,Mar 25,25,1,0
+IT-Finance-L1,IT,Finance,L1,10,Apr 25,25,1,0
+IT-Finance-L1,IT,Finance,L1,11,May 25,25,1,0
+IT-Finance-L1,IT,Finance,L1,12,Jun 25,25,1,0
+IT-Finance-L1,IT,Finance,L1,13,Jul 25,25,1,0
+IT-Finance-L1,IT,Finance,L1,14,Aug 25,25,1,0
+IT-Finance-L1,IT,Finance,L1,15,Sep 25,25,1,0
+IT-Finance-L1,IT,Finance,L1,16,Oct 25,25,1,0
+IT-Finance-L1,IT,Finance,L1,17,Nov 25,25,1,0
+IT-Finance-L1,IT,Finance,L1,18,Dec 25,25,1,0
+IT-Finance-L1,IT,Finance,L1,19,Jan 26,25,1,0
+IT-Finance-L1,IT,Finance,L1,20,Feb 26,25,1,0
+IT-Finance-L1,IT,Finance,L1,21,Mar 26,25,1,0
+IT-Finance-L1,IT,Finance,L1,22,Apr 26,25,1,0
+IT-Finance-L1,IT,Finance,L1,23,May 26,25,1,1
+IT-Finance-L1,IT,Finance,L1,24,Jun 26,25,1,0
+IT-Finance-L2,IT,Finance,L2,1,Jul 24,30,1,2
+IT-Finance-L2,IT,Finance,L2,2,Aug 24,30,1,0
+IT-Finance-L2,IT,Finance,L2,3,Sep 24,30,1,0
+IT-Finance-L2,IT,Finance,L2,4,Oct 24,30,1,0
+IT-Finance-L2,IT,Finance,L2,5,Nov 24,30,1,0
+IT-Finance-L2,IT,Finance,L2,6,Dec 24,30,1,0
+IT-Finance-L2,IT,Finance,L2,7,Jan 25,30,1,0
+IT-Finance-L2,IT,Finance,L2,8,Feb 25,30,1,1
+IT-Finance-L2,IT,Finance,L2,9,Mar 25,30,1,1
+IT-Finance-L2,IT,Finance,L2,10,Apr 25,30,1,0
+IT-Finance-L2,IT,Finance,L2,11,May 25,30,1,0
+IT-Finance-L2,IT,Finance,L2,12,Jun 25,30,1,0
+IT-Finance-L2,IT,Finance,L2,13,Jul 25,30,1,1
+IT-Finance-L2,IT,Finance,L2,14,Aug 25,30,1,0
+IT-Finance-L2,IT,Finance,L2,15,Sep 25,30,1,1
+IT-Finance-L2,IT,Finance,L2,16,Oct 25,30,1,0
+IT-Finance-L2,IT,Finance,L2,17,Nov 25,30,1,1
+IT-Finance-L2,IT,Finance,L2,18,Dec 25,30,1,0
+IT-Finance-L2,IT,Finance,L2,19,Jan 26,30,1,0
+IT-Finance-L2,IT,Finance,L2,20,Feb 26,30,1,1
+IT-Finance-L2,IT,Finance,L2,21,Mar 26,30,1,0
+IT-Finance-L2,IT,Finance,L2,22,Apr 26,30,1,0
+IT-Finance-L2,IT,Finance,L2,23,May 26,30,1,0
+IT-Finance-L2,IT,Finance,L2,24,Jun 26,30,1,0
+IT-Finance-L3,IT,Finance,L3,1,Jul 24,27,1,0
+IT-Finance-L3,IT,Finance,L3,2,Aug 24,27,1,0
+IT-Finance-L3,IT,Finance,L3,3,Sep 24,27,1,0
+IT-Finance-L3,IT,Finance,L3,4,Oct 24,27,1,1
+IT-Finance-L3,IT,Finance,L3,5,Nov 24,27,1,0
+IT-Finance-L3,IT,Finance,L3,6,Dec 24,27,1,0
+IT-Finance-L3,IT,Finance,L3,7,Jan 25,27,1,0
+IT-Finance-L3,IT,Finance,L3,8,Feb 25,27,1,0
+IT-Finance-L3,IT,Finance,L3,9,Mar 25,27,1,0
+IT-Finance-L3,IT,Finance,L3,10,Apr 25,27,1,2
+IT-Finance-L3,IT,Finance,L3,11,May 25,27,1,0
+IT-Finance-L3,IT,Finance,L3,12,Jun 25,27,1,1
+IT-Finance-L3,IT,Finance,L3,13,Jul 25,27,1,1
+IT-Finance-L3,IT,Finance,L3,14,Aug 25,27,1,1
+IT-Finance-L3,IT,Finance,L3,15,Sep 25,27,1,0
+IT-Finance-L3,IT,Finance,L3,16,Oct 25,27,1,0
+IT-Finance-L3,IT,Finance,L3,17,Nov 25,27,1,1
+IT-Finance-L3,IT,Finance,L3,18,Dec 25,27,1,0
+IT-Finance-L3,IT,Finance,L3,19,Jan 26,27,1,0
+IT-Finance-L3,IT,Finance,L3,20,Feb 26,27,1,0
+IT-Finance-L3,IT,Finance,L3,21,Mar 26,27,1,0
+IT-Finance-L3,IT,Finance,L3,22,Apr 26,27,1,1
+IT-Finance-L3,IT,Finance,L3,23,May 26,27,1,0
+IT-Finance-L3,IT,Finance,L3,24,Jun 26,27,1,0
+IT-Finance-L4,IT,Finance,L4,1,Jul 24,14,0,1
+IT-Finance-L4,IT,Finance,L4,2,Aug 24,14,0,0
+IT-Finance-L4,IT,Finance,L4,3,Sep 24,14,0,0
+IT-Finance-L4,IT,Finance,L4,4,Oct 24,14,0,0
+IT-Finance-L4,IT,Finance,L4,5,Nov 24,14,0,0
+IT-Finance-L4,IT,Finance,L4,6,Dec 24,14,0,0
+IT-Finance-L4,IT,Finance,L4,7,Jan 25,14,0,0
+IT-Finance-L4,IT,Finance,L4,8,Feb 25,14,0,0
+IT-Finance-L4,IT,Finance,L4,9,Mar 25,14,0,0
+IT-Finance-L4,IT,Finance,L4,10,Apr 25,14,0,1
+IT-Finance-L4,IT,Finance,L4,11,May 25,14,0,1
+IT-Finance-L4,IT,Finance,L4,12,Jun 25,14,0,0
+IT-Finance-L4,IT,Finance,L4,13,Jul 25,14,0,0
+IT-Finance-L4,IT,Finance,L4,14,Aug 25,14,0,1
+IT-Finance-L4,IT,Finance,L4,15,Sep 25,14,0,0
+IT-Finance-L4,IT,Finance,L4,16,Oct 25,14,0,1
+IT-Finance-L4,IT,Finance,L4,17,Nov 25,14,0,0
+IT-Finance-L4,IT,Finance,L4,18,Dec 25,14,0,0
+IT-Finance-L4,IT,Finance,L4,19,Jan 26,14,0,0
+IT-Finance-L4,IT,Finance,L4,20,Feb 26,14,0,1
+IT-Finance-L4,IT,Finance,L4,21,Mar 26,14,0,0
+IT-Finance-L4,IT,Finance,L4,22,Apr 26,14,0,0
+IT-Finance-L4,IT,Finance,L4,23,May 26,14,0,0
+IT-Finance-L4,IT,Finance,L4,24,Jun 26,14,0,0
+IT-Finance-L5,IT,Finance,L5,1,Jul 24,6,1,0
+IT-Finance-L5,IT,Finance,L5,2,Aug 24,6,1,0
+IT-Finance-L5,IT,Finance,L5,3,Sep 24,6,1,1
+IT-Finance-L5,IT,Finance,L5,4,Oct 24,6,1,0
+IT-Finance-L5,IT,Finance,L5,5,Nov 24,6,1,0
+IT-Finance-L5,IT,Finance,L5,6,Dec 24,6,1,0
+IT-Finance-L5,IT,Finance,L5,7,Jan 25,6,1,0
+IT-Finance-L5,IT,Finance,L5,8,Feb 25,6,1,0
+IT-Finance-L5,IT,Finance,L5,9,Mar 25,6,1,0
+IT-Finance-L5,IT,Finance,L5,10,Apr 25,6,1,0
+IT-Finance-L5,IT,Finance,L5,11,May 25,6,1,0
+IT-Finance-L5,IT,Finance,L5,12,Jun 25,6,1,0
+IT-Finance-L5,IT,Finance,L5,13,Jul 25,6,1,0
+IT-Finance-L5,IT,Finance,L5,14,Aug 25,6,1,0
+IT-Finance-L5,IT,Finance,L5,15,Sep 25,6,1,0
+IT-Finance-L5,IT,Finance,L5,16,Oct 25,6,1,0
+IT-Finance-L5,IT,Finance,L5,17,Nov 25,6,1,0
+IT-Finance-L5,IT,Finance,L5,18,Dec 25,6,1,0
+IT-Finance-L5,IT,Finance,L5,19,Jan 26,6,1,0
+IT-Finance-L5,IT,Finance,L5,20,Feb 26,6,1,0
+IT-Finance-L5,IT,Finance,L5,21,Mar 26,6,1,0
+IT-Finance-L5,IT,Finance,L5,22,Apr 26,6,1,0
+IT-Finance-L5,IT,Finance,L5,23,May 26,6,1,0
+IT-Finance-L5,IT,Finance,L5,24,Jun 26,6,1,0
+IT-HR-L1,IT,HR,L1,1,Jul 24,26,0,0
+IT-HR-L1,IT,HR,L1,2,Aug 24,26,0,0
+IT-HR-L1,IT,HR,L1,3,Sep 24,26,0,0
+IT-HR-L1,IT,HR,L1,4,Oct 24,26,0,0
+IT-HR-L1,IT,HR,L1,5,Nov 24,26,0,0
+IT-HR-L1,IT,HR,L1,6,Dec 24,26,0,0
+IT-HR-L1,IT,HR,L1,7,Jan 25,26,0,0
+IT-HR-L1,IT,HR,L1,8,Feb 25,26,0,0
+IT-HR-L1,IT,HR,L1,9,Mar 25,26,0,0
+IT-HR-L1,IT,HR,L1,10,Apr 25,26,0,0
+IT-HR-L1,IT,HR,L1,11,May 25,26,0,0
+IT-HR-L1,IT,HR,L1,12,Jun 25,26,0,0
+IT-HR-L1,IT,HR,L1,13,Jul 25,26,0,0
+IT-HR-L1,IT,HR,L1,14,Aug 25,26,0,1
+IT-HR-L1,IT,HR,L1,15,Sep 25,26,0,0
+IT-HR-L1,IT,HR,L1,16,Oct 25,26,0,0
+IT-HR-L1,IT,HR,L1,17,Nov 25,26,0,0
+IT-HR-L1,IT,HR,L1,18,Dec 25,26,0,0
+IT-HR-L1,IT,HR,L1,19,Jan 26,26,0,0
+IT-HR-L1,IT,HR,L1,20,Feb 26,26,0,0
+IT-HR-L1,IT,HR,L1,21,Mar 26,26,0,0
+IT-HR-L1,IT,HR,L1,22,Apr 26,26,0,0
+IT-HR-L1,IT,HR,L1,23,May 26,26,0,0
+IT-HR-L1,IT,HR,L1,24,Jun 26,26,0,0
+IT-HR-L2,IT,HR,L2,1,Jul 24,19,0,0
+IT-HR-L2,IT,HR,L2,2,Aug 24,19,0,0
+IT-HR-L2,IT,HR,L2,3,Sep 24,19,0,0
+IT-HR-L2,IT,HR,L2,4,Oct 24,19,0,0
+IT-HR-L2,IT,HR,L2,5,Nov 24,19,0,0
+IT-HR-L2,IT,HR,L2,6,Dec 24,19,0,0
+IT-HR-L2,IT,HR,L2,7,Jan 25,19,0,0
+IT-HR-L2,IT,HR,L2,8,Feb 25,19,0,1
+IT-HR-L2,IT,HR,L2,9,Mar 25,19,0,0
+IT-HR-L2,IT,HR,L2,10,Apr 25,19,0,0
+IT-HR-L2,IT,HR,L2,11,May 25,19,0,0
+IT-HR-L2,IT,HR,L2,12,Jun 25,19,0,1
+IT-HR-L2,IT,HR,L2,13,Jul 25,19,0,0
+IT-HR-L2,IT,HR,L2,14,Aug 25,19,0,0
+IT-HR-L2,IT,HR,L2,15,Sep 25,19,0,0
+IT-HR-L2,IT,HR,L2,16,Oct 25,19,0,0
+IT-HR-L2,IT,HR,L2,17,Nov 25,19,0,0
+IT-HR-L2,IT,HR,L2,18,Dec 25,19,0,0
+IT-HR-L2,IT,HR,L2,19,Jan 26,19,0,1
+IT-HR-L2,IT,HR,L2,20,Feb 26,19,0,0
+IT-HR-L2,IT,HR,L2,21,Mar 26,19,0,0
+IT-HR-L2,IT,HR,L2,22,Apr 26,19,0,0
+IT-HR-L2,IT,HR,L2,23,May 26,19,0,1
+IT-HR-L2,IT,HR,L2,24,Jun 26,19,0,0
+IT-HR-L3,IT,HR,L3,1,Jul 24,16,0,0
+IT-HR-L3,IT,HR,L3,2,Aug 24,16,0,0
+IT-HR-L3,IT,HR,L3,3,Sep 24,16,0,0
+IT-HR-L3,IT,HR,L3,4,Oct 24,16,0,0
+IT-HR-L3,IT,HR,L3,5,Nov 24,16,0,0
+IT-HR-L3,IT,HR,L3,6,Dec 24,16,0,0
+IT-HR-L3,IT,HR,L3,7,Jan 25,16,0,0
+IT-HR-L3,IT,HR,L3,8,Feb 25,16,0,0
+IT-HR-L3,IT,HR,L3,9,Mar 25,16,0,0
+IT-HR-L3,IT,HR,L3,10,Apr 25,16,0,0
+IT-HR-L3,IT,HR,L3,11,May 25,16,0,0
+IT-HR-L3,IT,HR,L3,12,Jun 25,16,0,0
+IT-HR-L3,IT,HR,L3,13,Jul 25,16,0,0
+IT-HR-L3,IT,HR,L3,14,Aug 25,16,0,0
+IT-HR-L3,IT,HR,L3,15,Sep 25,16,0,1
+IT-HR-L3,IT,HR,L3,16,Oct 25,16,0,1
+IT-HR-L3,IT,HR,L3,17,Nov 25,16,0,0
+IT-HR-L3,IT,HR,L3,18,Dec 25,16,0,0
+IT-HR-L3,IT,HR,L3,19,Jan 26,16,0,0
+IT-HR-L3,IT,HR,L3,20,Feb 26,16,0,0
+IT-HR-L3,IT,HR,L3,21,Mar 26,16,0,0
+IT-HR-L3,IT,HR,L3,22,Apr 26,16,0,0
+IT-HR-L3,IT,HR,L3,23,May 26,16,0,0
+IT-HR-L3,IT,HR,L3,24,Jun 26,16,0,0
+IT-HR-L4,IT,HR,L4,1,Jul 24,8,0,0
+IT-HR-L4,IT,HR,L4,2,Aug 24,8,0,0
+IT-HR-L4,IT,HR,L4,3,Sep 24,8,0,0
+IT-HR-L4,IT,HR,L4,4,Oct 24,8,0,0
+IT-HR-L4,IT,HR,L4,5,Nov 24,8,0,0
+IT-HR-L4,IT,HR,L4,6,Dec 24,8,0,0
+IT-HR-L4,IT,HR,L4,7,Jan 25,8,0,0
+IT-HR-L4,IT,HR,L4,8,Feb 25,8,0,0
+IT-HR-L4,IT,HR,L4,9,Mar 25,8,0,0
+IT-HR-L4,IT,HR,L4,10,Apr 25,8,0,1
+IT-HR-L4,IT,HR,L4,11,May 25,8,0,0
+IT-HR-L4,IT,HR,L4,12,Jun 25,8,0,0
+IT-HR-L4,IT,HR,L4,13,Jul 25,8,0,0
+IT-HR-L4,IT,HR,L4,14,Aug 25,8,0,0
+IT-HR-L4,IT,HR,L4,15,Sep 25,8,0,0
+IT-HR-L4,IT,HR,L4,16,Oct 25,8,0,0
+IT-HR-L4,IT,HR,L4,17,Nov 25,8,0,1
+IT-HR-L4,IT,HR,L4,18,Dec 25,8,0,0
+IT-HR-L4,IT,HR,L4,19,Jan 26,8,0,0
+IT-HR-L4,IT,HR,L4,20,Feb 26,8,0,0
+IT-HR-L4,IT,HR,L4,21,Mar 26,8,0,0
+IT-HR-L4,IT,HR,L4,22,Apr 26,8,0,0
+IT-HR-L4,IT,HR,L4,23,May 26,8,0,0
+IT-HR-L4,IT,HR,L4,24,Jun 26,8,0,0
+IT-HR-L5,IT,HR,L5,1,Jul 24,7,0,0
+IT-HR-L5,IT,HR,L5,2,Aug 24,7,0,0
+IT-HR-L5,IT,HR,L5,3,Sep 24,7,0,0
+IT-HR-L5,IT,HR,L5,4,Oct 24,7,0,0
+IT-HR-L5,IT,HR,L5,5,Nov 24,7,0,1
+IT-HR-L5,IT,HR,L5,6,Dec 24,7,0,0
+IT-HR-L5,IT,HR,L5,7,Jan 25,7,0,0
+IT-HR-L5,IT,HR,L5,8,Feb 25,7,0,0
+IT-HR-L5,IT,HR,L5,9,Mar 25,7,0,0
+IT-HR-L5,IT,HR,L5,10,Apr 25,7,0,0
+IT-HR-L5,IT,HR,L5,11,May 25,7,0,0
+IT-HR-L5,IT,HR,L5,12,Jun 25,7,0,0
+IT-HR-L5,IT,HR,L5,13,Jul 25,7,0,0
+IT-HR-L5,IT,HR,L5,14,Aug 25,7,0,0
+IT-HR-L5,IT,HR,L5,15,Sep 25,7,0,0
+IT-HR-L5,IT,HR,L5,16,Oct 25,7,0,0
+IT-HR-L5,IT,HR,L5,17,Nov 25,7,0,0
+IT-HR-L5,IT,HR,L5,18,Dec 25,7,0,0
+IT-HR-L5,IT,HR,L5,19,Jan 26,7,0,0
+IT-HR-L5,IT,HR,L5,20,Feb 26,7,0,0
+IT-HR-L5,IT,HR,L5,21,Mar 26,7,0,0
+IT-HR-L5,IT,HR,L5,22,Apr 26,7,0,0
+IT-HR-L5,IT,HR,L5,23,May 26,7,0,0
+IT-HR-L5,IT,HR,L5,24,Jun 26,7,0,0
+IT-Operations-L1,IT,Operations,L1,1,Jul 24,74,0,1
+IT-Operations-L1,IT,Operations,L1,2,Aug 24,74,0,0
+IT-Operations-L1,IT,Operations,L1,3,Sep 24,74,0,0
+IT-Operations-L1,IT,Operations,L1,4,Oct 24,74,0,0
+IT-Operations-L1,IT,Operations,L1,5,Nov 24,74,0,1
+IT-Operations-L1,IT,Operations,L1,6,Dec 24,74,0,2
+IT-Operations-L1,IT,Operations,L1,7,Jan 25,74,0,0
+IT-Operations-L1,IT,Operations,L1,8,Feb 25,74,0,4
+IT-Operations-L1,IT,Operations,L1,9,Mar 25,74,0,0
+IT-Operations-L1,IT,Operations,L1,10,Apr 25,74,0,0
+IT-Operations-L1,IT,Operations,L1,11,May 25,74,0,1
+IT-Operations-L1,IT,Operations,L1,12,Jun 25,74,0,1
+IT-Operations-L1,IT,Operations,L1,13,Jul 25,74,0,1
+IT-Operations-L1,IT,Operations,L1,14,Aug 25,74,0,2
+IT-Operations-L1,IT,Operations,L1,15,Sep 25,74,0,0
+IT-Operations-L1,IT,Operations,L1,16,Oct 25,74,0,1
+IT-Operations-L1,IT,Operations,L1,17,Nov 25,74,0,0
+IT-Operations-L1,IT,Operations,L1,18,Dec 25,74,0,0
+IT-Operations-L1,IT,Operations,L1,19,Jan 26,74,0,1
+IT-Operations-L1,IT,Operations,L1,20,Feb 26,74,0,1
+IT-Operations-L1,IT,Operations,L1,21,Mar 26,74,0,0
+IT-Operations-L1,IT,Operations,L1,22,Apr 26,74,0,1
+IT-Operations-L1,IT,Operations,L1,23,May 26,74,0,0
+IT-Operations-L1,IT,Operations,L1,24,Jun 26,74,0,0
+IT-Operations-L2,IT,Operations,L2,1,Jul 24,73,1,1
+IT-Operations-L2,IT,Operations,L2,2,Aug 24,73,1,1
+IT-Operations-L2,IT,Operations,L2,3,Sep 24,73,1,2
+IT-Operations-L2,IT,Operations,L2,4,Oct 24,73,1,0
+IT-Operations-L2,IT,Operations,L2,5,Nov 24,73,1,1
+IT-Operations-L2,IT,Operations,L2,6,Dec 24,73,1,0
+IT-Operations-L2,IT,Operations,L2,7,Jan 25,73,1,1
+IT-Operations-L2,IT,Operations,L2,8,Feb 25,73,1,1
+IT-Operations-L2,IT,Operations,L2,9,Mar 25,73,1,0
+IT-Operations-L2,IT,Operations,L2,10,Apr 25,73,1,1
+IT-Operations-L2,IT,Operations,L2,11,May 25,73,1,1
+IT-Operations-L2,IT,Operations,L2,12,Jun 25,73,1,2
+IT-Operations-L2,IT,Operations,L2,13,Jul 25,73,1,1
+IT-Operations-L2,IT,Operations,L2,14,Aug 25,73,1,0
+IT-Operations-L2,IT,Operations,L2,15,Sep 25,73,1,0
+IT-Operations-L2,IT,Operations,L2,16,Oct 25,73,1,0
+IT-Operations-L2,IT,Operations,L2,17,Nov 25,73,1,1
+IT-Operations-L2,IT,Operations,L2,18,Dec 25,73,1,3
+IT-Operations-L2,IT,Operations,L2,19,Jan 26,73,1,1
+IT-Operations-L2,IT,Operations,L2,20,Feb 26,73,1,0
+IT-Operations-L2,IT,Operations,L2,21,Mar 26,73,1,1
+IT-Operations-L2,IT,Operations,L2,22,Apr 26,73,1,1
+IT-Operations-L2,IT,Operations,L2,23,May 26,73,1,1
+IT-Operations-L2,IT,Operations,L2,24,Jun 26,73,1,0
+IT-Operations-L3,IT,Operations,L3,1,Jul 24,47,0,0
+IT-Operations-L3,IT,Operations,L3,2,Aug 24,47,0,0
+IT-Operations-L3,IT,Operations,L3,3,Sep 24,47,0,0
+IT-Operations-L3,IT,Operations,L3,4,Oct 24,47,0,0
+IT-Operations-L3,IT,Operations,L3,5,Nov 24,47,0,0
+IT-Operations-L3,IT,Operations,L3,6,Dec 24,47,0,0
+IT-Operations-L3,IT,Operations,L3,7,Jan 25,47,0,1
+IT-Operations-L3,IT,Operations,L3,8,Feb 25,47,0,1
+IT-Operations-L3,IT,Operations,L3,9,Mar 25,47,0,0
+IT-Operations-L3,IT,Operations,L3,10,Apr 25,47,0,0
+IT-Operations-L3,IT,Operations,L3,11,May 25,47,0,1
+IT-Operations-L3,IT,Operations,L3,12,Jun 25,47,0,0
+IT-Operations-L3,IT,Operations,L3,13,Jul 25,47,0,0
+IT-Operations-L3,IT,Operations,L3,14,Aug 25,47,0,2
+IT-Operations-L3,IT,Operations,L3,15,Sep 25,47,0,1
+IT-Operations-L3,IT,Operations,L3,16,Oct 25,47,0,0
+IT-Operations-L3,IT,Operations,L3,17,Nov 25,47,0,0
+IT-Operations-L3,IT,Operations,L3,18,Dec 25,47,0,0
+IT-Operations-L3,IT,Operations,L3,19,Jan 26,47,0,1
+IT-Operations-L3,IT,Operations,L3,20,Feb 26,47,0,0
+IT-Operations-L3,IT,Operations,L3,21,Mar 26,47,0,1
+IT-Operations-L3,IT,Operations,L3,22,Apr 26,47,0,0
+IT-Operations-L3,IT,Operations,L3,23,May 26,47,0,1
+IT-Operations-L3,IT,Operations,L3,24,Jun 26,47,0,0
+IT-Operations-L4,IT,Operations,L4,1,Jul 24,30,0,1
+IT-Operations-L4,IT,Operations,L4,2,Aug 24,30,0,1
+IT-Operations-L4,IT,Operations,L4,3,Sep 24,30,0,0
+IT-Operations-L4,IT,Operations,L4,4,Oct 24,30,0,0
+IT-Operations-L4,IT,Operations,L4,5,Nov 24,30,0,0
+IT-Operations-L4,IT,Operations,L4,6,Dec 24,30,0,0
+IT-Operations-L4,IT,Operations,L4,7,Jan 25,30,0,0
+IT-Operations-L4,IT,Operations,L4,8,Feb 25,30,0,1
+IT-Operations-L4,IT,Operations,L4,9,Mar 25,30,0,0
+IT-Operations-L4,IT,Operations,L4,10,Apr 25,30,0,2
+IT-Operations-L4,IT,Operations,L4,11,May 25,30,0,1
+IT-Operations-L4,IT,Operations,L4,12,Jun 25,30,0,0
+IT-Operations-L4,IT,Operations,L4,13,Jul 25,30,0,0
+IT-Operations-L4,IT,Operations,L4,14,Aug 25,30,0,1
+IT-Operations-L4,IT,Operations,L4,15,Sep 25,30,0,0
+IT-Operations-L4,IT,Operations,L4,16,Oct 25,30,0,1
+IT-Operations-L4,IT,Operations,L4,17,Nov 25,30,0,0
+IT-Operations-L4,IT,Operations,L4,18,Dec 25,30,0,0
+IT-Operations-L4,IT,Operations,L4,19,Jan 26,30,0,1
+IT-Operations-L4,IT,Operations,L4,20,Feb 26,30,0,0
+IT-Operations-L4,IT,Operations,L4,21,Mar 26,30,0,0
+IT-Operations-L4,IT,Operations,L4,22,Apr 26,30,0,0
+IT-Operations-L4,IT,Operations,L4,23,May 26,30,0,0
+IT-Operations-L4,IT,Operations,L4,24,Jun 26,30,0,0
+IT-Operations-L5,IT,Operations,L5,1,Jul 24,27,1,0
+IT-Operations-L5,IT,Operations,L5,2,Aug 24,27,1,0
+IT-Operations-L5,IT,Operations,L5,3,Sep 24,27,1,0
+IT-Operations-L5,IT,Operations,L5,4,Oct 24,27,1,1
+IT-Operations-L5,IT,Operations,L5,5,Nov 24,27,1,0
+IT-Operations-L5,IT,Operations,L5,6,Dec 24,27,1,0
+IT-Operations-L5,IT,Operations,L5,7,Jan 25,27,1,0
+IT-Operations-L5,IT,Operations,L5,8,Feb 25,27,1,0
+IT-Operations-L5,IT,Operations,L5,9,Mar 25,27,1,1
+IT-Operations-L5,IT,Operations,L5,10,Apr 25,27,1,0
+IT-Operations-L5,IT,Operations,L5,11,May 25,27,1,0
+IT-Operations-L5,IT,Operations,L5,12,Jun 25,27,1,0
+IT-Operations-L5,IT,Operations,L5,13,Jul 25,27,1,0
+IT-Operations-L5,IT,Operations,L5,14,Aug 25,27,1,0
+IT-Operations-L5,IT,Operations,L5,15,Sep 25,27,1,0
+IT-Operations-L5,IT,Operations,L5,16,Oct 25,27,1,0
+IT-Operations-L5,IT,Operations,L5,17,Nov 25,27,1,0
+IT-Operations-L5,IT,Operations,L5,18,Dec 25,27,1,0
+IT-Operations-L5,IT,Operations,L5,19,Jan 26,27,1,0
+IT-Operations-L5,IT,Operations,L5,20,Feb 26,27,1,0
+IT-Operations-L5,IT,Operations,L5,21,Mar 26,27,1,1
+IT-Operations-L5,IT,Operations,L5,22,Apr 26,27,1,0
+IT-Operations-L5,IT,Operations,L5,23,May 26,27,1,0
+IT-Operations-L5,IT,Operations,L5,24,Jun 26,27,1,0
+IT-Operations-L6,IT,Operations,L6,1,Jul 24,9,0,0
+IT-Operations-L6,IT,Operations,L6,2,Aug 24,9,0,0
+IT-Operations-L6,IT,Operations,L6,3,Sep 24,9,0,1
+IT-Operations-L6,IT,Operations,L6,4,Oct 24,9,0,0
+IT-Operations-L6,IT,Operations,L6,5,Nov 24,9,0,0
+IT-Operations-L6,IT,Operations,L6,6,Dec 24,9,0,0
+IT-Operations-L6,IT,Operations,L6,7,Jan 25,9,0,0
+IT-Operations-L6,IT,Operations,L6,8,Feb 25,9,0,0
+IT-Operations-L6,IT,Operations,L6,9,Mar 25,9,0,0
+IT-Operations-L6,IT,Operations,L6,10,Apr 25,9,0,0
+IT-Operations-L6,IT,Operations,L6,11,May 25,9,0,0
+IT-Operations-L6,IT,Operations,L6,12,Jun 25,9,0,0
+IT-Operations-L6,IT,Operations,L6,13,Jul 25,9,0,0
+IT-Operations-L6,IT,Operations,L6,14,Aug 25,9,0,0
+IT-Operations-L6,IT,Operations,L6,15,Sep 25,9,0,0
+IT-Operations-L6,IT,Operations,L6,16,Oct 25,9,0,0
+IT-Operations-L6,IT,Operations,L6,17,Nov 25,9,0,0
+IT-Operations-L6,IT,Operations,L6,18,Dec 25,9,0,0
+IT-Operations-L6,IT,Operations,L6,19,Jan 26,9,0,0
+IT-Operations-L6,IT,Operations,L6,20,Feb 26,9,0,0
+IT-Operations-L6,IT,Operations,L6,21,Mar 26,9,0,0
+IT-Operations-L6,IT,Operations,L6,22,Apr 26,9,0,0
+IT-Operations-L6,IT,Operations,L6,23,May 26,9,0,0
+IT-Operations-L6,IT,Operations,L6,24,Jun 26,9,0,0
+IT-Sales-L1,IT,Sales,L1,1,Jul 24,30,0,0
+IT-Sales-L1,IT,Sales,L1,2,Aug 24,30,0,0
+IT-Sales-L1,IT,Sales,L1,3,Sep 24,30,0,1
+IT-Sales-L1,IT,Sales,L1,4,Oct 24,30,0,2
+IT-Sales-L1,IT,Sales,L1,5,Nov 24,30,0,0
+IT-Sales-L1,IT,Sales,L1,6,Dec 24,30,0,0
+IT-Sales-L1,IT,Sales,L1,7,Jan 25,30,0,0
+IT-Sales-L1,IT,Sales,L1,8,Feb 25,30,0,1
+IT-Sales-L1,IT,Sales,L1,9,Mar 25,30,0,0
+IT-Sales-L1,IT,Sales,L1,10,Apr 25,30,0,0
+IT-Sales-L1,IT,Sales,L1,11,May 25,30,0,2
+IT-Sales-L1,IT,Sales,L1,12,Jun 25,30,0,1
+IT-Sales-L1,IT,Sales,L1,13,Jul 25,30,0,0
+IT-Sales-L1,IT,Sales,L1,14,Aug 25,30,0,0
+IT-Sales-L1,IT,Sales,L1,15,Sep 25,30,0,2
+IT-Sales-L1,IT,Sales,L1,16,Oct 25,30,0,0
+IT-Sales-L1,IT,Sales,L1,17,Nov 25,30,0,0
+IT-Sales-L1,IT,Sales,L1,18,Dec 25,30,0,2
+IT-Sales-L1,IT,Sales,L1,19,Jan 26,30,0,1
+IT-Sales-L1,IT,Sales,L1,20,Feb 26,30,0,1
+IT-Sales-L1,IT,Sales,L1,21,Mar 26,30,0,0
+IT-Sales-L1,IT,Sales,L1,22,Apr 26,30,0,0
+IT-Sales-L1,IT,Sales,L1,23,May 26,30,0,0
+IT-Sales-L1,IT,Sales,L1,24,Jun 26,30,0,0
+IT-Sales-L2,IT,Sales,L2,1,Jul 24,37,1,0
+IT-Sales-L2,IT,Sales,L2,2,Aug 24,37,1,0
+IT-Sales-L2,IT,Sales,L2,3,Sep 24,37,1,0
+IT-Sales-L2,IT,Sales,L2,4,Oct 24,37,1,0
+IT-Sales-L2,IT,Sales,L2,5,Nov 24,37,1,1
+IT-Sales-L2,IT,Sales,L2,6,Dec 24,37,1,0
+IT-Sales-L2,IT,Sales,L2,7,Jan 25,37,1,0
+IT-Sales-L2,IT,Sales,L2,8,Feb 25,37,1,0
+IT-Sales-L2,IT,Sales,L2,9,Mar 25,37,1,2
+IT-Sales-L2,IT,Sales,L2,10,Apr 25,37,1,0
+IT-Sales-L2,IT,Sales,L2,11,May 25,37,1,0
+IT-Sales-L2,IT,Sales,L2,12,Jun 25,37,1,0
+IT-Sales-L2,IT,Sales,L2,13,Jul 25,37,1,0
+IT-Sales-L2,IT,Sales,L2,14,Aug 25,37,1,1
+IT-Sales-L2,IT,Sales,L2,15,Sep 25,37,1,2
+IT-Sales-L2,IT,Sales,L2,16,Oct 25,37,1,2
+IT-Sales-L2,IT,Sales,L2,17,Nov 25,37,1,0
+IT-Sales-L2,IT,Sales,L2,18,Dec 25,37,1,1
+IT-Sales-L2,IT,Sales,L2,19,Jan 26,37,1,0
+IT-Sales-L2,IT,Sales,L2,20,Feb 26,37,1,0
+IT-Sales-L2,IT,Sales,L2,21,Mar 26,37,1,0
+IT-Sales-L2,IT,Sales,L2,22,Apr 26,37,1,0
+IT-Sales-L2,IT,Sales,L2,23,May 26,37,1,0
+IT-Sales-L2,IT,Sales,L2,24,Jun 26,37,1,1
+IT-Sales-L3,IT,Sales,L3,1,Jul 24,33,0,0
+IT-Sales-L3,IT,Sales,L3,2,Aug 24,33,0,1
+IT-Sales-L3,IT,Sales,L3,3,Sep 24,33,0,0
+IT-Sales-L3,IT,Sales,L3,4,Oct 24,33,0,1
+IT-Sales-L3,IT,Sales,L3,5,Nov 24,33,0,0
+IT-Sales-L3,IT,Sales,L3,6,Dec 24,33,0,0
+IT-Sales-L3,IT,Sales,L3,7,Jan 25,33,0,0
+IT-Sales-L3,IT,Sales,L3,8,Feb 25,33,0,0
+IT-Sales-L3,IT,Sales,L3,9,Mar 25,33,0,0
+IT-Sales-L3,IT,Sales,L3,10,Apr 25,33,0,1
+IT-Sales-L3,IT,Sales,L3,11,May 25,33,0,0
+IT-Sales-L3,IT,Sales,L3,12,Jun 25,33,0,0
+IT-Sales-L3,IT,Sales,L3,13,Jul 25,33,0,1
+IT-Sales-L3,IT,Sales,L3,14,Aug 25,33,0,0
+IT-Sales-L3,IT,Sales,L3,15,Sep 25,33,0,0
+IT-Sales-L3,IT,Sales,L3,16,Oct 25,33,0,2
+IT-Sales-L3,IT,Sales,L3,17,Nov 25,33,0,1
+IT-Sales-L3,IT,Sales,L3,18,Dec 25,33,0,2
+IT-Sales-L3,IT,Sales,L3,19,Jan 26,33,0,1
+IT-Sales-L3,IT,Sales,L3,20,Feb 26,33,0,1
+IT-Sales-L3,IT,Sales,L3,21,Mar 26,33,0,0
+IT-Sales-L3,IT,Sales,L3,22,Apr 26,33,0,2
+IT-Sales-L3,IT,Sales,L3,23,May 26,33,0,0
+IT-Sales-L3,IT,Sales,L3,24,Jun 26,33,0,0
+IT-Sales-L4,IT,Sales,L4,1,Jul 24,17,0,1
+IT-Sales-L4,IT,Sales,L4,2,Aug 24,17,0,0
+IT-Sales-L4,IT,Sales,L4,3,Sep 24,17,0,1
+IT-Sales-L4,IT,Sales,L4,4,Oct 24,17,0,0
+IT-Sales-L4,IT,Sales,L4,5,Nov 24,17,0,0
+IT-Sales-L4,IT,Sales,L4,6,Dec 24,17,0,0
+IT-Sales-L4,IT,Sales,L4,7,Jan 25,17,0,0
+IT-Sales-L4,IT,Sales,L4,8,Feb 25,17,0,0
+IT-Sales-L4,IT,Sales,L4,9,Mar 25,17,0,0
+IT-Sales-L4,IT,Sales,L4,10,Apr 25,17,0,0
+IT-Sales-L4,IT,Sales,L4,11,May 25,17,0,0
+IT-Sales-L4,IT,Sales,L4,12,Jun 25,17,0,0
+IT-Sales-L4,IT,Sales,L4,13,Jul 25,17,0,0
+IT-Sales-L4,IT,Sales,L4,14,Aug 25,17,0,0
+IT-Sales-L4,IT,Sales,L4,15,Sep 25,17,0,0
+IT-Sales-L4,IT,Sales,L4,16,Oct 25,17,0,0
+IT-Sales-L4,IT,Sales,L4,17,Nov 25,17,0,0
+IT-Sales-L4,IT,Sales,L4,18,Dec 25,17,0,1
+IT-Sales-L4,IT,Sales,L4,19,Jan 26,17,0,0
+IT-Sales-L4,IT,Sales,L4,20,Feb 26,17,0,0
+IT-Sales-L4,IT,Sales,L4,21,Mar 26,17,0,0
+IT-Sales-L4,IT,Sales,L4,22,Apr 26,17,0,0
+IT-Sales-L4,IT,Sales,L4,23,May 26,17,0,0
+IT-Sales-L4,IT,Sales,L4,24,Jun 26,17,0,1
+IT-Sales-L5,IT,Sales,L5,1,Jul 24,6,0,0
+IT-Sales-L5,IT,Sales,L5,2,Aug 24,6,0,0
+IT-Sales-L5,IT,Sales,L5,3,Sep 24,6,0,0
+IT-Sales-L5,IT,Sales,L5,4,Oct 24,6,0,0
+IT-Sales-L5,IT,Sales,L5,5,Nov 24,6,0,0
+IT-Sales-L5,IT,Sales,L5,6,Dec 24,6,0,0
+IT-Sales-L5,IT,Sales,L5,7,Jan 25,6,0,0
+IT-Sales-L5,IT,Sales,L5,8,Feb 25,6,0,1
+IT-Sales-L5,IT,Sales,L5,9,Mar 25,6,0,0
+IT-Sales-L5,IT,Sales,L5,10,Apr 25,6,0,0
+IT-Sales-L5,IT,Sales,L5,11,May 25,6,0,0
+IT-Sales-L5,IT,Sales,L5,12,Jun 25,6,0,0
+IT-Sales-L5,IT,Sales,L5,13,Jul 25,6,0,0
+IT-Sales-L5,IT,Sales,L5,14,Aug 25,6,0,0
+IT-Sales-L5,IT,Sales,L5,15,Sep 25,6,0,0
+IT-Sales-L5,IT,Sales,L5,16,Oct 25,6,0,0
+IT-Sales-L5,IT,Sales,L5,17,Nov 25,6,0,0
+IT-Sales-L5,IT,Sales,L5,18,Dec 25,6,0,0
+IT-Sales-L5,IT,Sales,L5,19,Jan 26,6,0,0
+IT-Sales-L5,IT,Sales,L5,20,Feb 26,6,0,0
+IT-Sales-L5,IT,Sales,L5,21,Mar 26,6,0,0
+IT-Sales-L5,IT,Sales,L5,22,Apr 26,6,0,0
+IT-Sales-L5,IT,Sales,L5,23,May 26,6,0,0
+IT-Sales-L5,IT,Sales,L5,24,Jun 26,6,0,0
+IT-Tech-L1,IT,Tech,L1,1,Jul 24,46,1,0
+IT-Tech-L1,IT,Tech,L1,2,Aug 24,46,1,1
+IT-Tech-L1,IT,Tech,L1,3,Sep 24,46,1,0
+IT-Tech-L1,IT,Tech,L1,4,Oct 24,46,1,0
+IT-Tech-L1,IT,Tech,L1,5,Nov 24,46,1,0
+IT-Tech-L1,IT,Tech,L1,6,Dec 24,46,1,1
+IT-Tech-L1,IT,Tech,L1,7,Jan 25,46,1,0
+IT-Tech-L1,IT,Tech,L1,8,Feb 25,46,1,1
+IT-Tech-L1,IT,Tech,L1,9,Mar 25,46,1,1
+IT-Tech-L1,IT,Tech,L1,10,Apr 25,46,1,0
+IT-Tech-L1,IT,Tech,L1,11,May 25,46,1,0
+IT-Tech-L1,IT,Tech,L1,12,Jun 25,46,1,1
+IT-Tech-L1,IT,Tech,L1,13,Jul 25,46,1,0
+IT-Tech-L1,IT,Tech,L1,14,Aug 25,46,1,0
+IT-Tech-L1,IT,Tech,L1,15,Sep 25,46,1,0
+IT-Tech-L1,IT,Tech,L1,16,Oct 25,46,1,1
+IT-Tech-L1,IT,Tech,L1,17,Nov 25,46,1,0
+IT-Tech-L1,IT,Tech,L1,18,Dec 25,46,1,1
+IT-Tech-L1,IT,Tech,L1,19,Jan 26,46,1,0
+IT-Tech-L1,IT,Tech,L1,20,Feb 26,46,1,1
+IT-Tech-L1,IT,Tech,L1,21,Mar 26,46,1,0
+IT-Tech-L1,IT,Tech,L1,22,Apr 26,46,1,0
+IT-Tech-L1,IT,Tech,L1,23,May 26,46,1,0
+IT-Tech-L1,IT,Tech,L1,24,Jun 26,46,1,0
+IT-Tech-L2,IT,Tech,L2,1,Jul 24,55,1,0
+IT-Tech-L2,IT,Tech,L2,2,Aug 24,55,1,0
+IT-Tech-L2,IT,Tech,L2,3,Sep 24,55,1,0
+IT-Tech-L2,IT,Tech,L2,4,Oct 24,55,1,0
+IT-Tech-L2,IT,Tech,L2,5,Nov 24,55,1,0
+IT-Tech-L2,IT,Tech,L2,6,Dec 24,55,1,0
+IT-Tech-L2,IT,Tech,L2,7,Jan 25,55,1,0
+IT-Tech-L2,IT,Tech,L2,8,Feb 25,55,1,1
+IT-Tech-L2,IT,Tech,L2,9,Mar 25,55,1,0
+IT-Tech-L2,IT,Tech,L2,10,Apr 25,55,1,1
+IT-Tech-L2,IT,Tech,L2,11,May 25,55,1,2
+IT-Tech-L2,IT,Tech,L2,12,Jun 25,55,1,0
+IT-Tech-L2,IT,Tech,L2,13,Jul 25,55,1,1
+IT-Tech-L2,IT,Tech,L2,14,Aug 25,55,1,0
+IT-Tech-L2,IT,Tech,L2,15,Sep 25,55,1,0
+IT-Tech-L2,IT,Tech,L2,16,Oct 25,55,1,0
+IT-Tech-L2,IT,Tech,L2,17,Nov 25,55,1,0
+IT-Tech-L2,IT,Tech,L2,18,Dec 25,55,1,0
+IT-Tech-L2,IT,Tech,L2,19,Jan 26,55,1,2
+IT-Tech-L2,IT,Tech,L2,20,Feb 26,55,1,0
+IT-Tech-L2,IT,Tech,L2,21,Mar 26,55,1,0
+IT-Tech-L2,IT,Tech,L2,22,Apr 26,55,1,0
+IT-Tech-L2,IT,Tech,L2,23,May 26,55,1,2
+IT-Tech-L2,IT,Tech,L2,24,Jun 26,55,1,0
+IT-Tech-L3,IT,Tech,L3,1,Jul 24,32,0,0
+IT-Tech-L3,IT,Tech,L3,2,Aug 24,32,0,0
+IT-Tech-L3,IT,Tech,L3,3,Sep 24,32,0,0
+IT-Tech-L3,IT,Tech,L3,4,Oct 24,32,0,0
+IT-Tech-L3,IT,Tech,L3,5,Nov 24,32,0,0
+IT-Tech-L3,IT,Tech,L3,6,Dec 24,32,0,0
+IT-Tech-L3,IT,Tech,L3,7,Jan 25,32,0,0
+IT-Tech-L3,IT,Tech,L3,8,Feb 25,32,0,0
+IT-Tech-L3,IT,Tech,L3,9,Mar 25,32,0,0
+IT-Tech-L3,IT,Tech,L3,10,Apr 25,32,0,1
+IT-Tech-L3,IT,Tech,L3,11,May 25,32,0,0
+IT-Tech-L3,IT,Tech,L3,12,Jun 25,32,0,1
+IT-Tech-L3,IT,Tech,L3,13,Jul 25,32,0,0
+IT-Tech-L3,IT,Tech,L3,14,Aug 25,32,0,0
+IT-Tech-L3,IT,Tech,L3,15,Sep 25,32,0,0
+IT-Tech-L3,IT,Tech,L3,16,Oct 25,32,0,0
+IT-Tech-L3,IT,Tech,L3,17,Nov 25,32,0,0
+IT-Tech-L3,IT,Tech,L3,18,Dec 25,32,0,0
+IT-Tech-L3,IT,Tech,L3,19,Jan 26,32,0,0
+IT-Tech-L3,IT,Tech,L3,20,Feb 26,32,0,0
+IT-Tech-L3,IT,Tech,L3,21,Mar 26,32,0,0
+IT-Tech-L3,IT,Tech,L3,22,Apr 26,32,0,0
+IT-Tech-L3,IT,Tech,L3,23,May 26,32,0,0
+IT-Tech-L3,IT,Tech,L3,24,Jun 26,32,0,0
+IT-Tech-L4,IT,Tech,L4,1,Jul 24,23,1,0
+IT-Tech-L4,IT,Tech,L4,2,Aug 24,23,1,2
+IT-Tech-L4,IT,Tech,L4,3,Sep 24,23,1,0
+IT-Tech-L4,IT,Tech,L4,4,Oct 24,23,1,0
+IT-Tech-L4,IT,Tech,L4,5,Nov 24,23,1,0
+IT-Tech-L4,IT,Tech,L4,6,Dec 24,23,1,0
+IT-Tech-L4,IT,Tech,L4,7,Jan 25,23,1,1
+IT-Tech-L4,IT,Tech,L4,8,Feb 25,23,1,1
+IT-Tech-L4,IT,Tech,L4,9,Mar 25,23,1,1
+IT-Tech-L4,IT,Tech,L4,10,Apr 25,23,1,0
+IT-Tech-L4,IT,Tech,L4,11,May 25,23,1,0
+IT-Tech-L4,IT,Tech,L4,12,Jun 25,23,1,0
+IT-Tech-L4,IT,Tech,L4,13,Jul 25,23,1,0
+IT-Tech-L4,IT,Tech,L4,14,Aug 25,23,1,0
+IT-Tech-L4,IT,Tech,L4,15,Sep 25,23,1,1
+IT-Tech-L4,IT,Tech,L4,16,Oct 25,23,1,0
+IT-Tech-L4,IT,Tech,L4,17,Nov 25,23,1,0
+IT-Tech-L4,IT,Tech,L4,18,Dec 25,23,1,0
+IT-Tech-L4,IT,Tech,L4,19,Jan 26,23,1,0
+IT-Tech-L4,IT,Tech,L4,20,Feb 26,23,1,0
+IT-Tech-L4,IT,Tech,L4,21,Mar 26,23,1,1
+IT-Tech-L4,IT,Tech,L4,22,Apr 26,23,1,0
+IT-Tech-L4,IT,Tech,L4,23,May 26,23,1,1
+IT-Tech-L4,IT,Tech,L4,24,Jun 26,23,1,0
+IT-Tech-L5,IT,Tech,L5,1,Jul 24,17,1,0
+IT-Tech-L5,IT,Tech,L5,2,Aug 24,17,1,0
+IT-Tech-L5,IT,Tech,L5,3,Sep 24,17,1,0
+IT-Tech-L5,IT,Tech,L5,4,Oct 24,17,1,0
+IT-Tech-L5,IT,Tech,L5,5,Nov 24,17,1,0
+IT-Tech-L5,IT,Tech,L5,6,Dec 24,17,1,0
+IT-Tech-L5,IT,Tech,L5,7,Jan 25,17,1,1
+IT-Tech-L5,IT,Tech,L5,8,Feb 25,17,1,0
+IT-Tech-L5,IT,Tech,L5,9,Mar 25,17,1,0
+IT-Tech-L5,IT,Tech,L5,10,Apr 25,17,1,0
+IT-Tech-L5,IT,Tech,L5,11,May 25,17,1,0
+IT-Tech-L5,IT,Tech,L5,12,Jun 25,17,1,0
+IT-Tech-L5,IT,Tech,L5,13,Jul 25,17,1,0
+IT-Tech-L5,IT,Tech,L5,14,Aug 25,17,1,0
+IT-Tech-L5,IT,Tech,L5,15,Sep 25,17,1,0
+IT-Tech-L5,IT,Tech,L5,16,Oct 25,17,1,0
+IT-Tech-L5,IT,Tech,L5,17,Nov 25,17,1,0
+IT-Tech-L5,IT,Tech,L5,18,Dec 25,17,1,0
+IT-Tech-L5,IT,Tech,L5,19,Jan 26,17,1,1
+IT-Tech-L5,IT,Tech,L5,20,Feb 26,17,1,0
+IT-Tech-L5,IT,Tech,L5,21,Mar 26,17,1,0
+IT-Tech-L5,IT,Tech,L5,22,Apr 26,17,1,0
+IT-Tech-L5,IT,Tech,L5,23,May 26,17,1,0
+IT-Tech-L5,IT,Tech,L5,24,Jun 26,17,1,1
+PL-Customer Service-L1,PL,Customer Service,L1,1,Jul 24,76,0,1
+PL-Customer Service-L1,PL,Customer Service,L1,2,Aug 24,76,0,1
+PL-Customer Service-L1,PL,Customer Service,L1,3,Sep 24,76,0,1
+PL-Customer Service-L1,PL,Customer Service,L1,4,Oct 24,76,0,1
+PL-Customer Service-L1,PL,Customer Service,L1,5,Nov 24,76,0,0
+PL-Customer Service-L1,PL,Customer Service,L1,6,Dec 24,76,0,3
+PL-Customer Service-L1,PL,Customer Service,L1,7,Jan 25,76,0,1
+PL-Customer Service-L1,PL,Customer Service,L1,8,Feb 25,76,0,1
+PL-Customer Service-L1,PL,Customer Service,L1,9,Mar 25,76,0,0
+PL-Customer Service-L1,PL,Customer Service,L1,10,Apr 25,76,0,2
+PL-Customer Service-L1,PL,Customer Service,L1,11,May 25,76,0,2
+PL-Customer Service-L1,PL,Customer Service,L1,12,Jun 25,76,0,0
+PL-Customer Service-L1,PL,Customer Service,L1,13,Jul 25,76,0,1
+PL-Customer Service-L1,PL,Customer Service,L1,14,Aug 25,76,0,0
+PL-Customer Service-L1,PL,Customer Service,L1,15,Sep 25,76,0,1
+PL-Customer Service-L1,PL,Customer Service,L1,16,Oct 25,76,0,1
+PL-Customer Service-L1,PL,Customer Service,L1,17,Nov 25,76,0,1
+PL-Customer Service-L1,PL,Customer Service,L1,18,Dec 25,76,0,2
+PL-Customer Service-L1,PL,Customer Service,L1,19,Jan 26,76,0,2
+PL-Customer Service-L1,PL,Customer Service,L1,20,Feb 26,76,0,0
+PL-Customer Service-L1,PL,Customer Service,L1,21,Mar 26,76,0,1
+PL-Customer Service-L1,PL,Customer Service,L1,22,Apr 26,76,0,1
+PL-Customer Service-L1,PL,Customer Service,L1,23,May 26,76,0,1
+PL-Customer Service-L1,PL,Customer Service,L1,24,Jun 26,76,0,2
+PL-Customer Service-L2,PL,Customer Service,L2,1,Jul 24,104,0,2
+PL-Customer Service-L2,PL,Customer Service,L2,2,Aug 24,104,0,1
+PL-Customer Service-L2,PL,Customer Service,L2,3,Sep 24,104,0,2
+PL-Customer Service-L2,PL,Customer Service,L2,4,Oct 24,104,0,3
+PL-Customer Service-L2,PL,Customer Service,L2,5,Nov 24,104,0,0
+PL-Customer Service-L2,PL,Customer Service,L2,6,Dec 24,104,0,3
+PL-Customer Service-L2,PL,Customer Service,L2,7,Jan 25,104,0,1
+PL-Customer Service-L2,PL,Customer Service,L2,8,Feb 25,104,0,2
+PL-Customer Service-L2,PL,Customer Service,L2,9,Mar 25,104,0,1
+PL-Customer Service-L2,PL,Customer Service,L2,10,Apr 25,104,0,0
+PL-Customer Service-L2,PL,Customer Service,L2,11,May 25,104,0,1
+PL-Customer Service-L2,PL,Customer Service,L2,12,Jun 25,104,0,4
+PL-Customer Service-L2,PL,Customer Service,L2,13,Jul 25,104,0,1
+PL-Customer Service-L2,PL,Customer Service,L2,14,Aug 25,104,0,1
+PL-Customer Service-L2,PL,Customer Service,L2,15,Sep 25,104,0,2
+PL-Customer Service-L2,PL,Customer Service,L2,16,Oct 25,104,0,3
+PL-Customer Service-L2,PL,Customer Service,L2,17,Nov 25,104,0,1
+PL-Customer Service-L2,PL,Customer Service,L2,18,Dec 25,104,0,2
+PL-Customer Service-L2,PL,Customer Service,L2,19,Jan 26,104,0,1
+PL-Customer Service-L2,PL,Customer Service,L2,20,Feb 26,104,0,1
+PL-Customer Service-L2,PL,Customer Service,L2,21,Mar 26,104,0,3
+PL-Customer Service-L2,PL,Customer Service,L2,22,Apr 26,104,0,1
+PL-Customer Service-L2,PL,Customer Service,L2,23,May 26,104,0,1
+PL-Customer Service-L2,PL,Customer Service,L2,24,Jun 26,104,0,5
+PL-Customer Service-L3,PL,Customer Service,L3,1,Jul 24,71,1,1
+PL-Customer Service-L3,PL,Customer Service,L3,2,Aug 24,71,1,1
+PL-Customer Service-L3,PL,Customer Service,L3,3,Sep 24,71,1,2
+PL-Customer Service-L3,PL,Customer Service,L3,4,Oct 24,71,1,1
+PL-Customer Service-L3,PL,Customer Service,L3,5,Nov 24,71,1,1
+PL-Customer Service-L3,PL,Customer Service,L3,6,Dec 24,71,1,0
+PL-Customer Service-L3,PL,Customer Service,L3,7,Jan 25,71,1,3
+PL-Customer Service-L3,PL,Customer Service,L3,8,Feb 25,71,1,0
+PL-Customer Service-L3,PL,Customer Service,L3,9,Mar 25,71,1,1
+PL-Customer Service-L3,PL,Customer Service,L3,10,Apr 25,71,1,1
+PL-Customer Service-L3,PL,Customer Service,L3,11,May 25,71,1,1
+PL-Customer Service-L3,PL,Customer Service,L3,12,Jun 25,71,1,2
+PL-Customer Service-L3,PL,Customer Service,L3,13,Jul 25,71,1,3
+PL-Customer Service-L3,PL,Customer Service,L3,14,Aug 25,71,1,1
+PL-Customer Service-L3,PL,Customer Service,L3,15,Sep 25,71,1,0
+PL-Customer Service-L3,PL,Customer Service,L3,16,Oct 25,71,1,0
+PL-Customer Service-L3,PL,Customer Service,L3,17,Nov 25,71,1,1
+PL-Customer Service-L3,PL,Customer Service,L3,18,Dec 25,71,1,1
+PL-Customer Service-L3,PL,Customer Service,L3,19,Jan 26,71,1,2
+PL-Customer Service-L3,PL,Customer Service,L3,20,Feb 26,71,1,3
+PL-Customer Service-L3,PL,Customer Service,L3,21,Mar 26,71,1,2
+PL-Customer Service-L3,PL,Customer Service,L3,22,Apr 26,71,1,1
+PL-Customer Service-L3,PL,Customer Service,L3,23,May 26,71,1,3
+PL-Customer Service-L3,PL,Customer Service,L3,24,Jun 26,71,1,1
+PL-Customer Service-L4,PL,Customer Service,L4,1,Jul 24,44,0,0
+PL-Customer Service-L4,PL,Customer Service,L4,2,Aug 24,44,0,1
+PL-Customer Service-L4,PL,Customer Service,L4,3,Sep 24,44,0,2
+PL-Customer Service-L4,PL,Customer Service,L4,4,Oct 24,44,0,0
+PL-Customer Service-L4,PL,Customer Service,L4,5,Nov 24,44,0,1
+PL-Customer Service-L4,PL,Customer Service,L4,6,Dec 24,44,0,0
+PL-Customer Service-L4,PL,Customer Service,L4,7,Jan 25,44,0,0
+PL-Customer Service-L4,PL,Customer Service,L4,8,Feb 25,44,0,1
+PL-Customer Service-L4,PL,Customer Service,L4,9,Mar 25,44,0,1
+PL-Customer Service-L4,PL,Customer Service,L4,10,Apr 25,44,0,1
+PL-Customer Service-L4,PL,Customer Service,L4,11,May 25,44,0,0
+PL-Customer Service-L4,PL,Customer Service,L4,12,Jun 25,44,0,2
+PL-Customer Service-L4,PL,Customer Service,L4,13,Jul 25,44,0,1
+PL-Customer Service-L4,PL,Customer Service,L4,14,Aug 25,44,0,0
+PL-Customer Service-L4,PL,Customer Service,L4,15,Sep 25,44,0,2
+PL-Customer Service-L4,PL,Customer Service,L4,16,Oct 25,44,0,0
+PL-Customer Service-L4,PL,Customer Service,L4,17,Nov 25,44,0,0
+PL-Customer Service-L4,PL,Customer Service,L4,18,Dec 25,44,0,1
+PL-Customer Service-L4,PL,Customer Service,L4,19,Jan 26,44,0,0
+PL-Customer Service-L4,PL,Customer Service,L4,20,Feb 26,44,0,1
+PL-Customer Service-L4,PL,Customer Service,L4,21,Mar 26,44,0,0
+PL-Customer Service-L4,PL,Customer Service,L4,22,Apr 26,44,0,1
+PL-Customer Service-L4,PL,Customer Service,L4,23,May 26,44,0,2
+PL-Customer Service-L4,PL,Customer Service,L4,24,Jun 26,44,0,1
+PL-Customer Service-L5,PL,Customer Service,L5,1,Jul 24,26,1,0
+PL-Customer Service-L5,PL,Customer Service,L5,2,Aug 24,26,1,1
+PL-Customer Service-L5,PL,Customer Service,L5,3,Sep 24,26,1,0
+PL-Customer Service-L5,PL,Customer Service,L5,4,Oct 24,26,1,0
+PL-Customer Service-L5,PL,Customer Service,L5,5,Nov 24,26,1,1
+PL-Customer Service-L5,PL,Customer Service,L5,6,Dec 24,26,1,0
+PL-Customer Service-L5,PL,Customer Service,L5,7,Jan 25,26,1,1
+PL-Customer Service-L5,PL,Customer Service,L5,8,Feb 25,26,1,1
+PL-Customer Service-L5,PL,Customer Service,L5,9,Mar 25,26,1,0
+PL-Customer Service-L5,PL,Customer Service,L5,10,Apr 25,26,1,0
+PL-Customer Service-L5,PL,Customer Service,L5,11,May 25,26,1,0
+PL-Customer Service-L5,PL,Customer Service,L5,12,Jun 25,26,1,0
+PL-Customer Service-L5,PL,Customer Service,L5,13,Jul 25,26,1,0
+PL-Customer Service-L5,PL,Customer Service,L5,14,Aug 25,26,1,1
+PL-Customer Service-L5,PL,Customer Service,L5,15,Sep 25,26,1,0
+PL-Customer Service-L5,PL,Customer Service,L5,16,Oct 25,26,1,0
+PL-Customer Service-L5,PL,Customer Service,L5,17,Nov 25,26,1,0
+PL-Customer Service-L5,PL,Customer Service,L5,18,Dec 25,26,1,1
+PL-Customer Service-L5,PL,Customer Service,L5,19,Jan 26,26,1,0
+PL-Customer Service-L5,PL,Customer Service,L5,20,Feb 26,26,1,1
+PL-Customer Service-L5,PL,Customer Service,L5,21,Mar 26,26,1,1
+PL-Customer Service-L5,PL,Customer Service,L5,22,Apr 26,26,1,2
+PL-Customer Service-L5,PL,Customer Service,L5,23,May 26,26,1,0
+PL-Customer Service-L5,PL,Customer Service,L5,24,Jun 26,26,1,0
+PL-Customer Service-L6,PL,Customer Service,L6,1,Jul 24,7,0,0
+PL-Customer Service-L6,PL,Customer Service,L6,2,Aug 24,7,0,1
+PL-Customer Service-L6,PL,Customer Service,L6,3,Sep 24,7,0,0
+PL-Customer Service-L6,PL,Customer Service,L6,4,Oct 24,7,0,0
+PL-Customer Service-L6,PL,Customer Service,L6,5,Nov 24,7,0,0
+PL-Customer Service-L6,PL,Customer Service,L6,6,Dec 24,7,0,0
+PL-Customer Service-L6,PL,Customer Service,L6,7,Jan 25,7,0,0
+PL-Customer Service-L6,PL,Customer Service,L6,8,Feb 25,7,0,0
+PL-Customer Service-L6,PL,Customer Service,L6,9,Mar 25,7,0,0
+PL-Customer Service-L6,PL,Customer Service,L6,10,Apr 25,7,0,0
+PL-Customer Service-L6,PL,Customer Service,L6,11,May 25,7,0,0
+PL-Customer Service-L6,PL,Customer Service,L6,12,Jun 25,7,0,1
+PL-Customer Service-L6,PL,Customer Service,L6,13,Jul 25,7,0,0
+PL-Customer Service-L6,PL,Customer Service,L6,14,Aug 25,7,0,0
+PL-Customer Service-L6,PL,Customer Service,L6,15,Sep 25,7,0,0
+PL-Customer Service-L6,PL,Customer Service,L6,16,Oct 25,7,0,0
+PL-Customer Service-L6,PL,Customer Service,L6,17,Nov 25,7,0,1
+PL-Customer Service-L6,PL,Customer Service,L6,18,Dec 25,7,0,1
+PL-Customer Service-L6,PL,Customer Service,L6,19,Jan 26,7,0,0
+PL-Customer Service-L6,PL,Customer Service,L6,20,Feb 26,7,0,0
+PL-Customer Service-L6,PL,Customer Service,L6,21,Mar 26,7,0,0
+PL-Customer Service-L6,PL,Customer Service,L6,22,Apr 26,7,0,0
+PL-Customer Service-L6,PL,Customer Service,L6,23,May 26,7,0,0
+PL-Customer Service-L6,PL,Customer Service,L6,24,Jun 26,7,0,0
+PL-Finance-L1,PL,Finance,L1,1,Jul 24,31,1,0
+PL-Finance-L1,PL,Finance,L1,2,Aug 24,31,1,0
+PL-Finance-L1,PL,Finance,L1,3,Sep 24,31,1,0
+PL-Finance-L1,PL,Finance,L1,4,Oct 24,31,1,1
+PL-Finance-L1,PL,Finance,L1,5,Nov 24,31,1,0
+PL-Finance-L1,PL,Finance,L1,6,Dec 24,31,1,0
+PL-Finance-L1,PL,Finance,L1,7,Jan 25,31,1,0
+PL-Finance-L1,PL,Finance,L1,8,Feb 25,31,1,1
+PL-Finance-L1,PL,Finance,L1,9,Mar 25,31,1,0
+PL-Finance-L1,PL,Finance,L1,10,Apr 25,31,1,1
+PL-Finance-L1,PL,Finance,L1,11,May 25,31,1,0
+PL-Finance-L1,PL,Finance,L1,12,Jun 25,31,1,0
+PL-Finance-L1,PL,Finance,L1,13,Jul 25,31,1,0
+PL-Finance-L1,PL,Finance,L1,14,Aug 25,31,1,0
+PL-Finance-L1,PL,Finance,L1,15,Sep 25,31,1,0
+PL-Finance-L1,PL,Finance,L1,16,Oct 25,31,1,0
+PL-Finance-L1,PL,Finance,L1,17,Nov 25,31,1,2
+PL-Finance-L1,PL,Finance,L1,18,Dec 25,31,1,0
+PL-Finance-L1,PL,Finance,L1,19,Jan 26,31,1,1
+PL-Finance-L1,PL,Finance,L1,20,Feb 26,31,1,0
+PL-Finance-L1,PL,Finance,L1,21,Mar 26,31,1,0
+PL-Finance-L1,PL,Finance,L1,22,Apr 26,31,1,0
+PL-Finance-L1,PL,Finance,L1,23,May 26,31,1,0
+PL-Finance-L1,PL,Finance,L1,24,Jun 26,31,1,1
+PL-Finance-L2,PL,Finance,L2,1,Jul 24,24,0,0
+PL-Finance-L2,PL,Finance,L2,2,Aug 24,24,0,0
+PL-Finance-L2,PL,Finance,L2,3,Sep 24,24,0,0
+PL-Finance-L2,PL,Finance,L2,4,Oct 24,24,0,2
+PL-Finance-L2,PL,Finance,L2,5,Nov 24,24,0,1
+PL-Finance-L2,PL,Finance,L2,6,Dec 24,24,0,1
+PL-Finance-L2,PL,Finance,L2,7,Jan 25,24,0,0
+PL-Finance-L2,PL,Finance,L2,8,Feb 25,24,0,0
+PL-Finance-L2,PL,Finance,L2,9,Mar 25,24,0,0
+PL-Finance-L2,PL,Finance,L2,10,Apr 25,24,0,0
+PL-Finance-L2,PL,Finance,L2,11,May 25,24,0,1
+PL-Finance-L2,PL,Finance,L2,12,Jun 25,24,0,0
+PL-Finance-L2,PL,Finance,L2,13,Jul 25,24,0,0
+PL-Finance-L2,PL,Finance,L2,14,Aug 25,24,0,1
+PL-Finance-L2,PL,Finance,L2,15,Sep 25,24,0,0
+PL-Finance-L2,PL,Finance,L2,16,Oct 25,24,0,0
+PL-Finance-L2,PL,Finance,L2,17,Nov 25,24,0,1
+PL-Finance-L2,PL,Finance,L2,18,Dec 25,24,0,0
+PL-Finance-L2,PL,Finance,L2,19,Jan 26,24,0,1
+PL-Finance-L2,PL,Finance,L2,20,Feb 26,24,0,0
+PL-Finance-L2,PL,Finance,L2,21,Mar 26,24,0,0
+PL-Finance-L2,PL,Finance,L2,22,Apr 26,24,0,0
+PL-Finance-L2,PL,Finance,L2,23,May 26,24,0,0
+PL-Finance-L2,PL,Finance,L2,24,Jun 26,24,0,1
+PL-Finance-L3,PL,Finance,L3,1,Jul 24,26,0,0
+PL-Finance-L3,PL,Finance,L3,2,Aug 24,26,0,0
+PL-Finance-L3,PL,Finance,L3,3,Sep 24,26,0,0
+PL-Finance-L3,PL,Finance,L3,4,Oct 24,26,0,1
+PL-Finance-L3,PL,Finance,L3,5,Nov 24,26,0,0
+PL-Finance-L3,PL,Finance,L3,6,Dec 24,26,0,1
+PL-Finance-L3,PL,Finance,L3,7,Jan 25,26,0,0
+PL-Finance-L3,PL,Finance,L3,8,Feb 25,26,0,0
+PL-Finance-L3,PL,Finance,L3,9,Mar 25,26,0,0
+PL-Finance-L3,PL,Finance,L3,10,Apr 25,26,0,0
+PL-Finance-L3,PL,Finance,L3,11,May 25,26,0,1
+PL-Finance-L3,PL,Finance,L3,12,Jun 25,26,0,0
+PL-Finance-L3,PL,Finance,L3,13,Jul 25,26,0,1
+PL-Finance-L3,PL,Finance,L3,14,Aug 25,26,0,0
+PL-Finance-L3,PL,Finance,L3,15,Sep 25,26,0,1
+PL-Finance-L3,PL,Finance,L3,16,Oct 25,26,0,0
+PL-Finance-L3,PL,Finance,L3,17,Nov 25,26,0,2
+PL-Finance-L3,PL,Finance,L3,18,Dec 25,26,0,0
+PL-Finance-L3,PL,Finance,L3,19,Jan 26,26,0,0
+PL-Finance-L3,PL,Finance,L3,20,Feb 26,26,0,0
+PL-Finance-L3,PL,Finance,L3,21,Mar 26,26,0,0
+PL-Finance-L3,PL,Finance,L3,22,Apr 26,26,0,0
+PL-Finance-L3,PL,Finance,L3,23,May 26,26,0,0
+PL-Finance-L3,PL,Finance,L3,24,Jun 26,26,0,1
+PL-Finance-L4,PL,Finance,L4,1,Jul 24,11,0,0
+PL-Finance-L4,PL,Finance,L4,2,Aug 24,11,0,0
+PL-Finance-L4,PL,Finance,L4,3,Sep 24,11,0,0
+PL-Finance-L4,PL,Finance,L4,4,Oct 24,11,0,1
+PL-Finance-L4,PL,Finance,L4,5,Nov 24,11,0,0
+PL-Finance-L4,PL,Finance,L4,6,Dec 24,11,0,1
+PL-Finance-L4,PL,Finance,L4,7,Jan 25,11,0,0
+PL-Finance-L4,PL,Finance,L4,8,Feb 25,11,0,0
+PL-Finance-L4,PL,Finance,L4,9,Mar 25,11,0,0
+PL-Finance-L4,PL,Finance,L4,10,Apr 25,11,0,0
+PL-Finance-L4,PL,Finance,L4,11,May 25,11,0,0
+PL-Finance-L4,PL,Finance,L4,12,Jun 25,11,0,0
+PL-Finance-L4,PL,Finance,L4,13,Jul 25,11,0,0
+PL-Finance-L4,PL,Finance,L4,14,Aug 25,11,0,0
+PL-Finance-L4,PL,Finance,L4,15,Sep 25,11,0,0
+PL-Finance-L4,PL,Finance,L4,16,Oct 25,11,0,0
+PL-Finance-L4,PL,Finance,L4,17,Nov 25,11,0,1
+PL-Finance-L4,PL,Finance,L4,18,Dec 25,11,0,0
+PL-Finance-L4,PL,Finance,L4,19,Jan 26,11,0,0
+PL-Finance-L4,PL,Finance,L4,20,Feb 26,11,0,0
+PL-Finance-L4,PL,Finance,L4,21,Mar 26,11,0,0
+PL-Finance-L4,PL,Finance,L4,22,Apr 26,11,0,0
+PL-Finance-L4,PL,Finance,L4,23,May 26,11,0,0
+PL-Finance-L4,PL,Finance,L4,24,Jun 26,11,0,0
+PL-Finance-L5,PL,Finance,L5,1,Jul 24,12,1,0
+PL-Finance-L5,PL,Finance,L5,2,Aug 24,12,1,0
+PL-Finance-L5,PL,Finance,L5,3,Sep 24,12,1,0
+PL-Finance-L5,PL,Finance,L5,4,Oct 24,12,1,2
+PL-Finance-L5,PL,Finance,L5,5,Nov 24,12,1,1
+PL-Finance-L5,PL,Finance,L5,6,Dec 24,12,1,0
+PL-Finance-L5,PL,Finance,L5,7,Jan 25,12,1,0
+PL-Finance-L5,PL,Finance,L5,8,Feb 25,12,1,0
+PL-Finance-L5,PL,Finance,L5,9,Mar 25,12,1,0
+PL-Finance-L5,PL,Finance,L5,10,Apr 25,12,1,0
+PL-Finance-L5,PL,Finance,L5,11,May 25,12,1,0
+PL-Finance-L5,PL,Finance,L5,12,Jun 25,12,1,0
+PL-Finance-L5,PL,Finance,L5,13,Jul 25,12,1,0
+PL-Finance-L5,PL,Finance,L5,14,Aug 25,12,1,0
+PL-Finance-L5,PL,Finance,L5,15,Sep 25,12,1,1
+PL-Finance-L5,PL,Finance,L5,16,Oct 25,12,1,1
+PL-Finance-L5,PL,Finance,L5,17,Nov 25,12,1,0
+PL-Finance-L5,PL,Finance,L5,18,Dec 25,12,1,0
+PL-Finance-L5,PL,Finance,L5,19,Jan 26,12,1,0
+PL-Finance-L5,PL,Finance,L5,20,Feb 26,12,1,0
+PL-Finance-L5,PL,Finance,L5,21,Mar 26,12,1,0
+PL-Finance-L5,PL,Finance,L5,22,Apr 26,12,1,0
+PL-Finance-L5,PL,Finance,L5,23,May 26,12,1,0
+PL-Finance-L5,PL,Finance,L5,24,Jun 26,12,1,1
+PL-HR-L1,PL,HR,L1,1,Jul 24,32,1,0
+PL-HR-L1,PL,HR,L1,2,Aug 24,32,1,1
+PL-HR-L1,PL,HR,L1,3,Sep 24,32,1,0
+PL-HR-L1,PL,HR,L1,4,Oct 24,32,1,0
+PL-HR-L1,PL,HR,L1,5,Nov 24,32,1,0
+PL-HR-L1,PL,HR,L1,6,Dec 24,32,1,0
+PL-HR-L1,PL,HR,L1,7,Jan 25,32,1,1
+PL-HR-L1,PL,HR,L1,8,Feb 25,32,1,0
+PL-HR-L1,PL,HR,L1,9,Mar 25,32,1,1
+PL-HR-L1,PL,HR,L1,10,Apr 25,32,1,0
+PL-HR-L1,PL,HR,L1,11,May 25,32,1,0
+PL-HR-L1,PL,HR,L1,12,Jun 25,32,1,1
+PL-HR-L1,PL,HR,L1,13,Jul 25,32,1,1
+PL-HR-L1,PL,HR,L1,14,Aug 25,32,1,0
+PL-HR-L1,PL,HR,L1,15,Sep 25,32,1,0
+PL-HR-L1,PL,HR,L1,16,Oct 25,32,1,0
+PL-HR-L1,PL,HR,L1,17,Nov 25,32,1,1
+PL-HR-L1,PL,HR,L1,18,Dec 25,32,1,0
+PL-HR-L1,PL,HR,L1,19,Jan 26,32,1,0
+PL-HR-L1,PL,HR,L1,20,Feb 26,32,1,0
+PL-HR-L1,PL,HR,L1,21,Mar 26,32,1,0
+PL-HR-L1,PL,HR,L1,22,Apr 26,32,1,1
+PL-HR-L1,PL,HR,L1,23,May 26,32,1,1
+PL-HR-L1,PL,HR,L1,24,Jun 26,32,1,0
+PL-HR-L2,PL,HR,L2,1,Jul 24,21,0,0
+PL-HR-L2,PL,HR,L2,2,Aug 24,21,0,0
+PL-HR-L2,PL,HR,L2,3,Sep 24,21,0,0
+PL-HR-L2,PL,HR,L2,4,Oct 24,21,0,1
+PL-HR-L2,PL,HR,L2,5,Nov 24,21,0,0
+PL-HR-L2,PL,HR,L2,6,Dec 24,21,0,0
+PL-HR-L2,PL,HR,L2,7,Jan 25,21,0,0
+PL-HR-L2,PL,HR,L2,8,Feb 25,21,0,0
+PL-HR-L2,PL,HR,L2,9,Mar 25,21,0,0
+PL-HR-L2,PL,HR,L2,10,Apr 25,21,0,0
+PL-HR-L2,PL,HR,L2,11,May 25,21,0,0
+PL-HR-L2,PL,HR,L2,12,Jun 25,21,0,0
+PL-HR-L2,PL,HR,L2,13,Jul 25,21,0,0
+PL-HR-L2,PL,HR,L2,14,Aug 25,21,0,1
+PL-HR-L2,PL,HR,L2,15,Sep 25,21,0,0
+PL-HR-L2,PL,HR,L2,16,Oct 25,21,0,0
+PL-HR-L2,PL,HR,L2,17,Nov 25,21,0,0
+PL-HR-L2,PL,HR,L2,18,Dec 25,21,0,0
+PL-HR-L2,PL,HR,L2,19,Jan 26,21,0,0
+PL-HR-L2,PL,HR,L2,20,Feb 26,21,0,1
+PL-HR-L2,PL,HR,L2,21,Mar 26,21,0,0
+PL-HR-L2,PL,HR,L2,22,Apr 26,21,0,0
+PL-HR-L2,PL,HR,L2,23,May 26,21,0,0
+PL-HR-L2,PL,HR,L2,24,Jun 26,21,0,0
+PL-HR-L3,PL,HR,L3,1,Jul 24,16,1,0
+PL-HR-L3,PL,HR,L3,2,Aug 24,16,1,0
+PL-HR-L3,PL,HR,L3,3,Sep 24,16,1,0
+PL-HR-L3,PL,HR,L3,4,Oct 24,16,1,0
+PL-HR-L3,PL,HR,L3,5,Nov 24,16,1,0
+PL-HR-L3,PL,HR,L3,6,Dec 24,16,1,0
+PL-HR-L3,PL,HR,L3,7,Jan 25,16,1,1
+PL-HR-L3,PL,HR,L3,8,Feb 25,16,1,1
+PL-HR-L3,PL,HR,L3,9,Mar 25,16,1,1
+PL-HR-L3,PL,HR,L3,10,Apr 25,16,1,1
+PL-HR-L3,PL,HR,L3,11,May 25,16,1,0
+PL-HR-L3,PL,HR,L3,12,Jun 25,16,1,0
+PL-HR-L3,PL,HR,L3,13,Jul 25,16,1,0
+PL-HR-L3,PL,HR,L3,14,Aug 25,16,1,1
+PL-HR-L3,PL,HR,L3,15,Sep 25,16,1,0
+PL-HR-L3,PL,HR,L3,16,Oct 25,16,1,1
+PL-HR-L3,PL,HR,L3,17,Nov 25,16,1,1
+PL-HR-L3,PL,HR,L3,18,Dec 25,16,1,0
+PL-HR-L3,PL,HR,L3,19,Jan 26,16,1,0
+PL-HR-L3,PL,HR,L3,20,Feb 26,16,1,0
+PL-HR-L3,PL,HR,L3,21,Mar 26,16,1,0
+PL-HR-L3,PL,HR,L3,22,Apr 26,16,1,0
+PL-HR-L3,PL,HR,L3,23,May 26,16,1,0
+PL-HR-L3,PL,HR,L3,24,Jun 26,16,1,0
+PL-HR-L4,PL,HR,L4,1,Jul 24,16,0,0
+PL-HR-L4,PL,HR,L4,2,Aug 24,16,0,0
+PL-HR-L4,PL,HR,L4,3,Sep 24,16,0,1
+PL-HR-L4,PL,HR,L4,4,Oct 24,16,0,0
+PL-HR-L4,PL,HR,L4,5,Nov 24,16,0,0
+PL-HR-L4,PL,HR,L4,6,Dec 24,16,0,0
+PL-HR-L4,PL,HR,L4,7,Jan 25,16,0,0
+PL-HR-L4,PL,HR,L4,8,Feb 25,16,0,0
+PL-HR-L4,PL,HR,L4,9,Mar 25,16,0,0
+PL-HR-L4,PL,HR,L4,10,Apr 25,16,0,0
+PL-HR-L4,PL,HR,L4,11,May 25,16,0,0
+PL-HR-L4,PL,HR,L4,12,Jun 25,16,0,0
+PL-HR-L4,PL,HR,L4,13,Jul 25,16,0,1
+PL-HR-L4,PL,HR,L4,14,Aug 25,16,0,0
+PL-HR-L4,PL,HR,L4,15,Sep 25,16,0,0
+PL-HR-L4,PL,HR,L4,16,Oct 25,16,0,0
+PL-HR-L4,PL,HR,L4,17,Nov 25,16,0,0
+PL-HR-L4,PL,HR,L4,18,Dec 25,16,0,0
+PL-HR-L4,PL,HR,L4,19,Jan 26,16,0,0
+PL-HR-L4,PL,HR,L4,20,Feb 26,16,0,0
+PL-HR-L4,PL,HR,L4,21,Mar 26,16,0,1
+PL-HR-L4,PL,HR,L4,22,Apr 26,16,0,0
+PL-HR-L4,PL,HR,L4,23,May 26,16,0,0
+PL-HR-L4,PL,HR,L4,24,Jun 26,16,0,0
+PL-Operations-L1,PL,Operations,L1,1,Jul 24,82,0,0
+PL-Operations-L1,PL,Operations,L1,2,Aug 24,82,0,0
+PL-Operations-L1,PL,Operations,L1,3,Sep 24,82,0,0
+PL-Operations-L1,PL,Operations,L1,4,Oct 24,82,0,0
+PL-Operations-L1,PL,Operations,L1,5,Nov 24,82,0,1
+PL-Operations-L1,PL,Operations,L1,6,Dec 24,82,0,3
+PL-Operations-L1,PL,Operations,L1,7,Jan 25,82,0,1
+PL-Operations-L1,PL,Operations,L1,8,Feb 25,82,0,0
+PL-Operations-L1,PL,Operations,L1,9,Mar 25,82,0,2
+PL-Operations-L1,PL,Operations,L1,10,Apr 25,82,0,0
+PL-Operations-L1,PL,Operations,L1,11,May 25,82,0,1
+PL-Operations-L1,PL,Operations,L1,12,Jun 25,82,0,0
+PL-Operations-L1,PL,Operations,L1,13,Jul 25,82,0,0
+PL-Operations-L1,PL,Operations,L1,14,Aug 25,82,0,0
+PL-Operations-L1,PL,Operations,L1,15,Sep 25,82,0,2
+PL-Operations-L1,PL,Operations,L1,16,Oct 25,82,0,3
+PL-Operations-L1,PL,Operations,L1,17,Nov 25,82,0,0
+PL-Operations-L1,PL,Operations,L1,18,Dec 25,82,0,0
+PL-Operations-L1,PL,Operations,L1,19,Jan 26,82,0,2
+PL-Operations-L1,PL,Operations,L1,20,Feb 26,82,0,2
+PL-Operations-L1,PL,Operations,L1,21,Mar 26,82,0,0
+PL-Operations-L1,PL,Operations,L1,22,Apr 26,82,0,0
+PL-Operations-L1,PL,Operations,L1,23,May 26,82,0,2
+PL-Operations-L1,PL,Operations,L1,24,Jun 26,82,0,2
+PL-Operations-L2,PL,Operations,L2,1,Jul 24,86,1,1
+PL-Operations-L2,PL,Operations,L2,2,Aug 24,86,1,0
+PL-Operations-L2,PL,Operations,L2,3,Sep 24,86,1,0
+PL-Operations-L2,PL,Operations,L2,4,Oct 24,86,1,0
+PL-Operations-L2,PL,Operations,L2,5,Nov 24,86,1,0
+PL-Operations-L2,PL,Operations,L2,6,Dec 24,86,1,2
+PL-Operations-L2,PL,Operations,L2,7,Jan 25,86,1,2
+PL-Operations-L2,PL,Operations,L2,8,Feb 25,86,1,0
+PL-Operations-L2,PL,Operations,L2,9,Mar 25,86,1,0
+PL-Operations-L2,PL,Operations,L2,10,Apr 25,86,1,1
+PL-Operations-L2,PL,Operations,L2,11,May 25,86,1,0
+PL-Operations-L2,PL,Operations,L2,12,Jun 25,86,1,2
+PL-Operations-L2,PL,Operations,L2,13,Jul 25,86,1,0
+PL-Operations-L2,PL,Operations,L2,14,Aug 25,86,1,0
+PL-Operations-L2,PL,Operations,L2,15,Sep 25,86,1,0
+PL-Operations-L2,PL,Operations,L2,16,Oct 25,86,1,0
+PL-Operations-L2,PL,Operations,L2,17,Nov 25,86,1,2
+PL-Operations-L2,PL,Operations,L2,18,Dec 25,86,1,0
+PL-Operations-L2,PL,Operations,L2,19,Jan 26,86,1,1
+PL-Operations-L2,PL,Operations,L2,20,Feb 26,86,1,0
+PL-Operations-L2,PL,Operations,L2,21,Mar 26,86,1,1
+PL-Operations-L2,PL,Operations,L2,22,Apr 26,86,1,0
+PL-Operations-L2,PL,Operations,L2,23,May 26,86,1,0
+PL-Operations-L2,PL,Operations,L2,24,Jun 26,86,1,1
+PL-Operations-L3,PL,Operations,L3,1,Jul 24,63,1,1
+PL-Operations-L3,PL,Operations,L3,2,Aug 24,63,1,3
+PL-Operations-L3,PL,Operations,L3,3,Sep 24,63,1,0
+PL-Operations-L3,PL,Operations,L3,4,Oct 24,63,1,0
+PL-Operations-L3,PL,Operations,L3,5,Nov 24,63,1,2
+PL-Operations-L3,PL,Operations,L3,6,Dec 24,63,1,1
+PL-Operations-L3,PL,Operations,L3,7,Jan 25,63,1,1
+PL-Operations-L3,PL,Operations,L3,8,Feb 25,63,1,2
+PL-Operations-L3,PL,Operations,L3,9,Mar 25,63,1,2
+PL-Operations-L3,PL,Operations,L3,10,Apr 25,63,1,1
+PL-Operations-L3,PL,Operations,L3,11,May 25,63,1,0
+PL-Operations-L3,PL,Operations,L3,12,Jun 25,63,1,0
+PL-Operations-L3,PL,Operations,L3,13,Jul 25,63,1,0
+PL-Operations-L3,PL,Operations,L3,14,Aug 25,63,1,0
+PL-Operations-L3,PL,Operations,L3,15,Sep 25,63,1,0
+PL-Operations-L3,PL,Operations,L3,16,Oct 25,63,1,1
+PL-Operations-L3,PL,Operations,L3,17,Nov 25,63,1,1
+PL-Operations-L3,PL,Operations,L3,18,Dec 25,63,1,0
+PL-Operations-L3,PL,Operations,L3,19,Jan 26,63,1,0
+PL-Operations-L3,PL,Operations,L3,20,Feb 26,63,1,0
+PL-Operations-L3,PL,Operations,L3,21,Mar 26,63,1,0
+PL-Operations-L3,PL,Operations,L3,22,Apr 26,63,1,0
+PL-Operations-L3,PL,Operations,L3,23,May 26,63,1,0
+PL-Operations-L3,PL,Operations,L3,24,Jun 26,63,1,0
+PL-Operations-L4,PL,Operations,L4,1,Jul 24,28,0,0
+PL-Operations-L4,PL,Operations,L4,2,Aug 24,28,0,0
+PL-Operations-L4,PL,Operations,L4,3,Sep 24,28,0,0
+PL-Operations-L4,PL,Operations,L4,4,Oct 24,28,0,1
+PL-Operations-L4,PL,Operations,L4,5,Nov 24,28,0,0
+PL-Operations-L4,PL,Operations,L4,6,Dec 24,28,0,0
+PL-Operations-L4,PL,Operations,L4,7,Jan 25,28,0,0
+PL-Operations-L4,PL,Operations,L4,8,Feb 25,28,0,0
+PL-Operations-L4,PL,Operations,L4,9,Mar 25,28,0,0
+PL-Operations-L4,PL,Operations,L4,10,Apr 25,28,0,0
+PL-Operations-L4,PL,Operations,L4,11,May 25,28,0,0
+PL-Operations-L4,PL,Operations,L4,12,Jun 25,28,0,0
+PL-Operations-L4,PL,Operations,L4,13,Jul 25,28,0,0
+PL-Operations-L4,PL,Operations,L4,14,Aug 25,28,0,0
+PL-Operations-L4,PL,Operations,L4,15,Sep 25,28,0,0
+PL-Operations-L4,PL,Operations,L4,16,Oct 25,28,0,0
+PL-Operations-L4,PL,Operations,L4,17,Nov 25,28,0,0
+PL-Operations-L4,PL,Operations,L4,18,Dec 25,28,0,0
+PL-Operations-L4,PL,Operations,L4,19,Jan 26,28,0,0
+PL-Operations-L4,PL,Operations,L4,20,Feb 26,28,0,0
+PL-Operations-L4,PL,Operations,L4,21,Mar 26,28,0,0
+PL-Operations-L4,PL,Operations,L4,22,Apr 26,28,0,0
+PL-Operations-L4,PL,Operations,L4,23,May 26,28,0,0
+PL-Operations-L4,PL,Operations,L4,24,Jun 26,28,0,0
+PL-Operations-L5,PL,Operations,L5,1,Jul 24,29,0,0
+PL-Operations-L5,PL,Operations,L5,2,Aug 24,29,0,0
+PL-Operations-L5,PL,Operations,L5,3,Sep 24,29,0,0
+PL-Operations-L5,PL,Operations,L5,4,Oct 24,29,0,1
+PL-Operations-L5,PL,Operations,L5,5,Nov 24,29,0,0
+PL-Operations-L5,PL,Operations,L5,6,Dec 24,29,0,0
+PL-Operations-L5,PL,Operations,L5,7,Jan 25,29,0,0
+PL-Operations-L5,PL,Operations,L5,8,Feb 25,29,0,1
+PL-Operations-L5,PL,Operations,L5,9,Mar 25,29,0,0
+PL-Operations-L5,PL,Operations,L5,10,Apr 25,29,0,0
+PL-Operations-L5,PL,Operations,L5,11,May 25,29,0,1
+PL-Operations-L5,PL,Operations,L5,12,Jun 25,29,0,0
+PL-Operations-L5,PL,Operations,L5,13,Jul 25,29,0,0
+PL-Operations-L5,PL,Operations,L5,14,Aug 25,29,0,0
+PL-Operations-L5,PL,Operations,L5,15,Sep 25,29,0,0
+PL-Operations-L5,PL,Operations,L5,16,Oct 25,29,0,1
+PL-Operations-L5,PL,Operations,L5,17,Nov 25,29,0,0
+PL-Operations-L5,PL,Operations,L5,18,Dec 25,29,0,0
+PL-Operations-L5,PL,Operations,L5,19,Jan 26,29,0,1
+PL-Operations-L5,PL,Operations,L5,20,Feb 26,29,0,0
+PL-Operations-L5,PL,Operations,L5,21,Mar 26,29,0,1
+PL-Operations-L5,PL,Operations,L5,22,Apr 26,29,0,0
+PL-Operations-L5,PL,Operations,L5,23,May 26,29,0,0
+PL-Operations-L5,PL,Operations,L5,24,Jun 26,29,0,0
+PL-Operations-L6,PL,Operations,L6,1,Jul 24,6,0,0
+PL-Operations-L6,PL,Operations,L6,2,Aug 24,6,0,0
+PL-Operations-L6,PL,Operations,L6,3,Sep 24,6,0,0
+PL-Operations-L6,PL,Operations,L6,4,Oct 24,6,0,0
+PL-Operations-L6,PL,Operations,L6,5,Nov 24,6,0,0
+PL-Operations-L6,PL,Operations,L6,6,Dec 24,6,0,0
+PL-Operations-L6,PL,Operations,L6,7,Jan 25,6,0,0
+PL-Operations-L6,PL,Operations,L6,8,Feb 25,6,0,0
+PL-Operations-L6,PL,Operations,L6,9,Mar 25,6,0,0
+PL-Operations-L6,PL,Operations,L6,10,Apr 25,6,0,0
+PL-Operations-L6,PL,Operations,L6,11,May 25,6,0,0
+PL-Operations-L6,PL,Operations,L6,12,Jun 25,6,0,0
+PL-Operations-L6,PL,Operations,L6,13,Jul 25,6,0,1
+PL-Operations-L6,PL,Operations,L6,14,Aug 25,6,0,0
+PL-Operations-L6,PL,Operations,L6,15,Sep 25,6,0,0
+PL-Operations-L6,PL,Operations,L6,16,Oct 25,6,0,0
+PL-Operations-L6,PL,Operations,L6,17,Nov 25,6,0,0
+PL-Operations-L6,PL,Operations,L6,18,Dec 25,6,0,0
+PL-Operations-L6,PL,Operations,L6,19,Jan 26,6,0,0
+PL-Operations-L6,PL,Operations,L6,20,Feb 26,6,0,0
+PL-Operations-L6,PL,Operations,L6,21,Mar 26,6,0,0
+PL-Operations-L6,PL,Operations,L6,22,Apr 26,6,0,0
+PL-Operations-L6,PL,Operations,L6,23,May 26,6,0,0
+PL-Operations-L6,PL,Operations,L6,24,Jun 26,6,0,0
+PL-Sales-L1,PL,Sales,L1,1,Jul 24,38,1,0
+PL-Sales-L1,PL,Sales,L1,2,Aug 24,38,1,0
+PL-Sales-L1,PL,Sales,L1,3,Sep 24,38,1,0
+PL-Sales-L1,PL,Sales,L1,4,Oct 24,38,1,0
+PL-Sales-L1,PL,Sales,L1,5,Nov 24,38,1,1
+PL-Sales-L1,PL,Sales,L1,6,Dec 24,38,1,1
+PL-Sales-L1,PL,Sales,L1,7,Jan 25,38,1,2
+PL-Sales-L1,PL,Sales,L1,8,Feb 25,38,1,2
+PL-Sales-L1,PL,Sales,L1,9,Mar 25,38,1,0
+PL-Sales-L1,PL,Sales,L1,10,Apr 25,38,1,0
+PL-Sales-L1,PL,Sales,L1,11,May 25,38,1,1
+PL-Sales-L1,PL,Sales,L1,12,Jun 25,38,1,0
+PL-Sales-L1,PL,Sales,L1,13,Jul 25,38,1,1
+PL-Sales-L1,PL,Sales,L1,14,Aug 25,38,1,1
+PL-Sales-L1,PL,Sales,L1,15,Sep 25,38,1,1
+PL-Sales-L1,PL,Sales,L1,16,Oct 25,38,1,2
+PL-Sales-L1,PL,Sales,L1,17,Nov 25,38,1,1
+PL-Sales-L1,PL,Sales,L1,18,Dec 25,38,1,0
+PL-Sales-L1,PL,Sales,L1,19,Jan 26,38,1,0
+PL-Sales-L1,PL,Sales,L1,20,Feb 26,38,1,0
+PL-Sales-L1,PL,Sales,L1,21,Mar 26,38,1,1
+PL-Sales-L1,PL,Sales,L1,22,Apr 26,38,1,1
+PL-Sales-L1,PL,Sales,L1,23,May 26,38,1,0
+PL-Sales-L1,PL,Sales,L1,24,Jun 26,38,1,0
+PL-Sales-L2,PL,Sales,L2,1,Jul 24,53,0,1
+PL-Sales-L2,PL,Sales,L2,2,Aug 24,53,0,0
+PL-Sales-L2,PL,Sales,L2,3,Sep 24,53,0,0
+PL-Sales-L2,PL,Sales,L2,4,Oct 24,53,0,1
+PL-Sales-L2,PL,Sales,L2,5,Nov 24,53,0,0
+PL-Sales-L2,PL,Sales,L2,6,Dec 24,53,0,0
+PL-Sales-L2,PL,Sales,L2,7,Jan 25,53,0,0
+PL-Sales-L2,PL,Sales,L2,8,Feb 25,53,0,1
+PL-Sales-L2,PL,Sales,L2,9,Mar 25,53,0,2
+PL-Sales-L2,PL,Sales,L2,10,Apr 25,53,0,0
+PL-Sales-L2,PL,Sales,L2,11,May 25,53,0,0
+PL-Sales-L2,PL,Sales,L2,12,Jun 25,53,0,2
+PL-Sales-L2,PL,Sales,L2,13,Jul 25,53,0,1
+PL-Sales-L2,PL,Sales,L2,14,Aug 25,53,0,1
+PL-Sales-L2,PL,Sales,L2,15,Sep 25,53,0,0
+PL-Sales-L2,PL,Sales,L2,16,Oct 25,53,0,2
+PL-Sales-L2,PL,Sales,L2,17,Nov 25,53,0,3
+PL-Sales-L2,PL,Sales,L2,18,Dec 25,53,0,1
+PL-Sales-L2,PL,Sales,L2,19,Jan 26,53,0,1
+PL-Sales-L2,PL,Sales,L2,20,Feb 26,53,0,1
+PL-Sales-L2,PL,Sales,L2,21,Mar 26,53,0,0
+PL-Sales-L2,PL,Sales,L2,22,Apr 26,53,0,0
+PL-Sales-L2,PL,Sales,L2,23,May 26,53,0,0
+PL-Sales-L2,PL,Sales,L2,24,Jun 26,53,0,0
+PL-Sales-L3,PL,Sales,L3,1,Jul 24,33,0,0
+PL-Sales-L3,PL,Sales,L3,2,Aug 24,33,0,0
+PL-Sales-L3,PL,Sales,L3,3,Sep 24,33,0,0
+PL-Sales-L3,PL,Sales,L3,4,Oct 24,33,0,0
+PL-Sales-L3,PL,Sales,L3,5,Nov 24,33,0,1
+PL-Sales-L3,PL,Sales,L3,6,Dec 24,33,0,0
+PL-Sales-L3,PL,Sales,L3,7,Jan 25,33,0,0
+PL-Sales-L3,PL,Sales,L3,8,Feb 25,33,0,0
+PL-Sales-L3,PL,Sales,L3,9,Mar 25,33,0,0
+PL-Sales-L3,PL,Sales,L3,10,Apr 25,33,0,0
+PL-Sales-L3,PL,Sales,L3,11,May 25,33,0,0
+PL-Sales-L3,PL,Sales,L3,12,Jun 25,33,0,0
+PL-Sales-L3,PL,Sales,L3,13,Jul 25,33,0,1
+PL-Sales-L3,PL,Sales,L3,14,Aug 25,33,0,0
+PL-Sales-L3,PL,Sales,L3,15,Sep 25,33,0,1
+PL-Sales-L3,PL,Sales,L3,16,Oct 25,33,0,0
+PL-Sales-L3,PL,Sales,L3,17,Nov 25,33,0,0
+PL-Sales-L3,PL,Sales,L3,18,Dec 25,33,0,1
+PL-Sales-L3,PL,Sales,L3,19,Jan 26,33,0,0
+PL-Sales-L3,PL,Sales,L3,20,Feb 26,33,0,0
+PL-Sales-L3,PL,Sales,L3,21,Mar 26,33,0,1
+PL-Sales-L3,PL,Sales,L3,22,Apr 26,33,0,0
+PL-Sales-L3,PL,Sales,L3,23,May 26,33,0,0
+PL-Sales-L3,PL,Sales,L3,24,Jun 26,33,0,1
+PL-Sales-L4,PL,Sales,L4,1,Jul 24,15,1,1
+PL-Sales-L4,PL,Sales,L4,2,Aug 24,15,1,0
+PL-Sales-L4,PL,Sales,L4,3,Sep 24,15,1,2
+PL-Sales-L4,PL,Sales,L4,4,Oct 24,15,1,0
+PL-Sales-L4,PL,Sales,L4,5,Nov 24,15,1,0
+PL-Sales-L4,PL,Sales,L4,6,Dec 24,15,1,1
+PL-Sales-L4,PL,Sales,L4,7,Jan 25,15,1,0
+PL-Sales-L4,PL,Sales,L4,8,Feb 25,15,1,0
+PL-Sales-L4,PL,Sales,L4,9,Mar 25,15,1,1
+PL-Sales-L4,PL,Sales,L4,10,Apr 25,15,1,0
+PL-Sales-L4,PL,Sales,L4,11,May 25,15,1,0
+PL-Sales-L4,PL,Sales,L4,12,Jun 25,15,1,0
+PL-Sales-L4,PL,Sales,L4,13,Jul 25,15,1,1
+PL-Sales-L4,PL,Sales,L4,14,Aug 25,15,1,0
+PL-Sales-L4,PL,Sales,L4,15,Sep 25,15,1,0
+PL-Sales-L4,PL,Sales,L4,16,Oct 25,15,1,0
+PL-Sales-L4,PL,Sales,L4,17,Nov 25,15,1,0
+PL-Sales-L4,PL,Sales,L4,18,Dec 25,15,1,0
+PL-Sales-L4,PL,Sales,L4,19,Jan 26,15,1,1
+PL-Sales-L4,PL,Sales,L4,20,Feb 26,15,1,0
+PL-Sales-L4,PL,Sales,L4,21,Mar 26,15,1,0
+PL-Sales-L4,PL,Sales,L4,22,Apr 26,15,1,0
+PL-Sales-L4,PL,Sales,L4,23,May 26,15,1,0
+PL-Sales-L4,PL,Sales,L4,24,Jun 26,15,1,0
+PL-Tech-L1,PL,Tech,L1,1,Jul 24,43,1,0
+PL-Tech-L1,PL,Tech,L1,2,Aug 24,43,1,1
+PL-Tech-L1,PL,Tech,L1,3,Sep 24,43,1,0
+PL-Tech-L1,PL,Tech,L1,4,Oct 24,43,1,0
+PL-Tech-L1,PL,Tech,L1,5,Nov 24,43,1,0
+PL-Tech-L1,PL,Tech,L1,6,Dec 24,43,1,0
+PL-Tech-L1,PL,Tech,L1,7,Jan 25,43,1,1
+PL-Tech-L1,PL,Tech,L1,8,Feb 25,43,1,0
+PL-Tech-L1,PL,Tech,L1,9,Mar 25,43,1,0
+PL-Tech-L1,PL,Tech,L1,10,Apr 25,43,1,0
+PL-Tech-L1,PL,Tech,L1,11,May 25,43,1,1
+PL-Tech-L1,PL,Tech,L1,12,Jun 25,43,1,0
+PL-Tech-L1,PL,Tech,L1,13,Jul 25,43,1,0
+PL-Tech-L1,PL,Tech,L1,14,Aug 25,43,1,0
+PL-Tech-L1,PL,Tech,L1,15,Sep 25,43,1,0
+PL-Tech-L1,PL,Tech,L1,16,Oct 25,43,1,0
+PL-Tech-L1,PL,Tech,L1,17,Nov 25,43,1,0
+PL-Tech-L1,PL,Tech,L1,18,Dec 25,43,1,2
+PL-Tech-L1,PL,Tech,L1,19,Jan 26,43,1,0
+PL-Tech-L1,PL,Tech,L1,20,Feb 26,43,1,0
+PL-Tech-L1,PL,Tech,L1,21,Mar 26,43,1,0
+PL-Tech-L1,PL,Tech,L1,22,Apr 26,43,1,1
+PL-Tech-L1,PL,Tech,L1,23,May 26,43,1,0
+PL-Tech-L1,PL,Tech,L1,24,Jun 26,43,1,0
+PL-Tech-L2,PL,Tech,L2,1,Jul 24,56,0,1
+PL-Tech-L2,PL,Tech,L2,2,Aug 24,56,0,1
+PL-Tech-L2,PL,Tech,L2,3,Sep 24,56,0,1
+PL-Tech-L2,PL,Tech,L2,4,Oct 24,56,0,1
+PL-Tech-L2,PL,Tech,L2,5,Nov 24,56,0,0
+PL-Tech-L2,PL,Tech,L2,6,Dec 24,56,0,0
+PL-Tech-L2,PL,Tech,L2,7,Jan 25,56,0,0
+PL-Tech-L2,PL,Tech,L2,8,Feb 25,56,0,0
+PL-Tech-L2,PL,Tech,L2,9,Mar 25,56,0,2
+PL-Tech-L2,PL,Tech,L2,10,Apr 25,56,0,1
+PL-Tech-L2,PL,Tech,L2,11,May 25,56,0,0
+PL-Tech-L2,PL,Tech,L2,12,Jun 25,56,0,0
+PL-Tech-L2,PL,Tech,L2,13,Jul 25,56,0,0
+PL-Tech-L2,PL,Tech,L2,14,Aug 25,56,0,1
+PL-Tech-L2,PL,Tech,L2,15,Sep 25,56,0,2
+PL-Tech-L2,PL,Tech,L2,16,Oct 25,56,0,1
+PL-Tech-L2,PL,Tech,L2,17,Nov 25,56,0,1
+PL-Tech-L2,PL,Tech,L2,18,Dec 25,56,0,0
+PL-Tech-L2,PL,Tech,L2,19,Jan 26,56,0,0
+PL-Tech-L2,PL,Tech,L2,20,Feb 26,56,0,1
+PL-Tech-L2,PL,Tech,L2,21,Mar 26,56,0,0
+PL-Tech-L2,PL,Tech,L2,22,Apr 26,56,0,0
+PL-Tech-L2,PL,Tech,L2,23,May 26,56,0,0
+PL-Tech-L2,PL,Tech,L2,24,Jun 26,56,0,0
+PL-Tech-L3,PL,Tech,L3,1,Jul 24,49,0,0
+PL-Tech-L3,PL,Tech,L3,2,Aug 24,49,0,1
+PL-Tech-L3,PL,Tech,L3,3,Sep 24,49,0,0
+PL-Tech-L3,PL,Tech,L3,4,Oct 24,49,0,0
+PL-Tech-L3,PL,Tech,L3,5,Nov 24,49,0,0
+PL-Tech-L3,PL,Tech,L3,6,Dec 24,49,0,1
+PL-Tech-L3,PL,Tech,L3,7,Jan 25,49,0,0
+PL-Tech-L3,PL,Tech,L3,8,Feb 25,49,0,0
+PL-Tech-L3,PL,Tech,L3,9,Mar 25,49,0,1
+PL-Tech-L3,PL,Tech,L3,10,Apr 25,49,0,0
+PL-Tech-L3,PL,Tech,L3,11,May 25,49,0,1
+PL-Tech-L3,PL,Tech,L3,12,Jun 25,49,0,1
+PL-Tech-L3,PL,Tech,L3,13,Jul 25,49,0,0
+PL-Tech-L3,PL,Tech,L3,14,Aug 25,49,0,0
+PL-Tech-L3,PL,Tech,L3,15,Sep 25,49,0,0
+PL-Tech-L3,PL,Tech,L3,16,Oct 25,49,0,0
+PL-Tech-L3,PL,Tech,L3,17,Nov 25,49,0,0
+PL-Tech-L3,PL,Tech,L3,18,Dec 25,49,0,1
+PL-Tech-L3,PL,Tech,L3,19,Jan 26,49,0,0
+PL-Tech-L3,PL,Tech,L3,20,Feb 26,49,0,0
+PL-Tech-L3,PL,Tech,L3,21,Mar 26,49,0,2
+PL-Tech-L3,PL,Tech,L3,22,Apr 26,49,0,0
+PL-Tech-L3,PL,Tech,L3,23,May 26,49,0,0
+PL-Tech-L3,PL,Tech,L3,24,Jun 26,49,0,0
+PL-Tech-L4,PL,Tech,L4,1,Jul 24,22,0,1
+PL-Tech-L4,PL,Tech,L4,2,Aug 24,22,0,1
+PL-Tech-L4,PL,Tech,L4,3,Sep 24,22,0,0
+PL-Tech-L4,PL,Tech,L4,4,Oct 24,22,0,0
+PL-Tech-L4,PL,Tech,L4,5,Nov 24,22,0,0
+PL-Tech-L4,PL,Tech,L4,6,Dec 24,22,0,0
+PL-Tech-L4,PL,Tech,L4,7,Jan 25,22,0,1
+PL-Tech-L4,PL,Tech,L4,8,Feb 25,22,0,0
+PL-Tech-L4,PL,Tech,L4,9,Mar 25,22,0,0
+PL-Tech-L4,PL,Tech,L4,10,Apr 25,22,0,0
+PL-Tech-L4,PL,Tech,L4,11,May 25,22,0,1
+PL-Tech-L4,PL,Tech,L4,12,Jun 25,22,0,1
+PL-Tech-L4,PL,Tech,L4,13,Jul 25,22,0,1
+PL-Tech-L4,PL,Tech,L4,14,Aug 25,22,0,0
+PL-Tech-L4,PL,Tech,L4,15,Sep 25,22,0,0
+PL-Tech-L4,PL,Tech,L4,16,Oct 25,22,0,0
+PL-Tech-L4,PL,Tech,L4,17,Nov 25,22,0,0
+PL-Tech-L4,PL,Tech,L4,18,Dec 25,22,0,0
+PL-Tech-L4,PL,Tech,L4,19,Jan 26,22,0,0
+PL-Tech-L4,PL,Tech,L4,20,Feb 26,22,0,0
+PL-Tech-L4,PL,Tech,L4,21,Mar 26,22,0,0
+PL-Tech-L4,PL,Tech,L4,22,Apr 26,22,0,0
+PL-Tech-L4,PL,Tech,L4,23,May 26,22,0,0
+PL-Tech-L4,PL,Tech,L4,24,Jun 26,22,0,0
+PL-Tech-L5,PL,Tech,L5,1,Jul 24,19,1,0
+PL-Tech-L5,PL,Tech,L5,2,Aug 24,19,1,0
+PL-Tech-L5,PL,Tech,L5,3,Sep 24,19,1,0
+PL-Tech-L5,PL,Tech,L5,4,Oct 24,19,1,1
+PL-Tech-L5,PL,Tech,L5,5,Nov 24,19,1,0
+PL-Tech-L5,PL,Tech,L5,6,Dec 24,19,1,0
+PL-Tech-L5,PL,Tech,L5,7,Jan 25,19,1,0
+PL-Tech-L5,PL,Tech,L5,8,Feb 25,19,1,0
+PL-Tech-L5,PL,Tech,L5,9,Mar 25,19,1,0
+PL-Tech-L5,PL,Tech,L5,10,Apr 25,19,1,0
+PL-Tech-L5,PL,Tech,L5,11,May 25,19,1,0
+PL-Tech-L5,PL,Tech,L5,12,Jun 25,19,1,1
+PL-Tech-L5,PL,Tech,L5,13,Jul 25,19,1,2
+PL-Tech-L5,PL,Tech,L5,14,Aug 25,19,1,0
+PL-Tech-L5,PL,Tech,L5,15,Sep 25,19,1,1
+PL-Tech-L5,PL,Tech,L5,16,Oct 25,19,1,0
+PL-Tech-L5,PL,Tech,L5,17,Nov 25,19,1,1
+PL-Tech-L5,PL,Tech,L5,18,Dec 25,19,1,0
+PL-Tech-L5,PL,Tech,L5,19,Jan 26,19,1,0
+PL-Tech-L5,PL,Tech,L5,20,Feb 26,19,1,0
+PL-Tech-L5,PL,Tech,L5,21,Mar 26,19,1,0
+PL-Tech-L5,PL,Tech,L5,22,Apr 26,19,1,0
+PL-Tech-L5,PL,Tech,L5,23,May 26,19,1,0
+PL-Tech-L5,PL,Tech,L5,24,Jun 26,19,1,0
+PL-Tech-L6,PL,Tech,L6,1,Jul 24,5,0,0
+PL-Tech-L6,PL,Tech,L6,2,Aug 24,5,0,0
+PL-Tech-L6,PL,Tech,L6,3,Sep 24,5,0,0
+PL-Tech-L6,PL,Tech,L6,4,Oct 24,5,0,0
+PL-Tech-L6,PL,Tech,L6,5,Nov 24,5,0,0
+PL-Tech-L6,PL,Tech,L6,6,Dec 24,5,0,0
+PL-Tech-L6,PL,Tech,L6,7,Jan 25,5,0,0
+PL-Tech-L6,PL,Tech,L6,8,Feb 25,5,0,0
+PL-Tech-L6,PL,Tech,L6,9,Mar 25,5,0,0
+PL-Tech-L6,PL,Tech,L6,10,Apr 25,5,0,0
+PL-Tech-L6,PL,Tech,L6,11,May 25,5,0,0
+PL-Tech-L6,PL,Tech,L6,12,Jun 25,5,0,0
+PL-Tech-L6,PL,Tech,L6,13,Jul 25,5,0,0
+PL-Tech-L6,PL,Tech,L6,14,Aug 25,5,0,0
+PL-Tech-L6,PL,Tech,L6,15,Sep 25,5,0,0
+PL-Tech-L6,PL,Tech,L6,16,Oct 25,5,0,0
+PL-Tech-L6,PL,Tech,L6,17,Nov 25,5,0,0
+PL-Tech-L6,PL,Tech,L6,18,Dec 25,5,0,0
+PL-Tech-L6,PL,Tech,L6,19,Jan 26,5,0,0
+PL-Tech-L6,PL,Tech,L6,20,Feb 26,5,0,0
+PL-Tech-L6,PL,Tech,L6,21,Mar 26,5,0,0
+PL-Tech-L6,PL,Tech,L6,22,Apr 26,5,0,0
+PL-Tech-L6,PL,Tech,L6,23,May 26,5,0,0
+PL-Tech-L6,PL,Tech,L6,24,Jun 26,5,0,0

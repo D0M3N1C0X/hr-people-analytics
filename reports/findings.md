@@ -18,6 +18,7 @@ from the code in this repository
 - **Can it be predicted?** Tested on quarters it never saw, the attrition model reaches an AUC of **0.75** and its top 10% of scores catches **38%** of the next quarter's resignations; most people it flags stay, so it may guide conversations and nothing else.
 - **Is pay fair?** The mean gender pay gap is **15.4%**, **1.6%** like for like: most of it is who holds the senior jobs.
 - **Does HR service work?** **76.4%** of cases meet their SLA against a 90% target, and it breaks at the January peak.
+- **Did the retention programme work?** On a panel with the answer planted (25% fewer resignations), only the difference in differences finds it: **−25% (90% interval −41% to −6%)**. Comparing enrolled teams with the others after the programme points the wrong way, because managers enrolled the teams losing most people.
 
 [Try it on your own file](https://d0m3n1c0x.github.io/hr-people-analytics/tool/) · [Model card](https://github.com/D0M3N1C0X/hr-people-analytics/blob/main/docs/model_card.md) · [The workbook](https://github.com/D0M3N1C0X/hr-people-analytics/blob/main/deliverables/people_analytics.xlsx) · [The code](https://github.com/D0M3N1C0X/hr-people-analytics)
 
@@ -283,6 +284,43 @@ Cases handled by agents with less than six months' tenure resolve first contact 
 2. **Deflect the repetitive volume.** Moving 25% of Payroll and Leave & Absence cases to guided self-service removes about **3,504 cases** a year - roughly **2,348 agent hours**, or **1.5 FTE** at 40 minutes of handling effort per case and 1,600 productive hours per FTE. That is capacity released for the advisory work, not a headcount cut.
 3. **Attack rework before speed.** Reopened cases consume about **3,548 hours** of pure rework a year and carry the worst satisfaction scores in the dataset. Root-causing the top reopen reasons is cheaper than any staffing change and improves both numbers at once.
 
+
+## 4. Did the retention programme work?
+
+In July 2025 managers could enrol their teams in a coaching programme meant to cut resignations. 46 of 119 teams joined, 1,357 people. The panel is simulated on the organisation's own teams and turnover with the answer planted: the programme cuts resignations by **25%**, while the market raises them by 15% for everyone and managers enrol the teams that lose people most ([method](../src/analysis_programme.py); data in [`data/programme_panel.csv`](../data/programme_panel.csv)).
+
+| Answer | Effect on resignations | 90% interval |
+| :--- | ---: | ---: |
+| After only: enrolled vs others, second year | −7% | −24% to +14% |
+| Before and after: enrolled teams, second year vs first | −13% | −27% to +1% |
+| Difference in differences | −25% | −41% to −6% |
+| Placebo: a programme dated January 2025, when nothing happened | −16% | −37% to +12% |
+
+- **Only the difference in differences finds the planted effect** (−25% against −25%), and its interval covers it. Comparing enrolled teams with the others after the programme gives −7%: they were the teams that lost most to start with. Comparing them with their own first year gives −13%: the market rose under them.
+- **The check that makes it believable:** a placebo programme dated in January 2025 finds −16%, interval −37% to +12%, which includes zero: no sign that the groups were drifting apart before July, though with teams this small one year cannot rule out a modest drift.
+- **What it saved:** about **61 resignations** in the year among the enrolled teams, the number to set against the programme's cost.
+- **When the same method fails.** If managers had enrolled the teams that had a bad January-June 2025, the difference in differences would claim −40%, interval −53% to −23%: part of that bad half-year was luck that would have faded anyway. The event study shows it as a spike just before July; measuring from July-December 2024 instead gives −29% (−50% to −2%).
+
+![Event study](figures/programme_event_study.svg)
+
+*The chart averages 200 organisations to show what each design does. One organisation is far noisier: in this one, the enrolled teams' quarterly ratio ranges from 75 to 143 in the first year with nothing happening.*
+
+**One organisation can be lucky; a method that is wrong by design is wrong on average.** The same programme in 200 organisations drawn the same way, each answer's average and its spread (truth −25%):
+
+| Answer | Teams chosen for a lasting high level | Teams chosen after a bad half-year |
+| :--- | ---: | ---: |
+| After only | +11% (± 15 points) | — |
+| Before and after | −12% (± 9 points) | — |
+| Difference in differences | −24% (± 11 points) | −42% (± 8 points) |
+| … measured from July-December 2024 | −24% (± 13 points) | −24% (± 14 points) |
+| Placebo, January 2025 | +0% (± 20 points) | +73% (± 35 points) |
+
+- Comparing after the programme only is wrong in sign on average (+11%): the enrolled teams were the ones losing most people, programme or not.
+- The difference in differences is right on average (−24%) when teams are chosen for what they are, and too optimistic (−42%) when they are chosen after a bad patch, which the placebo then flags (+73% on average).
+- The spread is the price of small teams: ± 11 points on one organisation's answer. A programme that cuts resignations by a tenth would often be indistinguishable from none in a single year.
+
+*Before relying on the answer, ask how the teams were chosen. A programme offered to some teams and not others is an experiment only if the comparison is planned: the cleanest is to stagger the start by a random draw, so every team eventually gets it and the waiting ones are the comparison.*
+
 ---
 
 ## Method, assumptions and limits
@@ -306,6 +344,8 @@ on the logit of the prediction. The ceiling is the generator's own monthly hazar
 the latent trait the published data leaves out. One limit is specific to synthetic data: pay position,
 engagement and rating are single values per person, so in the test they are as current as they would be
 in a well-kept HRIS. In real data each must be taken as it stood on the scoring date.
+
+**The programme evaluation** runs on a separate simulated panel: the organisation's teams and departmental turnover, resignations drawn afresh for two years with a planted effect, so each method's error can be measured against the truth. Intervals are percentiles of 2,000 bootstrap resamples of teams within each group; the difference in differences is a ratio of rate ratios, so it reads as a relative change in resignations. The 200 organisations of the robustness table use the same design with different seeds.
 
 **The fairness audit** breaks the two unseen quarters down by sex, age band, country and working time.
 For each group it compares predicted and observed resignations (with the gap in standard errors, from
