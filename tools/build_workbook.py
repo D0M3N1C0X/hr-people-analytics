@@ -18,7 +18,6 @@ sheet sets each formula against the value Python computed.
 from __future__ import annotations
 
 import sys
-from collections import Counter
 from datetime import date
 from pathlib import Path
 
@@ -32,7 +31,7 @@ sys.path.insert(0, str(ROOT / "src"))
 
 import analysis_attrition as att  # noqa: E402
 import analysis_pay_gap as pg  # noqa: E402
-from hrlib import FEATURE_END, SNAPSHOT, WINDOW_START, load_cases, load_employees, monthly_headcount  # noqa: E402
+from hrlib import SNAPSHOT, WINDOW_START, load_cases, load_employees, monthly_headcount  # noqa: E402
 from statsx import median, quantile  # noqa: E402
 
 OUT = ROOT / "deliverables" / "people_analytics.xlsx"
@@ -243,7 +242,7 @@ class Builder:
         ]
         salaries = [e["base_salary_eur"] for e in active]
         cuts = [quantile(salaries, q) for q in (0.25, 0.5, 0.75)]
-        for q, cut in zip((0.25, 0.5, 0.75), cuts):
+        for q, cut in zip((0.25, 0.5, 0.75), cuts, strict=True):
             rows.append((f"Pay at the {int(q * 100)}th percentile", ("array", f"PERCENTILE(IF({act}=1,{sal}),{q})"), cut, "#,##0"))
         q1 = [e for e in active if e["base_salary_eur"] <= cuts[0]]
         q4 = [e for e in active if e["base_salary_eur"] > cuts[2]]

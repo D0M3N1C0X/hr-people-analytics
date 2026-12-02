@@ -19,10 +19,24 @@ import math
 from collections import Counter
 
 import viz
-from hrlib import (FEATURE_END, FIGURES, REPLACEMENT_COST_RATE, SNAPSHOT,
-                   average_headcount, eur, group_by, load_cases, load_employees,
-                   md_table, months_between, pct, tenure_hazard, turnover_rate)
+from hrlib import (
+    FEATURE_END,
+    FIGURES,
+    REPLACEMENT_COST_RATE,
+    SNAPSHOT,
+    average_headcount,
+    eur,
+    group_by,
+    load_cases,
+    load_employees,
+    md_table,
+    months_between,
+    pct,
+    tenure_hazard,
+    turnover_rate,
+)
 from statsx import logistic_regression, mean, quantile
+
 
 def build_drivers(worst_dept: str) -> dict:
     """Model terms: report label -> predicate evaluated at FEATURE_END.
@@ -149,7 +163,7 @@ def run() -> str:
     below_band = [e for e in employees if e["active"] and e["compa_ratio"] < 0.92]
     uplift_cost = sum(e["salary_band_mid_eur"] * 0.95 - e["base_salary_eur"] for e in below_band)
     pay_key = "Paid below band (compa-ratio < 0.92)"
-    or_pay = math.exp(model.get(pay_key))
+    math.exp(model.get(pay_key))
 
     # What the gap is worth, from the model itself: for each employee below band at the cutoff, the
     # predicted chance of resigning in the nine-month window with the gap and without it, everything
