@@ -69,7 +69,7 @@ def _frame(title: str, subtitle: str, ylabel: str, ticks: list[float], fmt) -> l
 
 def _legend(labels: list[str], colors: list[str]) -> list[str]:
     out, x = [], W - M["right"]
-    for label, color in reversed(list(zip(labels, colors))):
+    for label, color in reversed(list(zip(labels, colors, strict=True))):
         width = 9 + 7 * len(label) + 22
         x -= width
         out.append(f'<rect x="{x}" y="78" width="11" height="11" rx="2" fill="{color}"/>')
@@ -91,7 +91,7 @@ def _xlabels(labels: list[str], xs: list[float], rotate_at: int = 7) -> list[str
     rot = len(labels) > rotate_at or max(len(str(x)) for x in labels) > 12
     return [_text(x, bottom + (26 if not rot else 20), lab, size=12, color=INK,
                   anchor="middle" if not rot else "end", rotate=None if not rot else -32)
-            for lab, x in zip(labels, xs)]
+            for lab, x in zip(labels, xs, strict=True)]
 
 
 # --------------------------------------------------------------------------
@@ -110,7 +110,7 @@ def bar_chart(path, labels, values, title, subtitle="", ylabel="",
     slot = (right - left) / len(values)
     bw = min(slot * 0.62, 76)
     xs = []
-    for i, (label, value) in enumerate(zip(labels, values)):
+    for i, (label, value) in enumerate(zip(labels, values, strict=True)):
         cx = left + slot * (i + 0.5)
         xs.append(cx)
         h = (value / vmax) * (bottom - top)
@@ -146,11 +146,11 @@ def grouped_bar_chart(path, labels, series: dict, title, subtitle="", ylabel="",
     slot = (right - left) / len(labels)
     bw = min(slot * 0.72 / len(series), 46)
     xs = []
-    for i, label in enumerate(labels):
+    for i, _label in enumerate(labels):
         cx = left + slot * (i + 0.5)
         xs.append(cx)
         start = cx - bw * len(series) / 2
-        for j, (name, values) in enumerate(series.items()):
+        for j, (_name, values) in enumerate(series.items()):
             h = (values[i] / vmax) * (bottom - top)
             x = start + j * bw
             body.append(f'<rect x="{x:.1f}" y="{bottom - h:.1f}" width="{bw - 4:.1f}" '
@@ -173,12 +173,12 @@ def stacked_share_chart(path, labels, series: dict, title, subtitle="",
     slot = (right - left) / len(labels)
     bw = min(slot * 0.55, 90)
     xs = []
-    for i, label in enumerate(labels):
+    for i, _label in enumerate(labels):
         cx = left + slot * (i + 0.5)
         xs.append(cx)
         total = sum(values[i] for values in series.values()) or 1
         acc = 0.0
-        for j, (name, values) in enumerate(series.items()):
+        for j, (_name, values) in enumerate(series.items()):
             pct = values[i] / total * 100
             h = pct / 100 * (bottom - top)
             y = bottom - (acc + pct) / 100 * (bottom - top)
@@ -204,8 +204,8 @@ def line_chart(path, x_labels, series: dict, title, subtitle="", ylabel="",
 
     step = (right - left) / max(len(x_labels) - 1, 1)
     xs = [left + i * step for i in range(len(x_labels))]
-    for j, (name, values) in enumerate(series.items()):
-        pts = [(x, bottom - (v / vmax) * (bottom - top)) for x, v in zip(xs, values)]
+    for j, (_name, values) in enumerate(series.items()):
+        pts = [(x, bottom - (v / vmax) * (bottom - top)) for x, v in zip(xs, values, strict=True)]
         d = " ".join(f"{'M' if i == 0 else 'L'}{x:.1f},{y:.1f}" for i, (x, y) in enumerate(pts))
         body.append(f'<path d="{d}" fill="none" stroke="{colors[j]}" stroke-width="2.6" '
                     f'stroke-linejoin="round" stroke-linecap="round"/>')
@@ -240,10 +240,10 @@ def pareto_chart(path, labels, values, title, subtitle="", ylabel="cases") -> Pa
         acc += value / total * 100
         cum.append(acc)
 
-    pts = [(x, bottom - c / 100 * (bottom - top)) for x, c in zip(xs, cum)]
+    pts = [(x, bottom - c / 100 * (bottom - top)) for x, c in zip(xs, cum, strict=True)]
     d = " ".join(f"{'M' if i == 0 else 'L'}{x:.1f},{y:.1f}" for i, (x, y) in enumerate(pts))
     body.append(f'<path d="{d}" fill="none" stroke="{AMBER}" stroke-width="2.6"/>')
-    for (x, y), c in zip(pts, cum):
+    for (x, y), c in zip(pts, cum, strict=True):
         body.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.4" fill="{PAPER}" '
                     f'stroke="{AMBER}" stroke-width="2.2"/>')
         body.append(_text(x, y - 11, f"{c:.0f}%", size=11, color=AMBER,
@@ -279,7 +279,7 @@ def lollipop_chart(path, labels, values, title, subtitle="", xlabel="",
                 f'y2="{bottom}" stroke="{MUTED}" stroke-width="1.5" stroke-dasharray="5 4"/>')
 
     slot = (bottom - top) / len(values)
-    for i, (label, value) in enumerate(zip(labels, values)):
+    for i, (label, value) in enumerate(zip(labels, values, strict=True)):
         y = top + slot * (i + 0.5)
         color = RED if value > reference else GREEN
         body.append(f'<line x1="{sx(reference):.1f}" y1="{y:.1f}" x2="{sx(value):.1f}" '

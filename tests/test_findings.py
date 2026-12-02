@@ -126,7 +126,7 @@ class ToolVectors(unittest.TestCase):
                     close(a[k], b[k], f"{path}.{k}")
             elif isinstance(b, list):
                 self.assertEqual(len(a), len(b), path)
-                for i, (x, y) in enumerate(zip(a, b)):
+                for i, (x, y) in enumerate(zip(a, b, strict=True)):
                     close(x, y, f"{path}[{i}]")
             elif isinstance(b, float):
                 self.assertAlmostEqual(a, b, delta=1e-9 * max(1.0, abs(b)), msg=path)
@@ -138,7 +138,7 @@ class ToolVectors(unittest.TestCase):
                 rows = ref.canonical_from_repo()
             else:
                 f = case["rows"]["fields"]
-                rows = [dict(zip(f, vals)) for vals in case["rows"]["values"]]
+                rows = [dict(zip(f, vals, strict=True)) for vals in case["rows"]["values"]]
                 for r in rows:
                     for k in ("hire", "exit"):
                         r[k] = date.fromisoformat(r[k]) if r.get(k) else None

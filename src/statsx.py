@@ -14,7 +14,6 @@ from __future__ import annotations
 import math
 from dataclasses import dataclass, field
 
-
 # --------------------------------------------------------------------------
 # Descriptive helpers
 # --------------------------------------------------------------------------
@@ -47,7 +46,7 @@ def share(flags: list[int]) -> float:
 def pearson(xs: list[float], ys: list[float]) -> float:
     """Pearson correlation coefficient."""
     mx, my = mean(xs), mean(ys)
-    num = sum((x - mx) * (y - my) for x, y in zip(xs, ys))
+    num = sum((x - mx) * (y - my) for x, y in zip(xs, ys, strict=True))
     den = math.sqrt(sum((x - mx) ** 2 for x in xs) * sum((y - my) ** 2 for y in ys))
     return num / den if den else float("nan")
 
@@ -95,7 +94,7 @@ def invert(matrix: list[list[float]]) -> list[list[float]]:
         for r in range(n):
             if r != col and a[r][col] != 0.0:
                 factor = a[r][col]
-                a[r] = [v - factor * p for v, p in zip(a[r], a[col])]
+                a[r] = [v - factor * p for v, p in zip(a[r], a[col], strict=True)]
 
     return [row[n:] for row in a]
 
@@ -104,7 +103,7 @@ def _xtx_xty(X: list[list[float]], y: list[float]) -> tuple[list[list[float]], l
     k = len(X[0])
     xtx = [[0.0] * k for _ in range(k)]
     xty = [0.0] * k
-    for row, target in zip(X, y):
+    for row, target in zip(X, y, strict=True):
         for i in range(k):
             xty[i] += row[i] * target
             for j in range(i, k):
@@ -160,15 +159,15 @@ def ols(X: list[list[float]], y: list[float], names: list[str]) -> ModelResult:
     inv = invert(xtx)
     beta = [sum(inv[i][j] * xty[j] for j in range(k)) for i in range(k)]
 
-    fitted = [sum(b * v for b, v in zip(beta, row)) for row in X]
-    resid = [yi - fi for yi, fi in zip(y, fitted)]
+    fitted = [sum(b * v for b, v in zip(beta, row, strict=True)) for row in X]
+    resid = [yi - fi for yi, fi in zip(y, fitted, strict=True)]
     rss = sum(r * r for r in resid)
     ybar = mean(y)
     tss = sum((yi - ybar) ** 2 for yi in y)
     sigma2 = rss / (n - k)
 
     se = [math.sqrt(sigma2 * inv[i][i]) for i in range(k)]
-    tstat = [b / s if s else float("nan") for b, s in zip(beta, se)]
+    tstat = [b / s if s else float("nan") for b, s in zip(beta, se, strict=True)]
     return ModelResult(names, beta, se, tstat, [two_sided_p(t) for t in tstat],
                        n=n, r2=1 - rss / tss, kind="OLS")
 
@@ -181,14 +180,14 @@ def logistic_regression(X: list[list[float]], y: list[int], names: list[str],
     loglik = float("-inf")
 
     for _ in range(max_iter):
-        eta = [sum(b * v for b, v in zip(beta, row)) for row in X]
+        eta = [sum(b * v for b, v in zip(beta, row, strict=True)) for row in X]
         mu = [1 / (1 + math.exp(-max(-35, min(35, e)))) for e in eta]
         w = [max(m * (1 - m), 1e-9) for m in mu]
 
         # Hessian (X'WX) and score (X'(y - mu))
         hess = [[0.0] * k for _ in range(k)]
         score = [0.0] * k
-        for row, yi, mi, wi in zip(X, y, mu, w):
+        for row, yi, mi, wi in zip(X, y, mu, w, strict=True):
             for i in range(k):
                 score[i] += row[i] * (yi - mi)
                 for j in range(i, k):
@@ -199,17 +198,17 @@ def logistic_regression(X: list[list[float]], y: list[int], names: list[str],
 
         inv = invert(hess)
         step = [sum(inv[i][j] * score[j] for j in range(k)) for i in range(k)]
-        beta = [b + s for b, s in zip(beta, step)]
+        beta = [b + s for b, s in zip(beta, step, strict=True)]
 
         new_ll = sum(yi * math.log(max(mi, 1e-12)) + (1 - yi) * math.log(max(1 - mi, 1e-12))
-                     for yi, mi in zip(y, mu))
+                     for yi, mi in zip(y, mu, strict=True))
         if abs(new_ll - loglik) < tol:
             loglik = new_ll
             break
         loglik = new_ll
 
     se = [math.sqrt(inv[i][i]) for i in range(k)]
-    z = [b / s if s else float("nan") for b, s in zip(beta, se)]
+    z = [b / s if s else float("nan") for b, s in zip(beta, se, strict=True)]
 
     # McFadden pseudo-R2 against the intercept-only model
     ybar = sum(y) / n
@@ -238,7 +237,7 @@ def auc(scores: list[float], labels: list[int]) -> float:
 
     Computed from ranks (the Mann-Whitney U statistic), so it is exact and O(n log n).
     """
-    pairs = sorted(zip(scores, labels))
+    pairs = sorted(zip(scores, labels, strict=True))
     n1 = sum(labels)
     n0 = len(labels) - n1
     if not n1 or not n0:
@@ -263,7 +262,7 @@ def auc_ci(a: float, n1: int, n0: int, z: float = 1.96) -> tuple[float, float]:
 
 def brier(probs: list[float], labels: list[int]) -> float:
     """Mean squared error of a predicted probability: 0 is perfect, lower is better."""
-    return sum((p - y) ** 2 for p, y in zip(probs, labels)) / len(labels)
+    return sum((p - y) ** 2 for p, y in zip(probs, labels, strict=True)) / len(labels)
 
 
 def calibration_slope(probs: list[float], labels: list[int]) -> tuple[float, float]:
@@ -286,7 +285,7 @@ def capture(scores: list[float], labels: list[int], share: float) -> float:
     total = sum(labels)
     if not total:
         return float("nan")
-    ranked = sorted(zip(scores, labels), key=lambda t: -t[0])
+    ranked = sorted(zip(scores, labels, strict=True), key=lambda t: -t[0])
     room, found, i = len(ranked) * share, 0.0, 0
     while i < len(ranked) and room > 0:
         j = i
@@ -349,7 +348,7 @@ def logrank(subjects: list[tuple[float, float, int]], groups: list[int]) -> tupl
     o_minus_e, var = 0.0, 0.0
     for t in times:
         n = n1 = d = d1 = 0
-        for (a, b, e), g in zip(subjects, groups):
+        for (a, b, e), g in zip(subjects, groups, strict=True):
             if a < t <= b:
                 n += 1
                 n1 += g
@@ -384,16 +383,17 @@ def cox(subjects: list[tuple[float, float, int]], X: list[list[float]], names: l
 
     beta, loglik = [0.0] * k, float("-inf")
     for _ in range(max_iter):
-        w = [math.exp(sum(b * x for b, x in zip(beta, row))) for row in X]
+        w = [math.exp(sum(b * x for b, x in zip(beta, row, strict=True))) for row in X]
         s0, s1, s2 = 0.0, [0.0] * k, [[0.0] * k for _ in range(k)]
 
+        # Called only within this iteration, so it reads this iteration's w, s1 and s2 (B023 does not apply).
         def shift(i: int, sign: float) -> None:
             nonlocal s0
-            s0 += sign * w[i]
+            s0 += sign * w[i]  # noqa: B023
             for j in range(k):
-                s1[j] += sign * w[i] * X[i][j]
-                for l in range(k):
-                    s2[j][l] += sign * w[i] * X[i][j] * X[i][l]
+                s1[j] += sign * w[i] * X[i][j]  # noqa: B023
+                for c in range(k):
+                    s2[j][c] += sign * w[i] * X[i][j] * X[i][c]  # noqa: B023
 
         score, info, new_ll, pe, pn = [0.0] * k, [[0.0] * k for _ in range(k)], 0.0, 0, 0
         for t in times:
@@ -407,15 +407,15 @@ def cox(subjects: list[tuple[float, float, int]], X: list[list[float]], names: l
             new_ll += sum(math.log(w[i]) for i in ds) - d * math.log(s0)
             for j in range(k):
                 score[j] += sum(X[i][j] for i in ds) - d * s1[j] / s0
-                for l in range(k):
-                    info[j][l] += d * (s2[j][l] / s0 - s1[j] * s1[l] / s0 ** 2)
+                for c in range(k):
+                    info[j][c] += d * (s2[j][c] / s0 - s1[j] * s1[c] / s0 ** 2)
         inv = invert(info)
-        beta = [b + sum(inv[j][l] * score[l] for l in range(k)) for j, b in enumerate(beta)]
+        beta = [b + sum(inv[j][c] * score[c] for c in range(k)) for j, b in enumerate(beta)]
         if abs(new_ll - loglik) < tol:
             loglik = new_ll
             break
         loglik = new_ll
     se = [math.sqrt(inv[j][j]) for j in range(k)]
-    z = [b / s if s else float("nan") for b, s in zip(beta, se)]
+    z = [b / s if s else float("nan") for b, s in zip(beta, se, strict=True)]
     return ModelResult(names, beta, se, z, [two_sided_p(v) for v in z], n=n, kind="Cox",
                        extra={"loglik": loglik, "events": sum(len(v) for v in deaths.values())})

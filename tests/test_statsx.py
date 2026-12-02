@@ -52,7 +52,7 @@ class Regression(unittest.TestCase):
         xs = [rng.uniform(0, 10) for _ in range(200)]
         ys = [1.5 + 0.7 * x + rng.gauss(0, 1) for x in xs]
         mx, my = statsx.mean(xs), statsx.mean(ys)
-        slope = sum((x - mx) * (y - my) for x, y in zip(xs, ys)) / sum((x - mx) ** 2 for x in xs)
+        slope = sum((x - mx) * (y - my) for x, y in zip(xs, ys, strict=True)) / sum((x - mx) ** 2 for x in xs)
         m = statsx.ols([[1.0, x] for x in xs], ys, ["intercept", "x"])
         self.assertAlmostEqual(m.get("x"), slope, places=9)
         self.assertAlmostEqual(m.get("intercept"), my - slope * mx, places=9)
@@ -79,8 +79,8 @@ class ScoringAClassifier(unittest.TestCase):
     def test_auc_is_the_mann_whitney_probability(self):
         scores = [0.1, 0.4, 0.35, 0.8, 0.4, 0.2, 0.9]
         labels = [0, 0, 1, 1, 1, 0, 1]
-        pos = [s for s, y in zip(scores, labels) if y]
-        neg = [s for s, y in zip(scores, labels) if not y]
+        pos = [s for s, y in zip(scores, labels, strict=True) if y]
+        neg = [s for s, y in zip(scores, labels, strict=True) if not y]
         brute = sum((p > n) + 0.5 * (p == n) for p in pos for n in neg) / (len(pos) * len(neg))
         self.assertAlmostEqual(statsx.auc(scores, labels), brute)
         self.assertEqual(statsx.auc([1, 2, 3, 4], [0, 0, 1, 1]), 1.0)

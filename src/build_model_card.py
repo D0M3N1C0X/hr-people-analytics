@@ -167,7 +167,7 @@ why V01 rules those uses out.
     "Fully onsite": "HRIS work model",
     f"Works in {v['department']}": "HRIS organisation",
     "Reopened HR case in Q1": "HR service desk",
-}[name] for name, _, _ in odds]))}
+}[name] for name, _, _ in odds], strict=True))}
 
 These are the weights of the version tested, fitted on one quarter; the driver analysis in the report,
 fitted on nine months, finds the same order with somewhat different sizes.
@@ -254,7 +254,7 @@ whatever the score says. Module L02 of the register covers the rest.
 def main() -> None:
     CARD.parent.mkdir(exist_ok=True)
     CARD.write_text(build(), encoding="utf-8")
-    print(f"     docs/model_card.md")
+    print("     docs/model_card.md")
 
 
 if __name__ == "__main__":

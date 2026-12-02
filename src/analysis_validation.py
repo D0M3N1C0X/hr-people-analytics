@@ -113,7 +113,7 @@ def evaluate() -> dict:
     model = logistic_regression(design(train), [r["y"] for r in train], names)
 
     def predict(rows):
-        return [1 / (1 + math.exp(-sum(b * v for b, v in zip(model.coef, x)))) for x in design(rows)]
+        return [1 / (1 + math.exp(-sum(b * v for b, v in zip(model.coef, x, strict=True)))) for x in design(rows)]
 
     gen, truth = ceiling_scores()
     result = {"model": model, "department": dept, "train": scorecard(predict(train), [r["y"] for r in train]),
@@ -129,7 +129,7 @@ def evaluate() -> dict:
         result["tests"][cutoff] = {"model": scorecard(p, y), "checklist_auc": auc(checklist, y),
                                    "checklist_top10": capture(checklist, y, 0.10),
                                    "ceiling": scorecard(ceiling, y)}
-        result["scored"] += [(row, prob, out) for row, prob, out in zip(rows, p, y)]
+        result["scored"] += [(row, prob, out) for row, prob, out in zip(rows, p, y, strict=True)]
         for key, values in (("model", p), ("checklist", checklist), ("ceiling", ceiling), ("y", y)):
             pooled[key] += values
     y = pooled["y"]
@@ -141,7 +141,7 @@ def evaluate() -> dict:
     result["curves"] = {"model": gains(pooled["model"], y), "checklist": gains(pooled["checklist"], y),
                         "ceiling": gains(pooled["ceiling"], y)}
     # Calibration in tenths of predicted risk, pooled over the two test quarters
-    ranked = sorted(zip(pooled["model"], y))
+    ranked = sorted(zip(pooled["model"], y, strict=True))
     tenth = len(ranked) / 10
     bins = [ranked[round(i * tenth):round((i + 1) * tenth)] for i in range(10)]
     result["deciles"] = [(100 * mean([p for p, _ in b]), 100 * mean([t for _, t in b])) for b in bins]
@@ -179,7 +179,7 @@ def run() -> str:
              f"{train['top10']:.0%}", f"{train['brier']:.4f}"]]
     for cutoff, t in r["tests"].items():
         q = f"{cutoff:%b}-{add_months(cutoff, 2):%b %Y}"
-        rows.append([f"Unseen quarter", q, f"{t['model']['n']:,}", str(t["model"]["events"]), fmt_ci(t["model"]),
+        rows.append(["Unseen quarter", q, f"{t['model']['n']:,}", str(t["model"]["events"]), fmt_ci(t["model"]),
                      f"{t['model']['top10']:.0%}", f"{t['model']['brier']:.4f}"])
     rows.append(["Both unseen quarters", "Jan-Jun 2026", f"{m['n']:,}", str(m["events"]), fmt_ci(m),
                  f"{m['top10']:.0%}", f"{m['brier']:.4f}"])

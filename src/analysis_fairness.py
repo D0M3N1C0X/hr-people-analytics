@@ -14,11 +14,11 @@ Art. 27(1)(c); GDPR Art. 35), asking three questions of each:
 
 from __future__ import annotations
 
+import math
+
 import viz
 from analysis_validation import evaluate
 from hrlib import FIGURES, md_table
-import math
-
 from statsx import auc, mean, quantile
 
 FLAG_SHARE = 0.10
@@ -50,8 +50,8 @@ def audit(scored: list[tuple[dict, float, int]]) -> dict:
                 continue
             probs, ys = [p for p, _ in members], [y for _, y in members]
             flagged = [p >= cut for p in probs]
-            leavers = [f for f, y in zip(flagged, ys) if y]
-            stayers = [f for f, y in zip(flagged, ys) if not y]
+            leavers = [f for f, y in zip(flagged, ys, strict=True) if y]
+            stayers = [f for f, y in zip(flagged, ys, strict=True) if not y]
             spread = math.sqrt(sum(p * (1 - p) for p in probs))
             rows[level] = {
                 # how many standard errors the observed count sits from the predicted one

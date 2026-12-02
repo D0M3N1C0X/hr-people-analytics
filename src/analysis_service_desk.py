@@ -15,8 +15,7 @@ from __future__ import annotations
 from collections import Counter
 
 import viz
-from hrlib import (FIGURES, MONTH_LABELS, MONTH_NAMES, group_by, load_cases,
-                   load_employees, md_table)
+from hrlib import FIGURES, MONTH_LABELS, MONTH_NAMES, group_by, load_cases, load_employees, md_table
 from statsx import mean, median, pearson, share
 
 SLA_TARGET = 90.0          # % of cases resolved inside their SLA

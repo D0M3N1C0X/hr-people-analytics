@@ -52,7 +52,7 @@ def curve_points(curve, xmax: float = 60) -> list[tuple[float, float]]:
 def split_at(subjects, X, at: float):
     """Episode-split each subject at `at` months, adding a flag for the later episode (for time-varying effects)."""
     s2, x2 = [], []
-    for (a, b, e), row in zip(subjects, X):
+    for (a, b, e), row in zip(subjects, X, strict=True):
         if a < at < b:
             s2 += [(a, at, 0), (at, b, e)]
             x2 += [row + [0.0], row + [1.0]]
@@ -78,8 +78,8 @@ def run() -> str:
 
     below = [int(e["compa_ratio"] < 0.92) for e in eligible]
     fixed = [int(e["contract_type"] == "Fixed-term") for e in eligible]
-    km_below = kaplan_meier([s for s, g in zip(subjects, below) if g])
-    km_at = kaplan_meier([s for s, g in zip(subjects, below) if not g])
+    km_below = kaplan_meier([s for s, g in zip(subjects, below, strict=True) if g])
+    km_at = kaplan_meier([s for s, g in zip(subjects, below, strict=True) if not g])
     chi_pay, p_pay = logrank(subjects, below)
     chi_fix, p_fix = logrank(subjects, fixed)
     rm_below, rm_at = restricted_mean(km_below, HORIZON), restricted_mean(km_at, HORIZON)

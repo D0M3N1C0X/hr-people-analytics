@@ -47,12 +47,12 @@ def print_table(headers: list[str], rows: list[tuple]) -> None:
     cells = [[("" if v is None else f"{v:,.2f}".rstrip("0").rstrip(".")
                if isinstance(v, float) else str(v)) for v in row] for row in shown]
     widths = [max(len(h), *(len(c[i]) for c in cells)) for i, h in enumerate(headers)]
-    print("   " + "  ".join(h.ljust(w) for h, w in zip(headers, widths)))
+    print("   " + "  ".join(h.ljust(w) for h, w in zip(headers, widths, strict=True)))
     print("   " + "  ".join("-" * w for w in widths))
     for row in cells:
         print("   " + "  ".join(v.rjust(w) if v.replace(",", "").replace("-", "")
                                 .replace(".", "").isdigit() else v.ljust(w)
-                                for v, w in zip(row, widths)))
+                                for v, w in zip(row, widths, strict=True)))
     if len(rows) > MAX_ROWS:
         print(f"   ... {len(rows) - MAX_ROWS:,} more rows")
 

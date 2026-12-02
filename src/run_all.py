@@ -26,9 +26,9 @@ import analysis_survival
 import analysis_validation
 import build_db
 import build_model_card
-import tool_reference
 import build_report_html
 import generate_data
+import tool_reference
 from hrlib import ROOT, SNAPSHOT, WINDOW_START
 
 REPORT = ROOT / "reports" / "findings.md"
