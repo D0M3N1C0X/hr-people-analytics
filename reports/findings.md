@@ -78,6 +78,47 @@ At **30% of annual base salary** per replacement - the mid-point of the 20-40% r
 **Illustrative intervention.** 710 active employees (21% of the active population) sit below 0.92 compa-ratio. Bringing them to 0.95 of band costs **EUR 2,603,850** a year. The model puts their chance of resigning within a year at **28.4%** with the gap and **10.3%** without it, everything else held equal; that is roughly **128 fewer resignations** a year, worth about **EUR 1,356,409** in avoided replacement cost - it recovers **52%** of the uplift bill in year one, before the productivity of the people who stay. Read honestly, that says a blanket uplift does not pay for itself: the version worth piloting is the targeted one, taking the below-band population inside Customer Service and the fixed-term cohort, where the odds ratios are highest and the salaries lowest. The estimate comes from an observational model and sizes the prize; it is not a causal guarantee.
 
 
+### Which pay correction pays back?
+
+The blanket uplift above recovers about half its cost. Split by who receives it and how far they are raised - to 0.92 of band mid-point, the edge of the warning sign, or to 0.95 as above - with the break-even replacement cost: the share of salary a replacement would have to cost for the uplift to pay for itself.
+
+| Below band, and, raised to | People | Uplift a year | Per head | Yearly risk with gap | without | Exits avoided | Avoided cost | Pays back | Break-even cost |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Everyone below band, to 0.92 | 710 | EUR 1,732,350 | EUR 2,440 | 28.4% | 10.3% | 128 | EUR 1,356,409 | 78% | 38% of salary |
+| In Customer Service, to 0.92 | 196 | EUR 454,358 | EUR 2,318 | 32.1% | 12.0% | 39 | EUR 381,463 | 84% | 36% of salary |
+| On a fixed-term contract, to 0.92 | 189 | EUR 553,622 | EUR 2,929 | 42.4% | 17.1% | 48 | EUR 508,660 | 92% | 33% of salary |
+| In Customer Service or fixed-term, to 0.92 | 335 | EUR 867,232 | EUR 2,589 | 35.4% | 13.6% | 73 | EUR 748,843 | 86% | 35% of salary |
+| Rated 4 or 5, to 0.92 | 206 | EUR 466,784 | EUR 2,266 | 26.5% | 9.4% | 35 | EUR 365,359 | 78% | 38% of salary |
+| Everyone below band, to 0.95 | 710 | EUR 2,603,850 | EUR 3,667 | 28.4% | 10.3% | 128 | EUR 1,356,409 | 52% | 58% of salary |
+| In Customer Service, to 0.95 | 196 | EUR 675,305 | EUR 3,445 | 32.1% | 12.0% | 39 | EUR 381,463 | 56% | 53% of salary |
+| On a fixed-term contract, to 0.95 | 189 | EUR 789,920 | EUR 4,179 | 42.4% | 17.1% | 48 | EUR 508,660 | 64% | 47% of salary |
+| In Customer Service or fixed-term, to 0.95 | 335 | EUR 1,267,795 | EUR 3,784 | 35.4% | 13.6% | 73 | EUR 748,843 | 59% | 51% of salary |
+| Rated 4 or 5, to 0.95 | 206 | EUR 714,515 | EUR 3,469 | 26.5% | 9.4% | 35 | EUR 365,359 | 51% | 59% of salary |
+
+**Raising to 0.95 does not pay back anywhere on retention alone.** The best segment, on a fixed-term contract, recovers 64% and would need a replacement to cost 47% of salary; everyone together needs 58%. Both sit above the 20-40% range the assumption comes from. **Raising to 0.92 costs a third less per head and breaks even at 33% to 38% of salary**, inside the range, on a fixed-term contract the strongest (92% back at 30%).
+
+One caution belongs with that number. The model sees pay as a line at 0.92: below it, the risk; above it, none. Real pay works on a slope, and someone raised to exactly 0.92 is unlikely to feel as settled as someone at 1.00. The 0.92 rows are the most the model can promise for the least money, not a target to set.
+
+**How much it depends on the assumptions.** Year-one payback with the replacement cost at 20%, 30% and 40% of salary and the pay effect at the low end of its 95% interval (odds ratio 2.56), its estimate (3.53) and the high end (4.86):
+
+| Below band, and, raised to | OR 2.56, 20% | OR 2.56, 30% | OR 2.56, 40% | OR 3.53, 20% | OR 3.53, 30% | OR 3.53, 40% | OR 4.86, 20% | OR 4.86, 30% | OR 4.86, 40% | Verdict |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
+| Everyone below band, to 0.92 | 35% | 53% | 70% | 52% | 78% | 104% | 72% | 108% | 144% | pays back in 3 of 9 |
+| In Customer Service, to 0.92 | 38% | 57% | 76% | 56% | 84% | 112% | 76% | 114% | 152% | pays back in 3 of 9 |
+| On a fixed-term contract, to 0.92 | 43% | 64% | 85% | 61% | 92% | 123% | 81% | 122% | 162% | pays back in 3 of 9 |
+| In Customer Service or fixed-term, to 0.92 | 39% | 59% | 79% | 58% | 86% | 115% | 78% | 116% | 155% | pays back in 3 of 9 |
+| Rated 4 or 5, to 0.92 | 35% | 52% | 70% | 52% | 78% | 104% | 72% | 108% | 145% | pays back in 3 of 9 |
+| Everyone below band, to 0.95 | 23% | 35% | 47% | 35% | 52% | 69% | 48% | 72% | 96% | pays back under none |
+| In Customer Service, to 0.95 | 26% | 38% | 51% | 38% | 56% | 75% | 51% | 77% | 103% | pays back in 1 of 9 |
+| On a fixed-term contract, to 0.95 | 30% | 45% | 60% | 43% | 64% | 86% | 57% | 85% | 114% | pays back in 1 of 9 |
+| In Customer Service or fixed-term, to 0.95 | 27% | 40% | 54% | 39% | 59% | 79% | 53% | 80% | 106% | pays back in 1 of 9 |
+| Rated 4 or 5, to 0.95 | 23% | 34% | 46% | 34% | 51% | 68% | 47% | 71% | 94% | pays back under none |
+
+Read across a row: a verdict that holds from the weak-effect, cheap-replacement cell to the strong-effect, dear-replacement cell is one the assumptions cannot overturn. None here does: every correction is a pilot, not a certainty, and should be run as one - the uplifted group's resignations measured against a comparison group the way section 4 measures the retention programme.
+
+Retention is not the only reason to correct pay below band: pay transparency asks the employer to justify it (section 2). The table says how much of that bill retention pays, and where it pays the most.
+
+
 ### Does the model predict? An out-of-time test
 
 The odds ratios above come from a model fitted and read on the same people, which shows what goes with leaving but not whether the model would have warned anyone in time. So it is run here the way an HR team would run it: **fitted once on the quarter starting 1 October 2025**, then **scored at the start of each of the next two quarters**, on people and months it never saw, with every predictor frozen on the day of scoring. The department term is fixed before the test too: Customer Service, the highest exit rate before 1 October.

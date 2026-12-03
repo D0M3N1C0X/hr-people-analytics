@@ -6,6 +6,7 @@
 <p align="center">
   <a href="https://d0m3n1c0x.github.io/hr-people-analytics/"><b>Read the report</b></a> ·
   <a href="https://d0m3n1c0x.github.io/hr-people-analytics/tool/"><b>Try it on your own file</b></a> ·
+  <a href="deliverables/brief.pdf">One-page brief</a> ·
   <a href="docs/model_card.md">Model card</a> ·
   <a href="deliverables/people_analytics.xlsx">The workbook</a> ·
   <a href="reports/findings.md">The report in Markdown</a> ·
@@ -45,6 +46,16 @@ equal-value pay ranges and the workforce cost model in this portfolio.
 | **Tested on quarters it never saw, the attrition model keeps an AUC of 0.75** (0.72-0.79), and its top 10% of scores catches **38%** of the next quarter's resignations. | Counting the same eight warning signs gets **0.72**; the generator's own truth, latent traits included, gets **0.80**. The model closes **84%** of the gap between chance and that ceiling. |
 | **The fairness audit finds the model's real flaw:** it over-reads Germany, **3.6%** predicted against **2.2%** resigning, **2.9** standard errors out, because country is not an input. | Of flagged people, **88%** stay. The [model card](docs/model_card.md) answers, as the provider, the 14 questions the [AI Act register](https://github.com/D0M3N1C0X/ai-act-hr-readiness-kit) asks of this high-risk system. |
 | **A retention programme that worked can look like it barely did.** On a simulated panel with a planted 25% cut, comparing enrolled teams with the others afterwards gives **−7%**, and **+11%** on average over 200 organisations: managers enrolled the teams losing most. | **The difference in differences recovers −25%** (90% interval −41% to −6%); a placebo dated before the programme finds nothing, and the [event study](reports/findings.md#4-did-the-retention-programme-work) shows when the same method would be fooled. |
+
+## For the people who will use it
+
+| If you are | Start with |
+|---|---|
+| An HR director with five minutes | [The one-page brief](deliverables/brief.pdf): four decisions - retention, pay below band, pay transparency, the risk model - with the caveat each needs and what the data cannot say yet. Rebuilt from the same functions as the report on every run; printable on A4 |
+| A reward lead deciding what to fund | [Which pay correction pays back?](reports/findings.md#which-pay-correction-pays-back): by segment and target, the break-even replacement cost, and a sensitivity grid on the two assumptions it rests on. Raising everyone to 0.95 of band returns about half its cost; no correction is certain on retention alone, so each is a pilot |
+| An HRBP running the quarter | [The playbook](docs/playbook.md): the quarter week by week, how to read each result, the questions leaders ask, eight pitfalls |
+| A people analytics colleague | [The methodology](docs/methodology.md): every choice, the alternative rejected, and the limits |
+| Putting it into practice | [Templates in English and Italian](templates/): HRIS data request, quarterly people review record, a stay-conversation guide for managers, and a pay-correction pilot plan with a power check |
 
 ![Voluntary turnover by department](reports/figures/01_turnover_by_department.svg)
 
