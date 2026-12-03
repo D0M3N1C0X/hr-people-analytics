@@ -22,9 +22,11 @@ import analysis_attrition
 import analysis_fairness
 import analysis_pay_gap
 import analysis_programme
+import analysis_scenarios
 import analysis_service_desk
 import analysis_survival
 import analysis_validation
+import build_brief
 import build_db
 import build_model_card
 import build_report_html
@@ -169,6 +171,7 @@ def main() -> None:
     print("\n3/4  running analyses")
     sections = []
     for name, module in (("attrition & retention", analysis_attrition),
+                         ("which pay correction pays back", analysis_scenarios),
                          ("out-of-time validation", analysis_validation),
                          ("fairness audit", analysis_fairness),
                          ("survival on tenure time", analysis_survival),
@@ -188,6 +191,8 @@ def main() -> None:
     print(f"     reports/figures/     ({len(figures)} charts)")
     build_report_html.main()
     build_model_card.main()
+    build_brief.build()
+    print("     deliverables/brief.html (render the PDF with python tools/render_brief.py)")
     print(f"     tests/fixtures/tool_vectors.json ({tool_reference.write_vectors()} cases for the browser tool)")
     print("\nDone. Open reports/findings.md, or run `python3 src/run_sql.py` for the SQL layer.")
 
