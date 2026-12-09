@@ -339,19 +339,28 @@ Two linked tables — 4,000 employees and 28,470 HR cases over the twelve months
 Column-by-column definitions, and an honest list of the effects deliberately planted in the
 generator, are in [`data/README.md`](data/README.md).
 
+<!-- portfolio-map:start · generated from d0m3n1c0x.github.io/map/portfolio.json by tools/map.py; edit there, not here -->
+## Part of one system
+
+<a href="https://d0m3n1c0x.github.io/map/#map-hr-people-analytics"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://d0m3n1c0x.github.io/map/img/hr-people-analytics-dark.svg">
+  <img alt="Map of the portfolio with hr-people-analytics highlighted: takes from excel-twin; gives to pay-transparency-readiness-kit, equal-value-pay-ranges, workforce-cost-model, strategic-workforce-plan, recruiting-funnel-analytics, ai-act-hr-readiness-kit." src="https://d0m3n1c0x.github.io/map/img/hr-people-analytics-light.svg" width="100%">
+</picture></a>
+
+**On its own:** A complete people analytics study: attrition drivers, a model tested on quarters it never saw (AUC 0.75), a retention programme evaluated with difference in differences, and a SQL layer.
+**In the system:** It creates the organisation the rest of the portfolio works on: its employee file is the starting point of five other repositories.
+
+| | |
+|---|---|
+| **Takes from** | [excel-twin](https://github.com/D0M3N1C0X/excel-twin) (the check that every Excel figure matches Python) |
+| **Gives to** | [pay-transparency-readiness-kit](https://github.com/D0M3N1C0X/pay-transparency-readiness-kit) (employee file) · [equal-value-pay-ranges](https://github.com/D0M3N1C0X/equal-value-pay-ranges) (employee file) · [workforce-cost-model](https://github.com/D0M3N1C0X/workforce-cost-model) (employee file) · [strategic-workforce-plan](https://github.com/D0M3N1C0X/strategic-workforce-plan) (employee file) · [recruiting-funnel-analytics](https://github.com/D0M3N1C0X/recruiting-funnel-analytics) (employee file) · [ai-act-hr-readiness-kit](https://github.com/D0M3N1C0X/ai-act-hr-readiness-kit) (attrition model to classify) |
+
+[See the whole map →](https://d0m3n1c0x.github.io/map/) · every arrow checked against the code
+<!-- portfolio-map:end -->
+
 ## About
 
 Built by **Domenico Perroni** — HR advisory, people analytics and media education, based in Kraków.
 [GitHub profile](https://github.com/D0M3N1C0X) · [LinkedIn](https://www.linkedin.com/in/domenico-perroni)
-
-**More from the same portfolio**
-
-- [pay-transparency-readiness-kit](https://github.com/D0M3N1C0X/pay-transparency-readiness-kit) — **continues the pay-equity module here**, adding bonus, commission and allowances and turning the analysis into the full Directive exercise: a live Excel model reconciled with pandas, a board briefing and the [report online](https://d0m3n1c0x.github.io/pay-transparency-readiness-kit/)
-- [where-pay-transparency-bites](https://github.com/D0M3N1C0X/where-pay-transparency-bites) — Eurostat data for all 27 Member States, analysed in R: the published gender pay gap understates the gap inside sectors, most of all where it looks small; [article](https://d0m3n1c0x.github.io/where-pay-transparency-bites/), [dashboard](https://d0m3n1c0x.github.io/where-pay-transparency-bites/dashboard/) and [working paper](https://d0m3n1c0x.github.io/where-pay-transparency-bites/paper.pdf)
-- [workforce-cost-model](https://github.com/D0M3N1C0X/workforce-cost-model) — the finance side of the organisation analysed here: Italian and Polish employer costs, the FY2026 budget variance and FY2027 scenarios in a live Excel model reconciled with pandas, with the [memo online](https://d0m3n1c0x.github.io/workforce-cost-model/)
-- [equal-value-pay-ranges](https://github.com/D0M3N1C0X/equal-value-pay-ranges) — from family pay bands to one range per grade and country for the same organisation: Eurostat market pricing for four countries, a live Excel model reconciled with pandas, and a [pay range finder](https://d0m3n1c0x.github.io/equal-value-pay-ranges/ads.html) for job ads
-- [engagement-survey-analytics](https://github.com/D0M3N1C0X/engagement-survey-analytics) — an employee engagement survey analysed end to end, with a [live dashboard](https://d0m3n1c0x.github.io/engagement-survey-analytics/) you can filter in the browser
-- [job-search-agent](https://github.com/D0M3N1C0X/job-search-agent) — a job search run as a pipeline: public ATS board APIs, explainable fit scoring, funnel analytics
-- [pompei-stratificata](https://github.com/D0M3N1C0X/pompei-stratificata) — Pompeii and Herculaneum from AD 79 to today, a [walkable model](https://d0m3n1c0x.github.io/pompei-stratificata/) with a sourced documentary dossier, in six languages
 
 MIT licensed. Reuse anything here.
