@@ -22,6 +22,7 @@ import analysis_attrition
 import analysis_fairness
 import analysis_pay_gap
 import analysis_programme
+import analysis_promotion
 import analysis_scenarios
 import analysis_service_desk
 import analysis_survival
@@ -176,6 +177,7 @@ def main() -> None:
                          ("fairness audit", analysis_fairness),
                          ("survival on tenure time", analysis_survival),
                          ("pay equity", analysis_pay_gap),
+                         ("promotions", analysis_promotion),
                          ("service desk", analysis_service_desk),
                          ("retention programme", analysis_programme)):
         sections.append(module.run())
