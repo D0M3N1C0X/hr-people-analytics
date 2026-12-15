@@ -97,14 +97,28 @@ gap on 66 people is read differently from a 5% gap on 40.
 **Limit.** Base pay only; complementary and variable components are where the widest gaps often sit and are not
 modelled.
 
-## 7. Service desk ([src/analysis_service_desk.py](../src/analysis_service_desk.py))
+## 7. Promotions and the pipeline ([src/analysis_promotion.py](../src/analysis_promotion.py))
+
+| Choice | Why | Alternative considered |
+|---|---|---|
+| A discrete-time hazard model: one row per person per promotion round, logit on level, rating, two years in level, part-time and gender | Promotion is an event that can happen each round to anyone still at risk; person-rounds handle people who join, leave or move up mid-history without losing them | A logit on "ever promoted": it confuses time at risk with chance and favours long tenure |
+| Its own gender term at the step into management, next to one for every other step | A broken rung is a gap at one step; a single gender term averages it with steps where there is none | Gender by every level: honest but six terms on small cells; the step is named in advance because it is where the research finds it |
+| Fitted on the distinct covariate rows with their counts | Exactly the same estimates as the row-by-row logit (tested), fast enough for 200 redraws | statsx.logistic_regression on 10,000 rows: same numbers, a hundred times slower |
+| 200 redraws of the three rounds | One panel can miss a real gap; the redraws show the method's bias (none) and its power (how often three rounds prove it) | A power formula: it needs the covariate mix the redraws use directly |
+| A Markov projection with headcount per level fixed and promotions capped by openings | Organisations promote into vacancies; without the cap, promotion rates above openings inflate the levels above | Promotion rates applied uncapped: the first version did this, and the projection removed people from management to keep headcount, which no organisation does |
+
+**Limits.** The rounds are simulated around the real workforce; the projection holds today's exit rates and hiring
+mix, ignores that fixing the rung would change who stays, and treats the rating as fair. On real data, check the
+rating for a gender gap first: a promotion model that controls for a biased rating hides the bias inside it.
+
+## 8. Service desk ([src/analysis_service_desk.py](../src/analysis_service_desk.py))
 
 Volume against attainment by month (r = -0.91), the category Pareto, and CSAT by outcome. The two CSAT penalties
 (missed SLA, reopened case) overlap heavily and are measured against different baselines, so the report does not add
 them; it gives the floor instead (both: 2.27, clean resolution: 4.69). The deflection estimate is a stated lever
 (25% of two categories, 40 minutes a case, 1,600 hours an FTE), changeable in one place.
 
-## 8. Which pay correction pays back? ([src/analysis_scenarios.py](../src/analysis_scenarios.py))
+## 9. Which pay correction pays back? ([src/analysis_scenarios.py](../src/analysis_scenarios.py))
 
 For each segment of below-band employees and two targets (0.92 and 0.95 of band mid-point): the annual uplift, the
 resignations the model expects it to avoid, and the **break-even replacement cost**, the share of salary a
@@ -118,7 +132,7 @@ finance director will have their own. Reporting the rate at which the uplift pay
 associated with. The grid says every correction is a pilot; the [pilot plan template](../templates/en/pay-correction-pilot.md)
 says how to run one so that it answers the question.
 
-## 9. The retention programme ([src/analysis_programme.py](../src/analysis_programme.py))
+## 10. The retention programme ([src/analysis_programme.py](../src/analysis_programme.py))
 
 A simulated panel on the organisation's own teams, with a 25% effect planted and the two biases real programmes have:
 a market that moves everyone, and managers who enrol the teams losing most. Four answers are compared with the truth
@@ -126,13 +140,13 @@ a market that moves everyone, and managers who enrol the teams losing most. Four
 bootstrap intervals. The point is not the programme; it is which evaluation design an HR team can trust, and which
 check (the placebo, the event study) tells them when not to.
 
-## 10. Three engines
+## 11. Three engines
 
 Python is the reference. The Excel workbook recomputes the headline figures with live formulas and is reconciled with
 Python in CI after LibreOffice recalculates it; the browser tool's engine is recomputed in Node and compared with
 Python. A number that differs between the tool an HR team uses and the report it reads is a number nobody trusts.
 
-## 11. What changes on real data
+## 12. What changes on real data
 
 | Here | On a real HRIS |
 |---|---|

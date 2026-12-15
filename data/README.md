@@ -77,6 +77,29 @@ by month from July 2024 to June 2026 with a planted programme effect, so they ar
 | `enrolled` | integer | 1 if the team's manager enrolled it in the programme |
 | `exits` | integer | Resignations in the month |
 
+## `promotion_panel.csv` - one row per person and promotion round, simulated
+
+Written by [`../src/analysis_promotion.py`](../src/analysis_promotion.py) (seed `2024`): the panel the promotion
+analysis reads. Everyone active at the snapshot, with their level, gender, rating, working time and time since their
+last promotion, runs through three annual promotion rounds; leavers are drawn at each level's and gender's observed
+exit rate and replaced by hires in the observed FY2026 hiring mix at that level. These promotions are **not** events
+in `employees.csv`, whose levels stay as they are.
+
+| Column | Type | Description |
+|---|---|---|
+| `person` | text | Employee id, or `H…` for someone hired during the rounds |
+| `round` | integer | 1 to 3 |
+| `level` | text | Level at the round; L6 is not at risk |
+| `gender` | text | `F` or `M` |
+| `rating` | integer | Performance rating, 1-5 |
+| `part_time` | integer | 1 below full time |
+| `two_years_in_level` | integer | 1 with two years or more in the level |
+| `promoted` | integer | 1 if promoted at this round |
+
+Planted: promotion odds by level (15%, 13%, 11%, 8%, 5% at rating 3 and under two years), 1.8 times per rating
+point, 1.5 for two years in level, 0.6 for part-time, and **0.70 for women at L3** (the step into management);
+gender plays no part at any other level.
+
 ## What is deliberately planted in the data
 
 A generator that produced pure noise would make the analyses meaningless, and one that produced

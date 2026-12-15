@@ -280,6 +280,40 @@ A category of workers showing a gap of **5% or more** that the employer cannot j
 4. **Run this quarterly, not annually.** The report is the deadline; the management information is the point.
 
 
+### Who gets promoted, and how long until the top reflects the workforce?
+
+Most of the gap is who holds the senior jobs, so the next question decides whether it closes by itself: are women promoted at the same rate as men? The organisation's people at the snapshot are run through 3 simulated annual promotion rounds, with leavers replaced at each level in the mix it actually hires ([`data/promotion_panel.csv`](../data/promotion_panel.csv)). The answer is planted: women at L3 are promoted into L4, the first management level, at 0.70 times the odds of comparable men, and gender plays no part anywhere else.
+
+| Step | Women at risk | Promoted | Men at risk | Promoted | Ratio |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| L1 to L2 | 1,269 | 18.9% | 960 | 18.0% | 1.05 |
+| L2 to L3 | 1,654 | 17.1% | 1,345 | 16.7% | 1.02 |
+| L3 to L4 | 1,279 | 10.9% | 1,242 | 13.1% | 0.83 |
+| L4 to L5 | 573 | 12.0% | 880 | 10.7% | 1.13 |
+| L5 to L6 | 286 | 6.6% | 552 | 7.8% | 0.85 |
+| All levels | 5,061 | 14.8% | 4,979 | 14.0% | 1.06 |
+
+**Overall, women are promoted at 1.06 times the rate of men.** That is the number an annual HR report would print, and it hides the problem: more women sit at the lower levels, where promotion is commonest, which flatters their overall rate. Level by level, women fall behind at L3 (10.9% against 13.1%, 1,279 women at risk) and L5 (6.6% against 7.8%, 286 women at risk). Raw rates cannot say which of these is real.
+
+**Holding level, rating, time in level and working time equal**, a single gender term finds women at 0.98 times men's odds (95% interval 0.88 to 1.10), a diluted average. Letting the step into management have its own term points at it: **0.80 at L3 (0.63 to 1.03)**, an interval that does not quite exclude 1, against 1.04 (0.91 to 1.19) everywhere else. Planted: 0.70 and 1. The model also estimates the other levers: 1.80 per rating point (planted 1.8), 0.40 for part-time work (0.30 to 0.53; planted 0.6, on the 8% who work part-time). Over the three rounds that is about **28 promotions into management** that women at L3 would have had at men's odds.
+
+**Would another three years have shown it?** The same rounds drawn 200 more times: the estimate at the rung centres on 0.70 (median), elsewhere on 1.00, and the single gender term on 0.92, so the method is not biased. But the interval at the rung excludes 1 in only **83%** of them, and this organisation's draw is among the 17% that do not. Three rounds at one employer of this size are not enough to prove a broken rung, or to rule one out: pool more years of promotion history, or read the point estimate as a reason to look at how L4 promotions are decided, not as a finding.
+
+**What happens if nothing changes?** A Markov projection of the real workforce at the snapshot: headcount per level held, each level's and gender's observed exit rate, promotion rates from the model, and hires in the observed mix (women are 38% of L4 hires, 32% of L5, 24% of L6).
+
+![Women in management, years from now](figures/18_promotion_pipeline.svg)
+
+| Scenario | In 5 years | In 10 years | Where it settles | Years to 48% |
+| :--- | ---: | ---: | ---: | ---: |
+| As now | 40.7% | 44.7% | 50.8% | 17 years |
+| Rung fixed | 42.7% | 47.5% | 54.4% | 11 years |
+| Rung fixed, management hired in the workforce's mix | 43.1% | 48.2% | 55.3% | 10 years |
+
+Women are 36.1% of management today and 49.9% of the workforce. As things are, women reach 48% of management in 17 years: the entry levels hire more women than men, and the pipeline slowly carries them up. Fixing the promotion step gets there in 11 years; hiring into management in the workforce's mix as well, in 10 years. Left alone long enough, the three settle at 51%, 54% and 55%. The lesson for the board: the gap at the top is closing, slowly, by itself; the promotion step is the lever that buys years, and it costs a review of how one level's promotions are decided, not a pay budget.
+
+The rounds are simulated and the projection assumes this year's exit rates and hiring mix hold; it shows where the current system is heading, not a forecast. On real data the same model runs on the promotion history in the HRIS, one row per person per promotion round.
+
+
 ## 3. HR service-desk performance
 
 | Metric | Value | Read |
