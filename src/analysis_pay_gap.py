@@ -22,6 +22,7 @@ import math
 from collections import defaultdict
 
 import viz
+from generate_data import GENDER_RESIDUAL
 from hrlib import FIGURES, eur, group_by, load_employees, md_table
 from statsx import mean, median, ols, quantile, welch_t
 
@@ -237,9 +238,12 @@ def run() -> str:
         "",
         f"Job level alone absorbs most of it. Fully adjusted - same level, same department, "
         f"same country, comparable tenure and contract - the residual gap is **{adjusted:.1f}%** "
-        f"({'p < 0.001' if adjusted_p < 0.001 else f'p = {adjusted_p:.3f}'}). In other words **{explained:.0f}% of the headline gap is "
-        "structural**: it is where women sit in the hierarchy, not what they are paid for the "
-        "same job.",
+        f"({'p < 0.001' if adjusted_p < 0.001 else f'p = {adjusted_p:.3f}'}), where the generator plants "
+        f"{-GENDER_RESIDUAL * 100:.1f}% of the band midpoint. In other words **{explained:.0f}% of the headline gap is "
+        "explained by where women sit in the hierarchy**, not by what they are paid for the same job. "
+        "Explained is not justified: the promotion analysis below finds women held back at the step "
+        "into management, so part of that gap is unequal treatment too, at the promotion rather than "
+        "in the payslip.",
         "",
         f"The quartile split says the same thing in plain language: women are **{bottom_f:.0f}%** "
         f"of the lowest pay quartile and **{top_f:.0f}%** of the highest.",

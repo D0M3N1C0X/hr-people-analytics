@@ -70,6 +70,8 @@ LEVELS = {
 }
 
 CONTRACTS = {"Permanent": 0.86, "Fixed-term": 0.14}
+# The like-for-like pay effect planted for women, as a share of the band midpoint (module 2 reads it back).
+GENDER_RESIDUAL = -0.021
 WORK_MODELS = {"Hybrid": 0.52, "Onsite": 0.31, "Remote": 0.17}
 
 VOLUNTARY_REASONS = [
@@ -173,7 +175,7 @@ def make_employees() -> list[dict]:
         noise = rng.gauss(0, 0.085)
         # Residual, unexplained gender effect *within* level and country.
         # Deliberately small (~2%): the interesting story is the level mix.
-        gender_residual = -0.021 if gender == "F" else 0.0
+        gender_residual = GENDER_RESIDUAL if gender == "F" else 0.0
         salary = band_mid * (0.90 + seniority_uplift + noise + gender_residual)
         salary = round(salary / 50) * 50
         compa_ratio = round(salary / band_mid, 3)

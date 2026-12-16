@@ -45,7 +45,7 @@ most of them.
 
 | You see | Do |
 |---|---|
-| A headline gap well above the adjusted one | The gap is structural: who holds senior jobs. Work on promotion and hiring decisions; that takes two to three cycles |
+| A headline gap well above the adjusted one | Most of the gap is who holds senior jobs. That explains it, it does not justify it: check how promotions are decided, then work on promotion and hiring; that takes two to three cycles |
 | A category at or above 5% | Document a gender-neutral justification where one genuinely exists; otherwise correct. Under Article 10, a gap that is neither justified nor remedied within six months of the report triggers a joint pay assessment with workers' representatives |
 | A category above 5% on a small group with a high p-value | It may be a few salaries; check them one by one before calling it a gap |
 
@@ -66,7 +66,7 @@ a placebo check, or better, stagger the start by a random draw so the waiting te
 
 | Question | The answer the analysis supports |
 |---|---|
-| "Is Customer Service a culture problem?" | No: with pay position, contract type and tenure held constant, its odds ratio falls to 1.32 and is not distinguishable from the rest. It holds more of the people most likely to leave anywhere. |
+| "Is Customer Service a culture problem?" | Partly a composition problem, not only that: with pay position, contract type and tenure held constant its odds ratio falls to 1.32 (p = 0.05), because it holds more of the people most likely to leave anywhere. The generator still gives the department a direct effect of 1.57, which the model cannot separate from noise at this size: keep its workload and management on the list. |
 | "Should we raise everyone below band?" | On retention alone, not to 0.95: it returns about half its cost. Raising to 0.92 breaks even at a replacement cost of 33-38% of salary, inside the commonly cited range, but the model's step at 0.92 flatters it. Pilot it in the fixed-term group first. |
 | "Can the model tell us who will leave?" | It can tell you where to look. Most people it flags stay; it must not be used for decisions about individuals. |
 | "Is our gender pay gap discrimination?" | Mostly not like-for-like (1.6%); it is that women are 38% of the top pay quartile and 60% of the bottom. That still has to be explained and worked on, and it is published from June 2027. |
