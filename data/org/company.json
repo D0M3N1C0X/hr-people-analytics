@@ -1,0 +1,41 @@
+{
+  "name": "Velatura",
+  "legal_name": "Velatura Group S.p.A.",
+  "sector": "Customer operations and shared services, outsourced for European consumer brands",
+  "head_office": "Milan",
+  "fiscal_year": "1 July to 30 June; FY2027 runs from 1 July 2026 to 30 June 2027",
+  "snapshot": "2026-06-30",
+  "hr_system": "Orditura, the group's HR portal",
+  "synthetic": true,
+  "note": "A fictional company. No real employer, employee or client is described.",
+  "entities": [
+    {
+      "country": "IT",
+      "name": "Velatura Italia S.r.l.",
+      "site": "Milan",
+      "collective_agreement": "CCNL Terziario, Distribuzione e Servizi (Confcommercio)",
+      "pay_transparency_law": "D.Lgs. 96/2026"
+    },
+    {
+      "country": "PL",
+      "name": "Velatura Polska sp. z o.o.",
+      "site": "Krakow",
+      "collective_agreement": "none; Labour Code (Kodeks pracy) and internal pay rules",
+      "pay_transparency_law": "partly transposed"
+    },
+    {
+      "country": "DE",
+      "name": "Velatura Deutschland GmbH",
+      "site": "Munich",
+      "collective_agreement": "none; individual contracts",
+      "pay_transparency_law": "not yet transposed"
+    },
+    {
+      "country": "ES",
+      "name": "Velatura España S.L.",
+      "site": "Barcelona",
+      "collective_agreement": "Convenio colectivo de contact center",
+      "pay_transparency_law": "RDL 39/2026"
+    }
+  ]
+}
