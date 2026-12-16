@@ -129,7 +129,7 @@ openly so the analyses can be judged on whether they find and size them correctl
 
 | Mechanism | How it is built | Where it shows up |
 |---|---|---|
-| **Vertical segregation** | Share of women falls from 62% at L1 to 15% at L6 | Most of the 15.4% raw pay gap |
+| **Vertical segregation** | A hire is a woman with probability 65% from the level (62% at L1, 15% at L6) and 35% from the department; in the file 56.5% of L1 and 31.4% of L6 are women | Most of the 15.4% raw pay gap |
 | **Horizontal segregation** | Women concentrated in lower-paying functions (Customer Service, HR), men in Tech | Part of the gap that job level alone does not explain |
 | **Small residual pay effect** | A deliberate -2.1% within level and country | The like-for-like gap the regression recovers at ~1.6% |
 | **Exit hazard** | Monthly logistic hazard driven by compa-ratio, promotion stagnation, engagement, contract type, first-year tenure, department and case friction | The driver model's odds ratios |
