@@ -51,6 +51,10 @@ COMPANY = {
     "legal_name": "Velatura Group S.p.A.",
     "sector": "Customer operations and shared services, outsourced for European consumer brands",
     "head_office": "Milan",
+    "business_lines": [
+        "Customer service and back-office operations for consumer brands, from all four sites",
+        "Payroll services for Italian clients, run from Milan by Velatura Italia (controlli-cedolini checks them)",
+    ],
     "fiscal_year": "1 July to 30 June; FY2027 runs from 1 July 2026 to 30 June 2027",
     "snapshot": SNAPSHOT.isoformat(),
     "hr_system": "Orditura, the group's HR portal",
