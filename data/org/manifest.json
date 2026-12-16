@@ -1,0 +1,11 @@
+{
+  "employees_source_commit": "201495b",
+  "snapshot": "2026-06-30",
+  "files": {
+    "data/employees.csv": "372723241e92aa3d233c9298f8a0d2e713e72ff8f0c989e24a7bf743fc7da79c",
+    "data/org/company.json": "8f21c444a427943ae7028e4f3dfc4943bccea31e8d3be39cc88d349ffdae761a",
+    "data/org/teams.csv": "0052e929535c60cbc739b45acbfb994a83ec1937a65325c304e43e769534000a",
+    "data/org/assignments.csv": "8a4a9ac9ff86109e13bbe59d56685e3344569d75f83d94c52017809dc80d36f7",
+    "data/org/calendar.csv": "aaa9f33b8b13f6a3dcde29b047f85f9fef238be263ef74e1e64bac0fafcb6929"
+  }
+}

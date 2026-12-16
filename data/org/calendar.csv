@@ -1,0 +1,12 @@
+start,end,event,repository,source
+2025-07-01,,FY2026 starts; the twelve-month reporting window opens,hr-people-analytics,src/hrlib.py WINDOW_START
+2025-07-01,2026-06-30,The recruiting year read from the applicant tracking system,recruiting-funnel-analytics,"src/config.py FY_START, FY_END"
+2026-05-04,2026-05-22,"Voice 2026, the engagement survey, in the field",engagement-survey-analytics,"src/generate_survey.py START, END"
+2026-06-30,,"Headcount snapshot: 3,443 people active; every project's 'today'",hr-people-analytics,src/hrlib.py SNAPSHOT
+2026-07-01,2027-06-30,FY2027: the people-cost budget and the first year of the hiring plan,workforce-cost-model,src/config.py
+2026-08-01,2026-09-30,Italian payroll for August and September checked line by line,controlli-cedolini,data/cedolini.csv
+2026-09-16,,Pay transparency dry run: the Article 9 report rehearsed on the year to June,pay-transparency-readiness-kit,src/config.py ASSESSMENT_DATE
+2026-10-24,,"AI Act readiness review of the HR systems, the attrition model included",ai-act-hr-readiness-kit,src/config.py ASSESSMENT_DATE
+2027-01-01,,January pay review: merit matrix and the first step of closing unexplained gaps,workforce-cost-model,src/pay_review.py
+2027-01-01,2028-01-31,Pay ranges brought in over two January reviews,equal-value-pay-ranges,src/config.py REVIEWS
+2029-06-30,,End of the three-year workforce plan,strategic-workforce-plan,src/config.py YEARS

@@ -5,6 +5,10 @@ All notable changes to this project. Dates are when the change reached `main`.
 ## Unreleased
 
 ### Added
+- **Velatura, the organisation behind the data** (`src/build_org.py`, `data/org/`): name, legal entities, an org
+  chart of 207 teams with leads and heads, the HR year as a dated calendar, and a checksum manifest the other
+  repositories verify their copies against. Built around the frozen employee file with a separate seed (2026);
+  `tests/test_org.py`.
 - **Promotions** (`src/analysis_promotion.py`): who gets promoted, and how long until management reflects the
   workforce. Three yearly promotion rounds simulated on the current workforce with a separate seed (2024) and
   planted effects, saved as `data/promotion_panel.csv`; a discrete-time hazard logit on person-rounds, pooled and

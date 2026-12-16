@@ -30,6 +30,7 @@ import analysis_validation
 import build_brief
 import build_db
 import build_model_card
+import build_org
 import build_report_html
 import generate_data
 import tool_reference
@@ -165,6 +166,7 @@ reporting exercise involves.
 def main() -> None:
     print("1/4  generating synthetic data")
     generate_data.main()
+    build_org.main()
 
     print("\n2/4  building the SQLite warehouse")
     build_db.main()

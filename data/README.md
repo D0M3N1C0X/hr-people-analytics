@@ -100,6 +100,27 @@ Planted: promotion odds by level (15%, 13%, 11%, 8%, 5% at rating 3 and under tw
 point, 1.5 for two years in level, 0.6 for part-time, and **0.70 for women at L3** (the step into management);
 gender plays no part at any other level.
 
+## `org/` - the organisation the portfolio shares
+
+The employees above work for **Velatura**, a fictional group running customer operations and shared services for
+European consumer brands from Milan, Kraków, Munich and Barcelona. `employees.csv` is frozen (sha256
+`372723241e92…`, fixed at commit `201495b`): seven repositories read it byte for byte. The register below is built
+around it by [`../src/build_org.py`](../src/build_org.py) with its own seed `2026`, so nothing in the employee file
+or in any figure drawn from it changes.
+
+| File | What it holds |
+|---|---|
+| `org/company.json` | Name, the four legal entities, sites, fiscal year (July to June), collective agreement and pay transparency law per country |
+| `org/teams.csv` | 207 teams: unit (department in a country), team lead, unit head, size at the snapshot (14 to 19) |
+| `org/assignments.csv` | Every one of the 4,000 records: team and line manager. Leavers sit in a team whose lead was already there when they left |
+| `org/calendar.csv` | The HR year, dated, with the repository and the file each date comes from |
+| `org/manifest.json` | sha256 of every shared file. A repository that copies one can prove its copy is the same |
+
+How the chart is drawn: a unit's head is its most senior person at the snapshot (level, then tenure); the most senior
+unit head in a country heads that country, and the Italian country head is the group's chief executive. Team leads
+are the unit's L4 and L5 people, most tenured first, one per 14 others; everyone else is dealt to the teams after a
+seeded shuffle. 24 heads plus 3,419 team members are the 3,443 people active at the snapshot.
+
 ## What is deliberately planted in the data
 
 A generator that produced pure noise would make the analyses meaningless, and one that produced
@@ -108,7 +129,7 @@ openly so the analyses can be judged on whether they find and size them correctl
 
 | Mechanism | How it is built | Where it shows up |
 |---|---|---|
-| **Vertical segregation** | Share of women falls from 62% at L1 to 15% at L6 | Most of the 15.4% raw pay gap |
+| **Vertical segregation** | A hire is a woman with probability 65% from the level (62% at L1, 15% at L6) and 35% from the department; in the file 56.5% of L1 and 31.4% of L6 are women | Most of the 15.4% raw pay gap |
 | **Horizontal segregation** | Women concentrated in lower-paying functions (Customer Service, HR), men in Tech | Part of the gap that job level alone does not explain |
 | **Small residual pay effect** | A deliberate -2.1% within level and country | The like-for-like gap the regression recovers at ~1.6% |
 | **Exit hazard** | Monthly logistic hazard driven by compa-ratio, promotion stagnation, engagement, contract type, first-year tenure, department and case friction | The driver model's odds ratios |
