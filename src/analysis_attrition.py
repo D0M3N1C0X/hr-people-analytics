@@ -19,6 +19,7 @@ import math
 from collections import Counter
 
 import viz
+from generate_data import exit_logit
 from hrlib import (
     FEATURE_END,
     FIGURES,
@@ -35,7 +36,6 @@ from hrlib import (
     tenure_hazard,
     turnover_rate,
 )
-from generate_data import exit_logit
 from statsx import logistic_regression, mean, quantile
 
 
