@@ -30,9 +30,11 @@ the pay-correction scenarios in section 1 of the report show where that matters 
 and says so.
 
 **The department term is the department the descriptive analysis pointed at**, chosen before the model is fitted.
-That makes the "composition, not culture" finding a test rather than a story told afterwards: if Customer Service
-kept a significant term with pay, contract and tenure held constant, the report would say the opposite, and the
-code has that sentence ready.
+That makes the composition question a test rather than a story told afterwards: if Customer Service kept a
+significant term with pay, contract and tenure held constant, the report would say so, and the code has that sentence
+ready. A term that loses significance is not a term that is zero, so the report sets each odds ratio beside the
+generator's own direct effect: here the department keeps one (1.57) that the model, at 1.32 with p = 0.052, cannot
+confirm, and a reopened HR case predicts resignations without having any effect at all.
 
 **Odds ratios are not risk ratios.** With a 28% base rate, an odds ratio of 3.53 is not "3.5 times as likely". The
 intervention and the scenarios therefore use the model's own predicted probabilities with the pay term switched on

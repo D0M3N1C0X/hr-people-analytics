@@ -41,7 +41,7 @@ from the code in this repository
 | Operations | 24% | 11.2% | -2.4 pp |
 | HR | 8% | 10.4% | -3.2 pp |
 
-**When people leave.** On person-months at risk, the first year runs at **27.9%** annualised against **10.8%** for staff past two years - a **2.6x** difference. Early attrition is an onboarding, manager-quality and expectation-setting problem; it is rarely solved with money.
+**When people leave.** On person-months at risk, the first year runs at **27.9%** annualised against **10.8%** for staff past two years - a **2.6x** difference. Early attrition is a question of onboarding, manager quality and expectations before it is one of pay: in this data the first year raises the odds of leaving whatever the pay position.
 
 ![Voluntary exit rate by tenure](figures/02_turnover_by_tenure.svg)
 
@@ -53,22 +53,24 @@ Logistic regression on the **3,243 employees at risk on 1 Oct 2025**, predicting
 
 ![Odds ratios](figures/03_turnover_drivers.svg)
 
-| Factor | Odds ratio | p-value | % of population |
-| :--- | ---: | ---: | ---: |
-| Paid below band (compa-ratio < 0.92) | 3.53x | <0.001 | 19% |
-| Fixed-term contract | 2.15x | <0.001 | 18% |
-| No promotion in 24+ months | 1.96x | <0.001 | 28% |
-| First year of tenure | 1.90x | <0.001 | 23% |
-| Engagement in bottom quartile | 1.77x | <0.001 | 26% |
-| Reopened HR case in Q1 | 1.44x | 0.011 | 26% |
-| Works in Customer Service | 1.32x | 0.052 | 29% |
-| Fully onsite | 1.23x | 0.139 | 31% |
+| Factor | Odds ratio | p-value | % of population | In the generator |
+| :--- | ---: | ---: | ---: | :--- |
+| Paid below band (compa-ratio < 0.92) | 3.53x | <0.001 | 19% | 2.34x, step at 0.92 |
+| Fixed-term contract | 2.15x | <0.001 | 18% | 1.65x |
+| No promotion in 24+ months | 1.96x | <0.001 | 28% | 2.01x, L1-L3 only |
+| First year of tenure | 1.90x | <0.001 | 23% | 2.46x |
+| Engagement in bottom quartile | 1.77x | <0.001 | 26% | 3.00x at 45 or less |
+| Reopened HR case in Q1 | 1.44x | 0.011 | 26% | none: a shared cause |
+| Works in Customer Service | 1.32x | 0.052 | 29% | 1.57x |
+| Fully onsite | 1.23x | 0.139 | 31% | 1.28x |
 
-Pseudo-R2 (McFadden) = 0.122. The model ranks risk; it does not prove causation, and every factor here is something HR can act on.
+*In the generator: the direct effect each factor has on the monthly odds of resigning in the code that made the data (`exit_logit` in `src/generate_data.py`). The model's odds run over nine months and also carry what a factor does through engagement, so the two are not meant to be equal; the column shows which factors act directly, and which do not act at all.*
 
-Note what the model does to Customer Service. On its own it is the worst performer in the company; inside the regression the department term falls to **1.32x** (p = 0.05), which is not distinguishable from the rest of the business. Customer Service does not have a culture problem - it has a composition problem: it holds a disproportionate share of below-band salaries, fixed-term contracts and first-year staff. Fix those three and the department gap closes on its own.
+Pseudo-R2 (McFadden) = 0.122. The model ranks risk; it does not prove causation. Most factors here are something HR can act on; the first year is a period to manage, not a factor to change.
 
-**Cross-dataset finding.** Employees who had an HR case **reopened** in the feature window went on to resign at **10.8%** over the next nine months, against **7.7%** for everyone else; the effect survives the regression at **1.44x** (p = 0.011). A reopened case is rarely about the case: it signals an unresolved problem with pay, contract or manager. HR service quality is a retention variable, not only an efficiency one.
+Note what the model does to Customer Service. On its own it is the worst performer in the company; inside the regression the department term falls to **1.32x** (p = 0.052). Composition explains part of the gap: Customer Service holds a disproportionate share of below-band salaries, fixed-term contracts and first-year staff. Not all of it. The generator gives the department a direct effect of **1.57x** on the monthly odds of resigning, and lowers its engagement, which the model holds constant. A term that misses p < 0.05 is not a term that is zero: on real data nobody sees the truth, so Customer Service's workload, scheduling and management stay on the list to look at.
+
+**Cross-dataset finding.** Employees who had an HR case **reopened** in the feature window went on to resign at **10.8%** over the next nine months, against **7.7%** for everyone else; the effect survives the regression at **1.44x** (p = 0.011). **It is a warning sign, not a lever.** In the generator a reopened case changes nobody's odds of leaving: the same latent trait, HR problems that keep coming back, raises both reopened cases and resignations. Cutting reopens would improve service and satisfaction (section 3), not retention. Real data cannot tell the two apart; only a change to the service, introduced in some teams before others, could.
 
 ![Exit reasons](figures/04_exit_reasons.svg)
 
@@ -244,7 +246,7 @@ The headline number is **15.4%**, but a headline gap does not say whether women 
 
 *The regression works on log salary, so it estimates the ratio of geometric means: 13.9% where the arithmetic mean gap is 15.4%. Same story, slightly different lens - the Article 9 figures reported above are the arithmetic ones.*
 
-Job level alone absorbs most of it. Fully adjusted - same level, same department, same country, comparable tenure and contract - the residual gap is **1.6%** (p < 0.001). In other words **88% of the headline gap is structural**: it is where women sit in the hierarchy, not what they are paid for the same job.
+Job level alone absorbs most of it. Fully adjusted - same level, same department, same country, comparable tenure and contract - the residual gap is **1.6%** (p < 0.001), where the generator plants 2.1% of the band midpoint. In other words **88% of the headline gap is explained by where women sit in the hierarchy**, not by what they are paid for the same job. Explained is not justified: the promotion analysis below finds women held back at the step into management, so part of that gap is unequal treatment too, at the promotion rather than in the payslip.
 
 The quartile split says the same thing in plain language: women are **60%** of the lowest pay quartile and **38%** of the highest.
 

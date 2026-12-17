@@ -19,6 +19,7 @@ import math
 from collections import Counter
 
 import viz
+from generate_data import exit_logit
 from hrlib import (
     FEATURE_END,
     FIGURES,
@@ -54,6 +55,32 @@ def build_drivers(worst_dept: str) -> dict:
         "Fully onsite": lambda e: e["work_model"] == "Onsite",
         f"Works in {worst_dept}": lambda e: e["department"] == worst_dept,
         "Reopened HR case in Q1": lambda e: e["reopened_q1"] >= 1,
+    }
+
+
+def generator_truth(worst_dept: str) -> dict:
+    """What the generator that made the data does with each factor: the direct effect on the monthly odds of
+    resigning, read from its own hazard (exit_logit) for one employee with and without the factor.
+
+    It is not the number the model should return: the model's odds are over nine months, and they also carry
+    what a factor does through engagement, which the generator lowers for people below band, stuck without a
+    promotion or in Customer Service. It says which factors have a direct effect at all, and how large."""
+    base = {"compa_ratio": 1.0, "job_level": "L2", "engagement_score": 70, "contract_type": "Permanent",
+            "department": "Finance" if worst_dept != "Finance" else "HR", "work_model": "Hybrid",
+            "country": "IT", "_hr_friction": 0.5, "performance_rating": 3}
+
+    def ratio(change: dict, tenure: int = 36, msp: int = 6) -> float:
+        return math.exp(exit_logit({**base, **change}, tenure, msp) - exit_logit(base, 36, 6))
+
+    return {
+        "Paid below band (compa-ratio < 0.92)": f"{ratio({'compa_ratio': 0.90}):.2f}x, step at 0.92",
+        "No promotion in 24+ months": f"{ratio({}, msp=30):.2f}x, L1-L3 only",
+        "Engagement in bottom quartile": f"{ratio({'engagement_score': 40}):.2f}x at 45 or less",
+        "Fixed-term contract": f"{ratio({'contract_type': 'Fixed-term'}):.2f}x",
+        "First year of tenure": f"{ratio({}, tenure=6):.2f}x",
+        "Fully onsite": f"{ratio({'work_model': 'Onsite'}):.2f}x",
+        f"Works in {worst_dept}": f"{ratio({'department': worst_dept}):.2f}x",
+        "Reopened HR case in Q1": "none: a shared cause",
     }
 
 
@@ -187,17 +214,22 @@ def run() -> str:
     dept_term = f"Works in {worst_dept}"
     or_dept = math.exp(model.get(dept_term))
     p_dept = model.p(dept_term)
+    truth = generator_truth(worst_dept)
+    dept_truth = truth[dept_term].split("x")[0]
     composition_note = (
         f"Note what the model does to {worst_dept}. On its own it is the worst performer in "
         f"the company; inside the regression the department term falls to **{or_dept:.2f}x** "
-        f"(p = {p_dept:.2f}), which is not distinguishable from the rest of the business. "
-        f"{worst_dept} does not have a culture problem - it has a composition problem: it holds "
-        "a disproportionate share of below-band salaries, fixed-term contracts and first-year "
-        "staff. Fix those three and the department gap closes on its own."
+        f"(p = {p_dept:.3f}). Composition explains part of the gap: {worst_dept} holds a "
+        "disproportionate share of below-band salaries, fixed-term contracts and first-year staff. "
+        f"Not all of it. The generator gives the department a direct effect of **{dept_truth}x** on "
+        "the monthly odds of resigning, and lowers its engagement, which the model holds constant. "
+        "A term that misses p < 0.05 is not a term that is zero: on real data nobody sees the truth, "
+        f"so {worst_dept}'s workload, scheduling and management stay on the list to look at."
         if p_dept >= 0.05 else
         f"{worst_dept} keeps a significant effect of **{or_dept:.2f}x** (p = {p_dept:.3f}) even "
         "after controlling for pay position, contract type and tenure, so something specific to "
-        "that function - workload, scheduling or management - is driving exits beyond composition.")
+        "that function - workload, scheduling or management - is driving exits beyond composition "
+        f"(the generator's direct effect: **{dept_truth}x**).")
 
     or_case = math.exp(model.get("Reopened HR case in Q1"))
     p_case = model.p("Reopened HR case in Q1")
@@ -234,8 +266,9 @@ def run() -> str:
         "",
         f"**When people leave.** On person-months at risk, the first year runs at "
         f"**{first_year:.1f}%** annualised against **{settled:.1f}%** for staff past two years - "
-        f"a **{first_year / settled:.1f}x** difference. Early attrition is an onboarding, "
-        "manager-quality and expectation-setting problem; it is rarely solved with money.",
+        f"a **{first_year / settled:.1f}x** difference. Early attrition is a question of onboarding, "
+        "manager quality and expectations before it is one of pay: in this data the first year raises "
+        "the odds of leaving whatever the pay position.",
         "",
         "![Voluntary exit rate by tenure](figures/02_turnover_by_tenure.svg)",
         "",
@@ -255,22 +288,30 @@ def run() -> str:
         "",
         "![Odds ratios](figures/03_turnover_drivers.svg)",
         "",
-        md_table(["Factor", "Odds ratio", "p-value", "% of population"],
+        md_table(["Factor", "Odds ratio", "p-value", "% of population", "In the generator"],
                  [[name, f"{od:.2f}x", f"{p:.3f}" if p >= 0.001 else "<0.001",
-                   f"{sum(1 for e in frame if drivers[name](e)) / len(frame):.0%}"]
-                  for name, od, p in terms], align="lrrr"),
+                   f"{sum(1 for e in frame if drivers[name](e)) / len(frame):.0%}", truth[name]]
+                  for name, od, p in terms], align="lrrrl"),
+        "",
+        "*In the generator: the direct effect each factor has on the monthly odds of resigning in the "
+        "code that made the data (`exit_logit` in `src/generate_data.py`). The model's odds run over nine "
+        "months and also carry what a factor does through engagement, so the two are not meant to be "
+        "equal; the column shows which factors act directly, and which do not act at all.*",
         "",
         f"Pseudo-R2 (McFadden) = {model.r2:.3f}. The model ranks risk; it does not prove "
-        "causation, and every factor here is something HR can act on.",
+        "causation. Most factors here are something HR can act on; the first year is a period to "
+        "manage, not a factor to change.",
         "",
         composition_note,
         "",
         f"**Cross-dataset finding.** Employees who had an HR case **reopened** in the feature "
         f"window went on to resign at **{friction_rate:.1f}%** over the next nine months, "
         f"against **{clean_rate:.1f}%** for everyone else; {case_verdict}. "
-        "A reopened case is rarely about the case: it signals an unresolved problem with pay, "
-        "contract or manager. HR service quality is a retention variable, not only an "
-        "efficiency one.",
+        "**It is a warning sign, not a lever.** In the generator a reopened case changes nobody's "
+        "odds of leaving: the same latent trait, HR problems that keep coming back, raises both "
+        "reopened cases and resignations. Cutting reopens would improve service and satisfaction "
+        "(section 3), not retention. Real data cannot tell the two apart; only a change to the "
+        "service, introduced in some teams before others, could.",
         "",
         "![Exit reasons](figures/04_exit_reasons.svg)",
         "",

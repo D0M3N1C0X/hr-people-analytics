@@ -41,12 +41,12 @@ equal-value pay ranges and the workforce cost model in this portfolio.
 
 | | |
 |---|---|
-| **Voluntary turnover is 13.6%**, but it is not spread evenly — Customer Service runs at 16.8% and produces 36% of all exits on 30% of the workforce. | Employees paid **below 0.92 compa-ratio have 3.53x the odds of resigning**, holding contract type, tenure, engagement and department constant: in the model, about **28% a year against 10%** without the gap. |
-| **The gender pay gap is 15.4% unadjusted and 1.6% like-for-like.** On the log-pay model, whose raw gap is 13.9%, 88% of it is structural, not a pay-for-the-same-job problem. | **10 of 27 worker categories** cross the modelled 5% pay-gap screen. The dataset does not model employer justification or remedy within six months, so it cannot establish that a joint pay assessment is required. |
-| **SLA attainment is 76.4% against a 90% target**, and it collapses to 53% in January — the correlation between monthly volume and attainment is **r = −0.91**. | Cases that miss SLA **and** get reopened average **2.27 CSAT** against **4.69** for a clean resolution — and those reopened cases predict resignations nine months later. |
+| **Voluntary turnover is 13.6%**, but it is not spread evenly — Customer Service runs at 16.8% and produces 36% of all exits on 30% of the workforce. | Employees paid **below 0.92 compa-ratio have 3.53x the odds of resigning**, holding contract type, tenure, engagement and department constant: in the model, about **28% a year against 10%** without the gap. The generator plants the step at 0.92 (2.34 times the monthly odds directly, more through lower engagement), so the threshold is known here; on real data it has to be found. |
+| **The gender pay gap is 15.4% unadjusted and 1.6% like-for-like** (planted: 2.1%). On the log-pay model, whose raw gap is 13.9%, 88% of it is explained by job level, and explained is not justified: the same organisation holds women back at the step into management. | **10 of 27 worker categories** cross the modelled 5% pay-gap screen. The dataset does not model employer justification or remedy within six months, so it cannot establish that a joint pay assessment is required. |
+| **SLA attainment is 76.4% against a 90% target**, and it collapses to 53% in January — the correlation between monthly volume and attainment is **r = −0.91**. | Cases that miss SLA **and** get reopened average **2.27 CSAT** against **4.69** for a clean resolution — and those reopened cases predict resignations nine months later: a warning sign, not a lever, since in the generator they share a cause with resigning and change nobody's odds. |
 | **Tested on quarters it never saw, the attrition model keeps an AUC of 0.75** (0.72-0.79), and its top 10% of scores catches **38%** of the next quarter's resignations. | Counting the same eight warning signs gets **0.72**; the generator's own truth, latent traits included, gets **0.80**. The model closes **84%** of the gap between chance and that ceiling. |
 | **The fairness audit finds the model's real flaw:** it over-reads Germany, **3.6%** predicted against **2.2%** resigning, **2.9** standard errors out, because country is not an input. | Of flagged people, **88%** stay. The [model card](docs/model_card.md) answers, as the provider, the 14 questions the [AI Act register](https://github.com/D0M3N1C0X/ai-act-hr-readiness-kit) asks of this high-risk system. |
-| **Overall, women are promoted at 1.06 times the rate of men, and it hides a broken rung.** On simulated promotion rounds with the answer planted (0.70 at the step into management, 1 elsewhere), the model puts women at 0.80 at L3 and 1.04 elsewhere. | **Three rounds are often too few:** over 200 redraws the method centres on 0.70 but proves the gap in only 83% of them. Projected forward, women reach 48% of management in 17 years as things are, 11 if the promotion step is fixed. |
+| **Overall, women are promoted at 1.06 times the rate of men, and it hides a broken rung.** On simulated promotion rounds with the answer planted (0.70 at the step into management, 1 elsewhere), the model puts women at 0.80 at L3 and 1.04 elsewhere. | **Three rounds are often too few:** over 200 redraws the method centres on 0.70 but detects the gap at the 5% level in only 83% of them. Projected forward, women reach 48% of management in 17 years as things are, 11 if the promotion step is fixed. |
 | **A retention programme that worked can look like it barely did.** On a simulated panel with a planted 25% cut, comparing enrolled teams with the others afterwards gives **−7%**, and **+11%** on average over 200 organisations: managers enrolled the teams losing most. | **The difference in differences recovers −25%** (90% interval −41% to −6%); a placebo dated before the programme finds nothing, and the [event study](reports/findings.md#4-did-the-retention-programme-work) shows when the same method would be fooled. |
 | **On real pay the same split runs the other way.** Rebuilt from Eurostat's 2022 earnings survey, Italy's raw gap is **3.9%**, but pay inside the same occupation group differs by **12.6** points: women work in better-paid occupations. Only Germany looks like this organisation. | **A small headline gap is not a clean bill of health.** Women are **36%** of this organisation's management against 29% of managers in Italy and 30% in Germany, where the share has barely moved since 2011 ([section 5](reports/findings.md#5-against-the-real-labour-market)). |
 
@@ -122,7 +122,7 @@ python3 src/run_all.py
 ```
 
 That regenerates the data, rebuilds the SQLite warehouse, runs the four analyses and the
-out-of-time test, the fairness audit and the survival analysis, writes 19 charts and assembles [`reports/findings.md`](reports/findings.md) plus a self-contained
+out-of-time test, the fairness audit and the survival analysis, writes 20 charts and assembles [`reports/findings.md`](reports/findings.md) plus a self-contained
 [`reports/findings.html`](reports/findings.html) with every chart inlined. It takes a few
 seconds and needs **no packages installed** — Python 3.10 or newer and nothing else.
 
@@ -193,9 +193,12 @@ The risk curve is not a straight line down: 27.9% annualised in the first year, 
 between one and two years, then rising again as promotion stagnation sets in. Two different
 problems, two different fixes.
 
-The model also does something useful to the department story — once pay position, contract type
-and tenure are controlled for, the Customer Service effect stops being significant. That
-department does not have a culture problem; it has a composition problem.
+The model also tempers the department story: once pay position, contract type and tenure are
+controlled for, the Customer Service term falls to 1.32 and stops being significant. Composition
+explains part of the gap, not all of it: the generator gives the department a direct effect of 1.57,
+which one year at this size cannot separate from noise. The report puts the generator's own effect
+beside every odds ratio, so the reader can see which factors the model reads right, and that a
+reopened HR case predicts resignations without causing any.
 
 **Does it predict, or only explain?** A model read on the people it was fitted to always looks
 good. So the same eight terms are fitted once on the quarter from 1 October 2025 and scored on the
@@ -258,7 +261,7 @@ that actually moves the headline number.
 three simulated promotion rounds with a broken rung planted: women at L3 promoted into management at 0.70 times the
 odds of comparable men. The overall rate hides it (women 1.06 times men, because more of them sit at the levels where
 promotion is common); a discrete-time logit with its own term for the step finds 0.80, and 200 redraws show the
-method is unbiased but that three rounds prove the gap only 83% of the time. A Markov projection of the real
+method is unbiased but that three rounds detect the gap only 83% of the time. A Markov projection of the real
 workforce then answers the board's question: as things are, women reach 48% of management in 17 years; fixing the
 step, in 11.
 

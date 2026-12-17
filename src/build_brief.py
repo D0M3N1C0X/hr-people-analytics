@@ -132,12 +132,13 @@ a {{ color: var(--accent); text-decoration: none; }}
   <div class="kpi"><b>{100 * f["sla"]:.1f}%</b><span>HR cases on time, target 90%</span></div>
 </div>
 
-<h2><span class="no">1</span>Retention: fix the composition, not the culture</h2>
-<p>{html.escape(f["worst"])} loses the most people ({f["worst_rate"]:.1f}%), but with pay position, contract type and
-tenure held constant it is no different from the rest: it holds more of the people likely to leave anywhere. The
-strongest warning sign is pay below 0.92 of band. {f["regretted_share"]:.0%} of resignations were people rated 4 or 5.</p>
-<p class="do"><b>Decide:</b> act on the three signs - pay below band, fixed-term contracts, the first year - rather than
-on a department programme. The first year is onboarding and managers; money rarely fixes it.</p>
+<h2><span class="no">1</span>Retention: composition first, then the department</h2>
+<p>{html.escape(f["worst"])} loses the most people ({f["worst_rate"]:.1f}%). With pay position, contract type and
+tenure held constant most of its gap goes: it holds more of the people likely to leave anywhere. Not all of it, and
+the data built in a direct effect the model cannot confirm at this size. The strongest warning sign is pay below 0.92
+of band. {f["regretted_share"]:.0%} of resignations were people rated 4 or 5.</p>
+<p class="do"><b>Decide:</b> act on the three signs - pay below band, fixed-term contracts, the first year - and keep
+{html.escape(f["worst"])}'s workload and management under review. The first year is onboarding and managers, whatever the pay.</p>
 
 <h2><span class="no">2</span>Pay below band: fund it as a pilot, not a policy</h2>
 <table>
