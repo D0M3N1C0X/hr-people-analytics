@@ -121,6 +121,19 @@ unit head in a country heads that country, and the Italian country head is the g
 are the unit's L4 and L5 people, most tenured first, one per 14 others; everyone else is dealt to the teams after a
 seeded shuffle. 24 heads plus 3,419 team members are the 3,443 people active at the snapshot.
 
+## `public/eurostat/` - real, published statistics
+
+Read only by `src/analysis_public.py` (report section 5), written by `src/fetch_eurostat.py` on 16 December 2026,
+each pinned by SHA-256 in `PUBLIC_SHA256`; the build never calls the API. Italy, Poland, Germany, Spain and the EU.
+
+| File | What it is |
+|---|---|
+| `earn_ses22_14.json` | Structure of Earnings Survey 2022: mean gross hourly earnings by sex and occupation (ISCO-08), enterprises with 10+ employees |
+| `earn_ses22_53.json` | The same survey: employees by sex, occupation and enterprise size |
+| `earn_gr_gpgr2.json` | The official unadjusted gender pay gap, business economy without public administration |
+| `lfsa_egais.json` | Labour Force Survey: people employed as managers (ISCO-08 group 1) by sex, 2011 onwards |
+| `SOURCES.tsv` | Each snapshot's address and retrieval date |
+
 ## What is deliberately planted in the data
 
 A generator that produced pure noise would make the analyses meaningless, and one that produced

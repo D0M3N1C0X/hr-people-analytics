@@ -5,6 +5,12 @@ All notable changes to this project. Dates are when the change reached `main`.
 ## Unreleased
 
 ### Added
+- **Against the real labour market** (`src/analysis_public.py`, report section 5, snapshots in
+  `data/public/eurostat`, refreshed by `src/fetch_eurostat.py`): the pay-gap split of section 2 run on Eurostat's
+  Structure of Earnings Survey 2022 for the four countries, as a decomposition on cells checked against the official
+  gap (within a point). In Italy, Poland and Spain composition is negative: Italy's raw 3.9% hides 12.6 points within
+  occupation groups; only Germany looks like this organisation. Women among managers 2011-2025 against the
+  organisation's 36%. Methodology section 11; three engines and real data become 12 and 13; a line in "In one minute".
 - **Velatura, the organisation behind the data** (`src/build_org.py`, `data/org/`): name, legal entities, an org
   chart of 207 teams with leads and heads, the HR year as a dated calendar, and a checksum manifest the other
   repositories verify their copies against. Built around the frozen employee file with a separate seed (2026);

@@ -1,0 +1,5 @@
+file	url	retrieved
+earn_ses22_14	https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/earn_ses22_14?format=JSON&lang=EN&geo=IT&geo=PL&geo=DE&geo=ES&geo=EU27_2020&age=TOTAL&sizeclas=GE10&indic_se=ERN&unit=EUR	2026-12-16
+earn_ses22_53	https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/earn_ses22_53?format=JSON&lang=EN&geo=IT&geo=PL&geo=DE&geo=ES&geo=EU27_2020	2026-12-16
+earn_gr_gpgr2	https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/earn_gr_gpgr2?format=JSON&lang=EN&geo=IT&geo=PL&geo=DE&geo=ES&geo=EU27_2020&nace_r2=B-S_X_O	2026-12-16
+lfsa_egais	https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egais?format=JSON&lang=EN&geo=IT&geo=PL&geo=DE&geo=ES&geo=EU27_2020&isco08=OC1&age=Y15-74&wstatus=EMP&sinceTimePeriod=2011	2026-12-16

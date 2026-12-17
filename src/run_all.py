@@ -23,6 +23,7 @@ import analysis_fairness
 import analysis_pay_gap
 import analysis_programme
 import analysis_promotion
+import analysis_public
 import analysis_scenarios
 import analysis_service_desk
 import analysis_survival
@@ -61,6 +62,7 @@ def summary() -> str:
     pooled = analysis_validation.evaluate()["pooled"]["model"]
     active = [e for e in employees if e["active"]]
     adjusted = analysis_pay_gap.nested_models(active)[-1][1]
+    eco = {c: analysis_public.economy(c) for c in ("IT",)}
     cases = load_cases()
     sla = sum(c["sla_met"] for c in cases) / len(cases)
     lines = [
@@ -79,6 +81,10 @@ def summary() -> str:
         f"- **Did the retention programme work?** On a panel with the answer planted ({_prog_true()}), only the "
         f"difference in differences finds it: **{_prog_did()}**. Comparing enrolled teams with the others after "
         "the programme points the wrong way, because managers enrolled the teams losing most people.",
+        f"- **Does it hold on real data?** On Eurostat's pay survey the same split of the gap runs the other way: "
+        f"in Italy the raw gap is **{eco['IT']['raw']:.1f}%** but pay inside the same occupation differs by "
+        f"**{eco['IT']['within']:.1f}** points, because women work in better-paid occupations. A small headline gap "
+        "is not a clean bill of health.",
         "",
         f"[Try it on your own file]({SITE}/tool/) · [Model card]({REPO}/blob/main/docs/model_card.md) · "
         f"[The workbook]({REPO}/blob/main/deliverables/people_analytics.xlsx) · [The code]({REPO})",
@@ -97,7 +103,7 @@ Germany and Spain
 from the code in this repository
 
 > The data is synthetic and generated with a fixed seed (`src/generate_data.py`). No real
-> employee data is used anywhere in this project. The analytical methods, the metric
+> employee data is used anywhere in this project; section 5 sets it against Eurostat's published statistics. The analytical methods, the metric
 > definitions and the recommendations are the parts meant to be judged.
 
 ---
@@ -156,6 +162,11 @@ and 1,600 productive hours per FTE per year. Deflection assumes a quarter of the
 the two largest categories can be self-served. Each of these is a lever: change it in
 `src/hrlib.py` or `src/analysis_service_desk.py` and every dependent number updates.
 
+**Against the real labour market** (section 5) reads only Eurostat snapshots pinned by checksum in
+`data/public/eurostat`. The decomposition on cells is Kitagawa's: composition priced at men's pay, the rest within
+cells; on public data the cells are nine occupation groups, far coarser than a job level, so "within" still mixes
+jobs of different value. Trends in women managers are straight lines over 2011-2025 and ignore the 2021 survey break.
+
 **Limits.** Single organisation, twelve months, synthetic data. Pay-gap categories below
 roughly 50 employees have wide confidence intervals and are marked accordingly. Nothing here
 is legal advice on Directive (EU) 2023/970; the thresholds are modelled to show what the
@@ -181,7 +192,8 @@ def main() -> None:
                          ("pay equity", analysis_pay_gap),
                          ("promotions", analysis_promotion),
                          ("service desk", analysis_service_desk),
-                         ("retention programme", analysis_programme)):
+                         ("retention programme", analysis_programme),
+                         ("against the real labour market", analysis_public)):
         sections.append(module.run())
         print(f"     - {name}")
 

@@ -140,13 +140,25 @@ a market that moves everyone, and managers who enrol the teams losing most. Four
 bootstrap intervals. The point is not the programme; it is which evaluation design an HR team can trust, and which
 check (the placebo, the event study) tells them when not to.
 
-## 11. Three engines
+## 11. Against the real labour market ([src/analysis_public.py](../src/analysis_public.py))
+
+| Choice | Why | Alternative rejected |
+|---|---|---|
+| A decomposition on cells (Kitagawa), composition priced at men's pay | Published statistics are cell means and counts; the regression of section 6 needs microdata. The same decomposition run on the organisation's job levels makes the two sides comparable | Comparing the organisation's regression with the economy's raw gap: two different questions |
+| Occupation groups (ISCO-08, nine major groups) as the economy's cells | The finest split Eurostat publishes for pay and headcount of all four countries | Occupation by age: too many cells suppressed for confidentiality |
+| Enterprises with 10 or more employees | Italy's survey covers only those; the four countries are then read on the same footing, and the organisation is one of them | All sizes: Italy missing |
+| Check the rebuilt raw gap against the official one | If the cells carry the whole gap, the two agree; they do within a point | Trusting the cells unchecked |
+| Straight-line trend of women among managers, 2011-2025 | Long enough to average out the survey's noise; simple to read | A projection model: the national data have no flows by level to feed one |
+
+None of it changes a number in sections 1-4.
+
+## 12. Three engines
 
 Python is the reference. The Excel workbook recomputes the headline figures with live formulas and is reconciled with
 Python in CI after LibreOffice recalculates it; the browser tool's engine is recomputed in Node and compared with
 Python. A number that differs between the tool an HR team uses and the report it reads is a number nobody trusts.
 
-## 12. What changes on real data
+## 13. What changes on real data
 
 | Here | On a real HRIS |
 |---|---|

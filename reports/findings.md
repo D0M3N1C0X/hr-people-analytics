@@ -7,7 +7,7 @@ Germany and Spain
 from the code in this repository
 
 > The data is synthetic and generated with a fixed seed (`src/generate_data.py`). No real
-> employee data is used anywhere in this project. The analytical methods, the metric
+> employee data is used anywhere in this project; section 5 sets it against Eurostat's published statistics. The analytical methods, the metric
 > definitions and the recommendations are the parts meant to be judged.
 
 ---
@@ -19,6 +19,7 @@ from the code in this repository
 - **Is pay fair?** The mean gender pay gap is **15.4%**, **1.6%** like for like: most of it is who holds the senior jobs.
 - **Does HR service work?** **76.4%** of cases meet their SLA against a 90% target, and it breaks at the January peak.
 - **Did the retention programme work?** On a panel with the answer planted (25% fewer resignations), only the difference in differences finds it: **−25% (90% interval −41% to −6%)**. Comparing enrolled teams with the others after the programme points the wrong way, because managers enrolled the teams losing most people.
+- **Does it hold on real data?** On Eurostat's pay survey the same split of the gap runs the other way: in Italy the raw gap is **3.9%** but pay inside the same occupation differs by **12.6** points, because women work in better-paid occupations. A small headline gap is not a clean bill of health.
 
 [Try it on your own file](https://d0m3n1c0x.github.io/hr-people-analytics/tool/) · [Model card](https://github.com/D0M3N1C0X/hr-people-analytics/blob/main/docs/model_card.md) · [The workbook](https://github.com/D0M3N1C0X/hr-people-analytics/blob/main/deliverables/people_analytics.xlsx) · [The code](https://github.com/D0M3N1C0X/hr-people-analytics)
 
@@ -396,6 +397,47 @@ In July 2025 managers could enrol their teams in a coaching programme meant to c
 
 *Before relying on the answer, ask how the teams were chosen. A programme offered to some teams and not others is an experiment only if the comparison is planned: the cleanest is to stagger the start by a random draw, so every team eventually gets it and the waiting ones are the comparison.*
 
+
+## 5. Against the real labour market
+
+The organisation is synthetic; the four economies it employs people in are not. Eurostat publishes pay by sex and occupation and the number of women managers, so the two questions of section 2 (where the gap comes from, and how fast management changes) can be put to real data. Snapshots in `data/public/eurostat`, pinned by checksum.
+
+### On real pay the gap is the other way round
+
+The same split as section 2, done on cells: the raw gap is the part that comes from women and men being in differently paid jobs (composition) plus the part that comes from different pay inside the same job (within). For the organisation the cells are its six job levels; for each economy, the nine occupation groups of the Structure of Earnings Survey 2022 (hourly pay, enterprises with 10 or more employees). Rebuilt from those cells, the raw gap lands within 1.0 points of Eurostat's official figure in every case, so the cells carry the whole gap.
+
+|  | Raw gap | From composition | From pay within the cell | Official raw gap |
+| :--- | ---: | ---: | ---: | ---: |
+| Organisation, Italy | 17.5% | +14.3 | +3.2 | - |
+| Organisation, Poland | 13.6% | +10.0 | +3.6 | - |
+| Organisation, Germany | 12.6% | +10.2 | +2.4 | - |
+| Organisation, Spain | 17.7% | +14.8 | +3.0 | - |
+| Economy, Italy | 3.9% | -8.8 | +12.6 | 3.8% |
+| Economy, Poland | 7.8% | -8.4 | +16.2 | 7.8% |
+| Economy, Germany | 17.8% | +2.3 | +15.5 | 17.7% |
+| Economy, Spain | 9.4% | -2.2 | +11.6 | 9.2% |
+| Economy, EU | 13.2% | -2.7 | +15.9 | 12.2% |
+
+*Points of men's mean pay; the two parts add up to the raw gap. Organisation: base salary of active employees at 30 June 2026, cells = job level. Economy: mean gross hourly earnings, cells = ISCO-08 major group (armed forces left out), weighted by employees.*
+
+In the organisation almost all of the gap is composition: women are fewer in the senior levels, which is where section 2 finds 88% of it. **In Italy, Poland and Spain the composition part is negative**: women work, on average, in occupations that pay more than men's, and the whole gap, and more, is pay inside the same occupation group: 12.6 points in Italy against a raw 3.9, 16.2 points in Poland against a raw 7.8, 11.6 points in Spain against a raw 9.4. The headline understates the like-for-like gap there. Germany is the exception, with +2.3 points of composition and +15.5 within.
+
+Two lessons for an employer reading its own numbers. A small raw gap is not a clean bill of health: the same split must be run before it is quoted. And an occupation group is far coarser than a job level, so "within" on public data still mixes jobs of different value: managers alone show a gap of 35% in Italy, 21% in Poland, 29% in Germany, 15% in Spain. The comparison the Directive asks for, same work or work of equal value, can only be made on an employer's own job architecture.
+
+### How fast management changes
+
+|  | Women among managers, 2011 | 2025 | Points a year | Years to half at that pace |
+| :--- | ---: | ---: | ---: | ---: |
+| Italy | 25.1% | 28.7% | +0.19 | 113 |
+| Poland | 38.0% | 42.7% | +0.39 | 19 |
+| Germany | 30.3% | 30.4% | +0.02 | no trend |
+| Spain | 29.9% | 36.2% | +0.43 | 32 |
+| EU | 32.7% | 36.0% | +0.28 | 50 |
+
+*Labour Force Survey, managers (ISCO-08 group 1), 15-74, straight-line trend over 2011-2025; the survey changed in 2021, which the trend ignores.*
+
+Women are 36% of this organisation's management (levels L4-L6), against 29% of managers in Italy, 43% in Poland, 30% in Germany and 36% in Spain. Section 2 projects 17 years for it to reach 48% as things are. Most of the economies move slower: at their 2011-2025 pace, 113 years to half in Italy, 19 years to half in Poland, 32 years to half in Spain, and Germany has barely moved since 2011. The one rung that section 2 finds broken is the kind of lever that national trends average away.
+
 ---
 
 ## Method, assumptions and limits
@@ -446,6 +488,11 @@ range commonly cited for non-executive roles. Agent handling effort is 40 minute
 and 1,600 productive hours per FTE per year. Deflection assumes a quarter of the volume in
 the two largest categories can be self-served. Each of these is a lever: change it in
 `src/hrlib.py` or `src/analysis_service_desk.py` and every dependent number updates.
+
+**Against the real labour market** (section 5) reads only Eurostat snapshots pinned by checksum in
+`data/public/eurostat`. The decomposition on cells is Kitagawa's: composition priced at men's pay, the rest within
+cells; on public data the cells are nine occupation groups, far coarser than a job level, so "within" still mixes
+jobs of different value. Trends in women managers are straight lines over 2011-2025 and ignore the 2021 survey break.
 
 **Limits.** Single organisation, twelve months, synthetic data. Pay-gap categories below
 roughly 50 employees have wide confidence intervals and are marked accordingly. Nothing here

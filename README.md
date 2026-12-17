@@ -31,7 +31,8 @@ and a written report with costed recommendations. The same organisation feeds th
 equal-value pay ranges and the workforce cost model in this portfolio.
 
 > **The data is synthetic**, generated with a fixed seed by [`src/generate_data.py`](src/generate_data.py).
-> No real employee data is used anywhere. The methods, the metric definitions and the way the
+> No real employee data is used anywhere; section 5 of the report sets it against Eurostat's
+> published statistics for the same four countries. The methods, the metric definitions and the way the
 > findings are argued are what this repository is for.
 
 ---
@@ -47,6 +48,7 @@ equal-value pay ranges and the workforce cost model in this portfolio.
 | **The fairness audit finds the model's real flaw:** it over-reads Germany, **3.6%** predicted against **2.2%** resigning, **2.9** standard errors out, because country is not an input. | Of flagged people, **88%** stay. The [model card](docs/model_card.md) answers, as the provider, the 14 questions the [AI Act register](https://github.com/D0M3N1C0X/ai-act-hr-readiness-kit) asks of this high-risk system. |
 | **Overall, women are promoted at 1.06 times the rate of men, and it hides a broken rung.** On simulated promotion rounds with the answer planted (0.70 at the step into management, 1 elsewhere), the model puts women at 0.80 at L3 and 1.04 elsewhere. | **Three rounds are often too few:** over 200 redraws the method centres on 0.70 but proves the gap in only 83% of them. Projected forward, women reach 48% of management in 17 years as things are, 11 if the promotion step is fixed. |
 | **A retention programme that worked can look like it barely did.** On a simulated panel with a planted 25% cut, comparing enrolled teams with the others afterwards gives **−7%**, and **+11%** on average over 200 organisations: managers enrolled the teams losing most. | **The difference in differences recovers −25%** (90% interval −41% to −6%); a placebo dated before the programme finds nothing, and the [event study](reports/findings.md#4-did-the-retention-programme-work) shows when the same method would be fooled. |
+| **On real pay the same split runs the other way.** Rebuilt from Eurostat's 2022 earnings survey, Italy's raw gap is **3.9%**, but pay inside the same occupation group differs by **12.6** points: women work in better-paid occupations. Only Germany looks like this organisation. | **A small headline gap is not a clean bill of health.** Women are **36%** of this organisation's management against 29% of managers in Italy and 30% in Germany, where the share has barely moved since 2011 ([section 5](reports/findings.md#5-against-the-real-labour-market)). |
 
 ## For the people who will use it
 
