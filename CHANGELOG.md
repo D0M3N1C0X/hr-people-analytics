@@ -2,9 +2,11 @@
 
 All notable changes to this project. Dates are when the change reached `main`.
 
-## Unreleased
+## [1.2.0] - 2026-12-21
 
 ### Added
+- **For contributors and first-time readers**: a status line in the README that says how far the project has been
+  tested, [CONTRIBUTING.md](CONTRIBUTING.md), issue forms and a pull request template.
 - **Against the real labour market** (`src/analysis_public.py`, report section 5, snapshots in
   `data/public/eurostat`, refreshed by `src/fetch_eurostat.py`): the pay-gap split of section 2 run on Eurostat's
   Structure of Earnings Survey 2022 for the four countries, as a decomposition on cells checked against the official

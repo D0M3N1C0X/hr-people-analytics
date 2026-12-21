@@ -19,6 +19,10 @@
   <img alt="MIT licence" src="https://img.shields.io/badge/licence-MIT-6e6e73">
 </p>
 
+<!-- portfolio-status:start · generated from d0m3n1c0x.github.io/map/portfolio.json by tools/map.py; edit there, not here -->
+> **Status: synthetic demo.** The pipeline rebuilds from its seed and 121 workbook figures match Python. Its results describe a generated workforce, not a real employer. Last checked: 21 December 2026.
+<!-- portfolio-status:end -->
+
 ## Why this matters
 
 Three questions every People function has to answer with numbers: *why are people leaving, is our pay defensible,
