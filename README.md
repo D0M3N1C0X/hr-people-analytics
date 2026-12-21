@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="site-assets/cover-dark.png">
-  <img alt="Why people leave, and whether a model may say who: AUC 0.75 on quarters the model never saw, 77 of 100 hires still here after a year, 121 figures reconciled between Python and Excel." src="site-assets/cover-light.png">
-</picture>
+<a href="https://d0m3n1c0x.github.io/hr-people-analytics/"><img src="site-assets/cover.svg" alt="Why people leave, and when. 77 of 100 hires are still here after a year, 65 after three." width="100%"></a>
 
 <p align="center">
   <a href="https://d0m3n1c0x.github.io/hr-people-analytics/"><b>Read the report</b></a> ·
