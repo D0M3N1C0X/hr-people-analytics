@@ -25,6 +25,10 @@ SOURCE = REPORTS / "findings.md"
 
 TITLE = "People Analytics FY2026"
 
+# findings.md links files of the repository by relative path; the published page has only the report, so there
+# those links open the file on GitHub.
+BLOB = "https://github.com/D0M3N1C0X/hr-people-analytics/blob/main/"
+
 STYLE = """
 <style>
 :root{
@@ -155,6 +159,7 @@ COLOPHON = ('<footer class="colophon">Generated from <code>reports/findings.md</
 def inline(text: str) -> str:
     out = html.escape(text, quote=False)
     out = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r'<a href="\2">\1</a>', out)
+    out = out.replace('<a href="../', f'<a href="{BLOB}')
     out = re.sub(r"`([^`]+)`", r"<code>\1</code>", out)
     out = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", out)
     out = re.sub(r"(?<![\w*])\*([^*]+)\*(?![\w*])", r"<em>\1</em>", out)
