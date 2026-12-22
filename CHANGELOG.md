@@ -5,6 +5,9 @@ All notable changes to this project. Dates are when the change reached `main`.
 ## [1.2.0] - 2026-12-21
 
 ### Added
+- **Broken links on the site**: four links of the published report (model card, method, two data files) led nowhere; they now open
+  the files on GitHub. `tools/check_site.py` now stops a
+  publication with a link that leads nowhere.
 - **For contributors and first-time readers**: a status line in the README that says how far the project has been
   tested, [CONTRIBUTING.md](CONTRIBUTING.md), issue forms and a pull request template.
 - **Against the real labour market** (`src/analysis_public.py`, report section 5, snapshots in
