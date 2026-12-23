@@ -78,7 +78,7 @@ Note what the model does to Customer Service. On its own it is the worst perform
 
 At **30% of annual base salary** per replacement - the mid-point of the 20-40% range commonly cited for non-executive roles, covering recruiting, onboarding and lost productivity - the 457 voluntary exits carry an estimated **EUR 5,083,380**, of which **EUR 1,279,635** sits with the high-performer group.
 
-**Illustrative intervention.** 710 active employees (21% of the active population) sit below 0.92 compa-ratio. Bringing them to 0.95 of band costs **EUR 2,603,850** a year. The model puts their chance of resigning within a year at **28.4%** with the gap and **10.3%** without it, everything else held equal; that is roughly **128 fewer resignations** a year, worth about **EUR 1,356,409** in avoided replacement cost - it recovers **52%** of the uplift bill in year one, before the productivity of the people who stay. Read honestly, that says a blanket uplift does not pay for itself: the version worth piloting is the targeted one, taking the below-band population inside Customer Service and the fixed-term cohort, where the odds ratios are highest and the salaries lowest. The estimate comes from an observational model and sizes the prize; it is not a causal guarantee.
+**Illustrative intervention.** 710 active employees (21% of the active population) sit below 0.92 compa-ratio. Bringing them to 0.95 of band costs **EUR 2,603,850** a year. The model puts their chance of resigning within a year at **28.4%** with the gap and **10.3%** without it, everything else held equal; that is roughly **128 fewer resignations** a year, worth about **EUR 1,356,409** in avoided replacement cost - it recovers **52%** of the uplift bill in year one, before the productivity of the people who stay. Read honestly, that says a blanket uplift does not pay for itself: the version worth piloting is the targeted one, taking the below-band population inside Customer Service and the fixed-term cohort, where the model puts the risk highest; the next section prices each group. The estimate comes from an observational model and sizes the prize; it is not a causal guarantee.
 
 
 ### Which pay correction pays back?
@@ -261,23 +261,23 @@ A category of workers showing a gap of **5% or more** that the employer cannot j
 | Category (department x level) | Gap | Employees | p | Status |
 | :--- | ---: | ---: | ---: | :--- |
 | Customer Service - L5 | +14.3% | 66 | 0.008 | **Above trigger** |
-| Sales - L3 | +9.3% | 97 | 0.059 | Above trigger (small sample) |
-| Tech - L5 | +9.1% | 46 | 0.127 | Above trigger (small sample) |
-| HR - L3 | +7.2% | 61 | 0.211 | Above trigger (small sample) |
-| Operations - L4 | +7.0% | 101 | 0.133 | Above trigger (small sample) |
-| Tech - L1 | +7.0% | 141 | 0.064 | Above trigger (small sample) |
-| Sales - L1 | +6.9% | 117 | 0.268 | Above trigger (small sample) |
-| Operations - L1 | +6.8% | 223 | 0.053 | Above trigger (small sample) |
-| Finance - L1 | +5.9% | 88 | 0.318 | Above trigger (small sample) |
+| Sales - L3 | +9.3% | 97 | 0.059 | Above trigger (within chance) |
+| Tech - L5 | +9.1% | 46 | 0.127 | Above trigger (within chance) |
+| HR - L3 | +7.2% | 61 | 0.211 | Above trigger (within chance) |
+| Operations - L4 | +7.0% | 101 | 0.133 | Above trigger (within chance) |
+| Tech - L1 | +7.0% | 141 | 0.064 | Above trigger (within chance) |
+| Sales - L1 | +6.9% | 117 | 0.268 | Above trigger (within chance) |
+| Operations - L1 | +6.8% | 223 | 0.053 | Above trigger (within chance) |
+| Finance - L1 | +5.9% | 88 | 0.318 | Above trigger (within chance) |
 | Customer Service - L2 | +5.3% | 301 | 0.044 | **Above trigger** |
 | HR - L2 | +4.7% | 80 | 0.289 | Within tolerance |
 | Finance - L4 | +4.3% | 44 | 0.683 | Within tolerance |
 
-**10 of 27 reportable categories** sit at or above the trigger, of which **2** are statistically distinguishable from zero at conventional levels. The rest are small groups where a handful of salaries moves the number - which is exactly why the category definition matters: too granular and the report is noise, too coarse and it hides real gaps. Either way each category needs a documented, gender-neutral justification - measurable differences in seniority, scope or performance - or a correction plan, and both are cheaper to prepare now than after the first report is published.
+**10 of 27 reportable categories** sit at or above the trigger, of which **2** are statistically distinguishable from zero at conventional levels. The rest could still be chance: at this size a handful of salaries moves the number - which is exactly why the category definition matters: too granular and the report is noise, too coarse and it hides real gaps. Either way each category needs a documented, gender-neutral justification - measurable differences in seniority, scope or performance - or a correction plan, and both are cheaper to prepare now than after the first report is published.
 
 ### What this means in practice
 
-1. **The remediation bill is small; the pipeline problem is not.** Closing the residual like-for-like gap of 1.6% is a rounding error next to the payroll. Changing who gets promoted - women are 38% of the top quartile - is the work that actually moves the headline number, and it takes two to three promotion cycles.
+1. **The remediation bill is small; the pipeline problem is not.** Closing the residual like-for-like gap of 1.6% is a rounding error next to the payroll. Changing who gets promoted - women are 38% of the top quartile - is the work that actually moves the headline number, and it takes years, not one or two promotion rounds: the projection below puts dates on it.
 2. **Fix the categories over the trigger first**, in the order shown above. Document the justification where one genuinely exists; where it does not, correct the salary.
 3. **Instrument hiring and promotion decisions now.** From June 2027 the numbers are published, and the explanation has to be ready at the same time as the number.
 4. **Run this quarterly, not annually.** The report is the deadline; the management information is the point.
@@ -346,7 +346,7 @@ Attainment moves the opposite way: the correlation between monthly volume and SL
 
 ![SLA attainment by category](figures/12_sla_by_category.svg)
 
-Employee Relations is the weakest category at **57%** attainment. Categories with the tightest SLA targets are missed most often, which usually means the target was set by ambition rather than by measured handling time.
+Employee Relations is the weakest category at **57%** attainment. The tightest promise is not the one broken: Systems & Access, due in 8 hours, meets its target most often (89%), while Employee Relations has 72 hours and misses it most. That points at the work, not the clock: look at how the weakest categories are handled before touching their targets.
 
 ### What employees actually react to
 
@@ -359,8 +359,8 @@ Cases handled by agents with less than six months' tenure resolve first contact 
 ### Three things worth doing
 
 1. **Flex capacity to the curve.** 6,723 cases missed SLA this year and they cluster in the peak months. Moving even part of the team's leave and training out of January 2026, plus a seasonal contract, addresses the largest single cause of breach without adding permanent headcount.
-2. **Deflect the repetitive volume.** Moving 25% of Payroll and Leave & Absence cases to guided self-service removes about **3,504 cases** a year - roughly **2,348 agent hours**, or **1.5 FTE** at 40 minutes of handling effort per case and 1,600 productive hours per FTE. That is capacity released for the advisory work, not a headcount cut.
-3. **Attack rework before speed.** Reopened cases consume about **3,548 hours** of pure rework a year and carry the worst satisfaction scores in the dataset. Root-causing the top reopen reasons is cheaper than any staffing change and improves both numbers at once.
+2. **Deflect the repetitive volume.** Moving 25% of Payroll and Leave & Absence cases to guided self-service removes about **3,504 cases** a year - roughly **2,336 agent hours**, or **1.5 FTE** at 40 minutes of handling effort per case and 1,600 productive hours per FTE. That is capacity released for the advisory work, not a headcount cut.
+3. **Attack rework before speed.** Reopened cases consume about **3,531 hours** of pure rework a year and carry the worst satisfaction scores in the dataset. Root-causing the top reopen reasons is cheaper than any staffing change and improves both numbers at once.
 
 
 ## 4. Did the retention programme work?

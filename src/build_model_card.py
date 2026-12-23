@@ -81,7 +81,7 @@ the structure, not the figures, is what carries over to a real deployment.*
 | **Role** | Provider and deployer: built and put into service by HR analytics for the employer's own use (Art. 3(3), 16) |
 | **Version** | 1.0: logistic regression on eight inputs, fitted on staff at risk on {TRAIN:%-d %B %Y} |
 | **Tested** | on staff at risk on {tests}, a {HORIZON}-month outcome each, quarters it never saw |
-| **High-risk duties apply** | at its next significant design change (Art. 111(2)), and the first change planned below is one |
+| **High-risk duties apply** | from 2 December 2027, once its design changes significantly from that date (Art. 111(2) and 113, as amended by Regulation (EU) 2026/1744); the first change planned below is one |
 
 The register asks every supplier of a high-risk system the same questions. Because this one is built
 in-house, the team that built it answers them, in the register's order.
@@ -170,7 +170,7 @@ why V01 rules those uses out.
 }[name] for name, _, _ in odds], strict=True))}
 
 These are the weights of the version tested, fitted on one quarter; the driver analysis in the report,
-fitted on nine months, finds the same order with somewhat different sizes.
+fitted on nine months, puts the same five first with somewhat different sizes; the order of the last three changes.
 
 **The engagement input needs a decision before any real use.** Most engagement surveys promise that no
 individual answer reaches management; feeding an individual's score to this model breaks that promise.
@@ -197,8 +197,8 @@ latest unseen quarter:
 {md_table(["Release gate", "Threshold"], [[k, val] for k, val in GATES.items()], align="ll")}
 
 **Anything else is a significant change**: a new input, a new outcome, a new use. **Version 1.1, adding
-country of work to fix V03, is one.** It ends the Art. 111(2) grace period, so the provider's duties
-(V11) must be in place before it ships, and the workers' representatives are told first (V15).
+country of work to fix V03, is one.** Shipped on or after 2 December 2027, it ends the Art. 111(2) grace period, so
+the provider's duties (V11) must be in place before it ships, and the workers' representatives are told first (V15).
 
 ## V08 · Contact and serious incidents (Art. 26(5); 72; 73)
 

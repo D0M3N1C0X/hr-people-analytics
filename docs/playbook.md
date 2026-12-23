@@ -22,7 +22,7 @@ bad decisions. The reasoning behind each method is in [methodology.md](methodolo
 
 | You see | It means | Do |
 |---|---|---|
-| One department well above average | Look at composition before culture: does it hold more below-band pay, fixed-term contracts and first-year staff? | Check the driver model's department term. If it is not significant, fix the composition (pay, contracts, onboarding); a culture programme would miss |
+| One department well above average | Look at composition before culture: does it hold more below-band pay, fixed-term contracts and first-year staff? | Check the driver model's department term. A term near 1 says the gap is composition: fix pay, contracts and onboarding first. A term above 1 that is not significant is unsettled, not zero: ask the teams before ruling anything out |
 | A high first-year rate | Onboarding, manager quality, expectations set at hiring | Compare with [recruiting-funnel-analytics](https://github.com/D0M3N1C0X/recruiting-funnel-analytics)' channel retention; review the first 90 days. Money rarely fixes it |
 | A rise after five years | Promotion stagnation | Check months since promotion by band; career conversations, not retention bonuses |
 | High regretted turnover | The loss is concentrated where replacement is hardest | Name the roles; succession cover first |
@@ -45,7 +45,7 @@ most of them.
 
 | You see | Do |
 |---|---|
-| A headline gap well above the adjusted one | Most of the gap is who holds senior jobs. That explains it, it does not justify it: check how promotions are decided, then work on promotion and hiring; that takes two to three cycles |
+| A headline gap well above the adjusted one | Most of the gap is who holds senior jobs. That explains it, it does not justify it: check how promotions are decided, then work on promotion and hiring; that takes years (report, section 2: 17 as things are, 11 with the broken rung fixed) |
 | A category at or above 5% | Document a gender-neutral justification where one genuinely exists; otherwise correct. Under Article 10, a gap that is neither justified nor remedied within six months of the report triggers a joint pay assessment with workers' representatives |
 | A category above 5% on a small group with a high p-value | It may be a few salaries; check them one by one before calling it a gap |
 

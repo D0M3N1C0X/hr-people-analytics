@@ -121,7 +121,7 @@ function message(id, text) { const el = $(id); el.textContent = text || ""; el.c
 async function load(file) {
   message("errore", "");
   try {
-    table = await readTable(file);
+    table = await readTable(file, { fields: FIELDS });
   } catch (err) { message("errore", i18n.t("errRead", { msg: err.message })); return; }
   $("file-name").textContent = file.name;
   $("drop").classList.add("is-done");
