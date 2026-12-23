@@ -7,7 +7,8 @@ All notable changes to this project. Dates are when the change reached `main`.
 ### Fixed
 - **The browser tool reads files as Excel saves them**: a CSV in Excel's own encoding kept its accents broken, and a tab-separated
   "Unicode text" file, a title above the columns or a workbook whose first sheet is a cover note stopped the page.
-  `tests/js/check_table.mjs` now checks each of them in CI.
+  `tests/js/check_table.mjs` now checks each of them in CI. An empty file is
+  now named as such.
 - **Sentences the data contradicts.** Service desk: the report said the tightest SLA targets are missed most often; the
   tightest one (Systems & Access, 8 hours) is met most often. Pay equity: changing the headline gap "takes two to three
   promotion cycles", while the projection a page later says 11 to 17 years. Attrition: the groups worth a targeted
