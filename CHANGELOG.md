@@ -2,6 +2,23 @@
 
 All notable changes to this project. Dates are when the change reached `main`.
 
+## [Unreleased]
+
+### Fixed
+- **The browser tool reads files as Excel saves them**: a CSV in Excel's own encoding kept its accents broken, and a tab-separated
+  "Unicode text" file, a title above the columns or a workbook whose first sheet is a cover note stopped the page.
+  `tests/js/check_table.mjs` now checks each of them in CI. An empty file is
+  now named as such.
+- **Sentences the data contradicts.** Service desk: the report said the tightest SLA targets are missed most often; the
+  tightest one (Systems & Access, 8 hours) is met most often. Pay equity: changing the headline gap "takes two to three
+  promotion cycles", while the projection a page later says 11 to 17 years. Attrition: the groups worth a targeted
+  pilot are the ones with the highest predicted risk, not the highest odds ratios or the lowest salaries.
+- **Pay categories above 5% with p at or above 0.05** are labelled "within chance", no longer "small sample": some have over 200 people.
+- **Handling time** is 40 minutes exactly, as the text says, instead of 0.67 hours: 2,336 agent hours saved (was 2,348) and
+  3,531 hours of rework (was 3,548).
+- **Model card**: the date from which a significant change brings the AI Act's high-risk duties (2 December 2027), and the
+  two sets of odds ratios share their first five factors, not the whole order.
+
 ## [1.2.0] - 2026-12-21
 
 ### Added

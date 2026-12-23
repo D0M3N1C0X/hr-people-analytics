@@ -21,7 +21,7 @@ const T = {
     f_compa: "Compa-ratio", f_msp: "Months since last promotion", f_contract: "Contract type", f_work_model: "Work model",
     h_exit: "empty for people still employed", h_exit_type: "voluntary or not; without it every exit counts as a resignation",
     h_compa: "or the pay band mid-point, from which it is computed", h_msp: "as of the leaving date or the end of the file",
-    errMissing: "These columns are needed: {cols}.", errRead: "The file could not be read: {msg}",
+    errMissing: "These columns are needed: {cols}.", errRead: "The file could not be read: {msg}", errEmpty: "The file has no rows.",
     errRows: "{n} rows could not be read and were left out, for example row {row}: {field} “{value}”.",
     errNone: "No row could be read. Check that the dates are written as 2026-03-31 or 31/03/2026.",
     noType: "There is no type-of-leaving column, so every exit is counted as a resignation.",
@@ -72,7 +72,7 @@ const T = {
     f_compa: "Compa-ratio", f_msp: "Mesi dall'ultima promozione", f_contract: "Tipo di contratto", f_work_model: "Modalità di lavoro",
     h_exit: "vuota per chi è in forza", h_exit_type: "volontaria o no; senza, ogni cessazione conta come dimissione",
     h_compa: "o il punto medio della fascia, da cui si calcola", h_msp: "alla data di cessazione o alla fine del file",
-    errMissing: "Servono queste colonne: {cols}.", errRead: "Il file non si legge: {msg}",
+    errMissing: "Servono queste colonne: {cols}.", errRead: "Il file non si legge: {msg}", errEmpty: "Il file non ha righe.",
     errRows: "{n} righe non si leggono e sono state escluse, per esempio la riga {row}: {field} «{value}».",
     errNone: "Nessuna riga leggibile. Controlla che le date siano scritte come 2026-03-31 o 31/03/2026.",
     noType: "Manca la colonna del tipo di cessazione: ogni cessazione è contata come dimissione.",
@@ -120,9 +120,12 @@ function message(id, text) { const el = $(id); el.textContent = text || ""; el.c
 
 async function load(file) {
   message("errore", "");
+  let read;
   try {
-    table = await readTable(file);
+    read = await readTable(file, { fields: FIELDS });
   } catch (err) { message("errore", i18n.t("errRead", { msg: err.message })); return; }
+  if (!read.rows.length) { message("errore", i18n.t("errEmpty")); return; }
+  table = read;
   $("file-name").textContent = file.name;
   $("drop").classList.add("is-done");
   mapping = matchColumns(table.headers, FIELDS, savedMapping("retention", table.headers)).mapping;

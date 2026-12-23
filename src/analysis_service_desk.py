@@ -19,7 +19,7 @@ from hrlib import FIGURES, MONTH_LABELS, MONTH_NAMES, group_by, load_cases, load
 from statsx import mean, median, pearson, share
 
 SLA_TARGET = 90.0          # % of cases resolved inside their SLA
-HANDLING_HOURS = 0.67      # ~40 minutes of agent effort per case (not elapsed time)
+HANDLING_HOURS = 40 / 60   # 40 minutes of agent effort per case (not elapsed time)
 FTE_HOURS = 1_600          # productive agent hours per FTE per year
 DEFLECTION_RATE = 0.25     # share of top-category volume a good self-service flow absorbs
 
@@ -133,6 +133,10 @@ def run() -> str:
     fte_saved = hours_saved / FTE_HOURS
     rework_hours = sum(1 for c in cases if c["reopened"]) * HANDLING_HOURS
 
+    # The hours each category is promised in, against how often the promise is kept (by_cat_sla: worst first)
+    targets = {c["category"]: int(c["sla_target_hours"]) for c in cases}
+    tightest = min(targets, key=targets.__getitem__)
+
     md = [
         "## 3. HR service-desk performance",
         "",
@@ -179,8 +183,10 @@ def run() -> str:
         "![SLA attainment by category](figures/12_sla_by_category.svg)",
         "",
         f"{by_cat_sla[0][0]} is the weakest category at **{by_cat_sla[0][1]:.0f}%** attainment. "
-        "Categories with the tightest SLA targets are missed most often, which usually means the "
-        "target was set by ambition rather than by measured handling time.",
+        f"The tightest promise is not the one broken: {tightest}, due in {targets[tightest]} hours, meets its target "
+        f"most often ({dict(by_cat_sla)[tightest]:.0f}%), while {by_cat_sla[0][0]} has {targets[by_cat_sla[0][0]]} hours and "
+        "misses it most. That points at the work, not the clock: look at how the weakest categories are handled before "
+        "touching their targets.",
         "",
         "### What employees actually react to",
         "",

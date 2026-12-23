@@ -262,14 +262,14 @@ def run() -> str:
         "",
         md_table(["Category (department x level)", "Gap", "Employees", "p", "Status"],
                  [[name, f"{g:+.1f}%", n, f"{pv:.3f}" if pv >= 0.001 else "<0.001",
-                   ("**Above trigger**" if pv < 0.05 else "Above trigger (small sample)")
+                   ("**Above trigger**" if pv < 0.05 else "Above trigger (within chance)")
                    if g >= THRESHOLD else "Within tolerance"]
                   for name, g, n, pv in shown], align="lrrrl"),
         "",
         f"**{len(flagged)} of {len(cats)} reportable categories** sit at or above the trigger, "
         f"of which **{sum(1 for c in flagged if c[3] < 0.05)}** are statistically distinguishable "
-        "from zero at conventional levels. The rest are small groups where a handful of salaries "
-        "moves the number - which is exactly why the category definition matters: too granular "
+        "from zero at conventional levels. The rest could still be chance: at this size a handful of "
+        "salaries moves the number - which is exactly why the category definition matters: too granular "
         "and the report is noise, too coarse and it hides real gaps. Either way each category "
         "needs a documented, gender-neutral justification - measurable differences in seniority, "
         "scope or performance - or a correction plan, and both are cheaper to prepare now than "
@@ -280,7 +280,8 @@ def run() -> str:
         "1. **The remediation bill is small; the pipeline problem is not.** Closing the residual "
         f"like-for-like gap of {adjusted:.1f}% is a rounding error next to the payroll. Changing "
         f"who gets promoted - women are {top_f:.0f}% of the top quartile - is the work that "
-        "actually moves the headline number, and it takes two to three promotion cycles.",
+        "actually moves the headline number, and it takes years, not one or two promotion rounds: "
+        "the projection below puts dates on it.",
         "2. **Fix the categories over the trigger first**, in the order shown above. Document the "
         "justification where one genuinely exists; where it does not, correct the salary.",
         "3. **Instrument hiring and promotion decisions now.** From June 2027 the numbers are "

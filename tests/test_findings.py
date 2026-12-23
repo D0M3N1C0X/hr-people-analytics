@@ -1,5 +1,6 @@
 """Every headline number in the README is one the pipeline produced, and the intervention arithmetic holds.
 Run after python3 src/run_all.py."""
+import csv
 import re
 import unittest
 from pathlib import Path
@@ -25,6 +26,31 @@ class ReadmeMatchesTheReport(unittest.TestCase):
     def test_odds_ratios_are_not_called_risk(self):
         self.assertNotIn("more likely to resign", README)
         self.assertIn("the odds of resigning", README)
+
+
+class SentencesHoldOnTheData(unittest.TestCase):
+    """Sentences that once said the opposite of the table beside them."""
+
+    def test_the_tightest_target_is_the_best_kept(self):
+        with open(ROOT / "data" / "hr_cases.csv", newline="", encoding="utf-8") as f:
+            cases = list(csv.DictReader(f))
+        by_cat: dict[str, list[int]] = {}
+        hours = {}
+        for c in cases:
+            by_cat.setdefault(c["category"], []).append(int(c["sla_met"]))
+            hours[c["category"]] = int(c["sla_target_hours"])
+        met = {k: sum(v) / len(v) for k, v in by_cat.items()}
+        tightest = min(hours, key=hours.__getitem__)
+        self.assertEqual(tightest, max(met, key=met.__getitem__))
+        self.assertIn(f"{tightest}, due in {hours[tightest]} hours, meets its target most often", FINDINGS)
+
+    def test_rework_hours_use_forty_minutes_a_case(self):
+        cases, hours = (float(re.search(p, FINDINGS).group(1).replace(",", "")) for p in
+                        (r"removes about \*\*([\d,]+) cases", r"roughly \*\*([\d,]+) agent hours"))
+        self.assertAlmostEqual(hours, cases * 40 / 60, delta=1)
+
+    def test_the_report_and_the_projection_agree_on_how_long(self):
+        self.assertNotIn("promotion cycles", FINDINGS)
 
 
 class Intervention(unittest.TestCase):

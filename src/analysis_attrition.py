@@ -333,8 +333,8 @@ def run() -> str:
         f"**{avoided_cost / uplift_cost:.0%}** of the uplift bill in year one, before the "
         "productivity of the people who stay. Read honestly, that says a blanket uplift does "
         "not pay for itself: the version worth piloting is the targeted one, taking the "
-        f"below-band population inside {worst_dept} and the fixed-term cohort, where the odds "
-        "ratios are highest and the salaries lowest. The estimate comes from an observational "
+        f"below-band population inside {worst_dept} and the fixed-term cohort, where the model "
+        "puts the risk highest; the next section prices each group. The estimate comes from an observational "
         "model and sizes the prize; it is not a causal guarantee.",
         "",
     ]
