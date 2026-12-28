@@ -214,6 +214,43 @@ A hazard ratio reads as how much faster resignations come, at any given tenure, 
 *One limit is specific to this data: pay position is a single value per person, applied across their whole tenure. In a real HRIS it changes with every raise and band review, and has to enter the model as a time-varying covariate, split at each change the way tenure is split at twelve months above.*
 
 
+### What could next year look like?
+
+The browser tool answers this on any company's file: it takes the signs people carry today, their department and their country, and adds up the resignations to expect in the next twelve months. On a real company the answer arrives a year later. Here the generator can be run on for another year, so the forecast is marked now.
+
+**It expects 390 resignations among today's 3,443 employees, with an 80% range of 356 to 424; the generator's own expectation is 375.** Of a thousand simulated years, 83% fall inside the range. It is wider than one year's chance alone would need, because it also carries the model's own uncertainty.
+
+![The forecast against a thousand simulated years](figures/19_outlook.svg)
+
+|  | People | Expected | 80% range | Generator |
+| :--- | ---: | ---: | ---: | ---: |
+| Germany | 741 | 77 | 62 to 92 | 75 |
+| Spain | 493 | 57 | 44 to 70 | 49 |
+| Italy | 1,053 | 117 | 98 to 135 | 115 |
+| Poland | 1,156 | 140 | 120 to 160 | 137 |
+| Customer Service | 996 | 139 | 120 to 159 | 146 |
+| Finance | 334 | 31 | 21 to 41 | 31 |
+| HR | 282 | 28 | 19 to 37 | 29 |
+| Operations | 851 | 78 | 62 to 93 | 77 |
+| Sales | 434 | 61 | 48 to 74 | 42 |
+| Tech | 546 | 53 | 40 to 66 | 50 |
+
+The generator's figure falls outside the range in 1 of 10 rows (Sales); an 80% range is meant to miss about one in five. One year of data cannot tell a department that loses people from one that had a bad year. Country is an input here, so Germany, which the score above over-reads, gets 77 against 75. The forecast is a count for a group: it gives nobody a score.
+
+**What acting would do is a harder question.** A sign can go with resigning without causing it, and no file says how much of the link is cause. The tool makes the assumption visible: a share of the link, half unless the user moves it. The generator knows the real share:
+
+| If the company did this | People | Resignations it would really avoid | Model, half the link is cause | Model, all of it | Share that was cause |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| Raise everyone below 0.92 of band to it | 710 | 108 | 79 | 128 | 76% |
+| A step up for everyone without one in 24 months | 1,145 | 75 | 33 | 59 | over 100% |
+| Permanent contracts for everyone on a fixed term | 685 | 48 | 35 | 62 | 73% |
+| Hybrid work for everyone fully on site | 1,031 | 34 | 15 | 28 | over 100% |
+
+Pay below band is the clearest. The link looks like 4.5 times the odds, more than in the driver analysis because the tool never reads engagement scores, and 76% of it was cause. Half was a cautious guess in every row, because this company was built that way: in a real one some links have no cause in them at all. Where the share is over 100% the model promises less than the action would do: its estimates carry their own error, and it misses the people who gain a sign during the year.
+
+Neither range knows next year's job market. The tool lets the user move it, because a forecast built on one year repeats that year's.
+
+
 ## 2. Pay equity under the EU Pay Transparency Directive
 
 Population: **3,443 active employees**, 50% women / 50% men. At this size - 250 workers or more - the organisation reports **by 7 June 2027 and every year thereafter** (Art. 9(2)), on the preceding calendar year. What follows is computed on a **snapshot of active employees at 30 June 2026**, which is the shape of the exercise rather than a statutory submission. Gaps are expressed with men as the reference, as in the Directive.
@@ -478,6 +515,11 @@ censor. Kaplan-Meier with Greenwood standard errors; two-group log-rank tests; C
 fitted by Newton-Raphson on the partial likelihood with Breslow ties; the expected time stayed is the
 area under the survival curve to 36 months. Whether the pay effect changes after the first year is tested
 by splitting each person's tenure at twelve months and adding the interaction.
+
+**The outlook** is the browser tool's own model (`src/tool_reference.py`): a logistic regression on the signs carried on
+1 July 2025, department and country, with a normal prior of standard deviation 1 on every log odds ratio except the
+intercept, applied to the signs carried at the snapshot. Its 80% range adds the model's covariance to the binomial
+variance of who leaves. The generator's expectation runs its monthly hazard on for twelve more months.
 
 **The pay-gap model** is OLS on log(base salary), so coefficients read as percentage
 differences. Controls are added in blocks - level, then department, then country, tenure and

@@ -168,7 +168,8 @@ class ToolVectors(unittest.TestCase):
                 for r in rows:
                     for k in ("hire", "exit"):
                         r[k] = date.fromisoformat(r[k]) if r.get(k) else None
-            fresh = json.loads(json.dumps(ref.analyse(rows, date.fromisoformat(case["period_end"]))))
+            asked = [(o["scenario"], o["costs"]) for o in case["result"]["outlook"]]
+            fresh = json.loads(json.dumps(ref.everything(rows, date.fromisoformat(case["period_end"]), asked)))
             close(fresh, case["result"], case["name"])
 
 

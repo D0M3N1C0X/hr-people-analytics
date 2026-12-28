@@ -20,6 +20,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import analysis_attrition
 import analysis_fairness
+import analysis_outlook
 import analysis_pay_gap
 import analysis_programme
 import analysis_promotion
@@ -150,6 +151,11 @@ fitted by Newton-Raphson on the partial likelihood with Breslow ties; the expect
 area under the survival curve to 36 months. Whether the pay effect changes after the first year is tested
 by splitting each person's tenure at twelve months and adding the interaction.
 
+**The outlook** is the browser tool's own model (`src/tool_reference.py`): a logistic regression on the signs carried on
+1 July 2025, department and country, with a normal prior of standard deviation 1 on every log odds ratio except the
+intercept, applied to the signs carried at the snapshot. Its 80% range adds the model's covariance to the binomial
+variance of who leaves. The generator's expectation runs its monthly hazard on for twelve more months.
+
 **The pay-gap model** is OLS on log(base salary), so coefficients read as percentage
 differences. Controls are added in blocks - level, then department, then country, tenure and
 contract - to separate a like-for-like pay difference from a structural one. Adjusted gaps
@@ -189,6 +195,7 @@ def main() -> None:
                          ("out-of-time validation", analysis_validation),
                          ("fairness audit", analysis_fairness),
                          ("survival on tenure time", analysis_survival),
+                         ("next year's resignations", analysis_outlook),
                          ("pay equity", analysis_pay_gap),
                          ("promotions", analysis_promotion),
                          ("service desk", analysis_service_desk),
