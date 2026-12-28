@@ -13,6 +13,7 @@
 //   answers: { multiplier: 1 | 12 | 13 | 14, paid: false = full-time pay, true = what is paid, country, pln, eurPln,
 //              snapshot: "2026-12-31", own: { rate: share }, flat: { country: share } }
 import { matchColumns, normalise } from "../design/table.js";
+import { country, dates, genders as sexes, numbers, plain } from "../design/values.js";
 import { DAYS, onChange, peek, record, tell, visit } from "./peek.js";
 
 export { DAYS, onChange, peek };
@@ -41,7 +42,6 @@ export const FIELDS = [
   ["other_costs", false, ["altri costi", "benefit", "benefits", "welfare", "fringe benefit", "buoni pasto", "other cost"]],
 ].map(([key, required, aliases]) => ({ key, required, aliases }));
 
-const plain = (s) => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[łŁ]/g, "l").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 const empty = (v) => String(v ?? "").trim() === "";
 
 // ---- which columns stay -------------------------------------------------------------------------------------------
@@ -66,27 +66,7 @@ export function columns(table, mapping = {}, extra = []) {
   });
 }
 
-// ---- figures and dates ----------------------------------------------------------------------------------------------
-export function number(v, decimalComma) {
-  if (typeof v === "number") return v;
-  let t = String(v ?? "").replace(/[\s'’€$£%]|zł|PLN|EUR/gi, "").replace(/^−/, "-");
-  if (t === "") return NaN;
-  if (decimalComma && (t.includes(",") || /^-?[1-9]\d{0,2}(\.\d{3})+$/.test(t))) t = t.replace(/\./g, "").replace(",", ".");
-  else if (/^-?\d{1,3}(,\d{3})+(\.\d+)?$/.test(t)) t = t.replace(/,/g, "");
-  return /^-?\d+(\.\d+)?$/.test(t) ? Number(t) : NaN;
-}
-function dates(values) {
-  const EU = /^(\d{1,2})[/.-](\d{1,2})[/.-](\d{4}|\d{2})\b/, parts = values.map((v) => String(v ?? "").trim().match(EU)).filter(Boolean);
-  const monthFirst = parts.some((p) => +p[2] > 12) && !parts.some((p) => +p[1] > 12);
-  return (v) => {
-    const s = String(v ?? "").trim(), iso = s.match(/^(\d{4})-(\d{1,2})-(\d{1,2})/), eu = s.match(EU);
-    if (!iso && !eu) return null;
-    const [y, m, d] = iso ? [+iso[1], +iso[2], +iso[3]] : [+eu[3] < 100 ? 2000 + +eu[3] : +eu[3], ...(monthFirst ? [+eu[1], +eu[2]] : [+eu[2], +eu[1]])];
-    const t = new Date(Date.UTC(y, m - 1, d));
-    return t.getUTCMonth() === m - 1 && t.getUTCDate() === d && y < 2090 ? t.toISOString().slice(0, 10) : null;
-  };
-}
-export const isPolish = (v) => /^(pl|pol|poland|polska|polonia|polen|pologne)$/.test(plain(v));
+export const isPolish = (v) => country(v) === "PL";
 const today = () => new Date().toISOString().slice(0, 10);
 
 // ---- the list as one tool needs it ------------------------------------------------------------------------------------
@@ -97,51 +77,55 @@ const today = () => new Date().toISOString().slice(0, 10);
 export function view(list, { keys = FIELDS.map((f) => f.key), others = true, gone = false, paid = false, euro = false, day = list.answers.snapshot || today() } = {}) {
   const { table } = list, m = list.mapping, dc = table.decimalComma, fields = new Set(Object.values(m));
   const mapping = Object.fromEntries(Object.entries(m).filter(([k]) => keys.includes(k)));
-  let rows = table.rows, lines = table.lines, left = 0;
+  const money = columns(table, m).filter((c) => c.kind === "pay" || ["base_salary", "bonus", "other_costs"].includes(c.key)).map((c) => c.header);
+  let rows = settle(table, m, money, day), lines = table.lines, left = 0;
   if (!gone && m.exit_date) {
-    const exit = dates(rows.map((r) => r[m.exit_date])), end = m.contract_end ? dates(rows.map((r) => r[m.contract_end])) : null;
-    const stay = rows.map((r) => { const x = exit(r[m.exit_date]); return !x || x > day; });
+    const stay = rows.map((r) => !(isDate(r[m.exit_date]) && r[m.exit_date] <= day));
     left = stay.filter((s) => !s).length;
     lines = lines.filter((_, i) => stay[i]);
     rows = rows.filter((_, i) => stay[i]);
     if (keys.includes("contract_end")) {
       const header = m.contract_end || m.exit_date;
       mapping.contract_end = header;
-      if (end) rows = rows.map((r) => { const x = exit(r[m.exit_date]), e = end(r[header]); return x && (!e || x < e) ? { ...r, [header]: x } : r; });
+      rows = rows.map((r) => { const x = r[m.exit_date], e = r[header]; return isDate(x) && (!isDate(e) || x < e) ? { ...r, [header]: x } : r; });
     }
     delete mapping.exit_date;
   }
   const part = paid && list.answers.paid === false && m.fte && m.base_salary;
   if (part) rows = rows.map((r) => {
-    const base = number(r[m.base_salary], dc);
-    let fte = number(r[m.fte], dc);
-    if (fte > 1.5) fte /= 100;
-    return base > 0 && fte > 0 && fte < 1 ? { ...r, [m.base_salary]: Math.round(base * fte * 100) / 100 } : r;
+    const base = r[m.base_salary], fte = r[m.fte] > 1.5 ? r[m.fte] / 100 : r[m.fte];
+    return typeof base === "number" && base > 0 && fte > 0 && fte < 1 ? { ...r, [m.base_salary]: Math.round(base * fte * 100) / 100 } : r;
   });
   const change = euro && list.answers.pln && list.answers.eurPln > 0 ? list.answers.eurPln : 0;
-  if (change) {
-    const money = columns(table, m).filter((c) => c.kind === "pay" || ["base_salary", "bonus", "other_costs"].includes(c.key)).map((c) => c.header);
-    rows = rows.map((r) => (isPolish(m.country ? r[m.country] : list.answers.country) ? { ...r, ...Object.fromEntries(money.map((h) => [h, number(r[h], dc)]).filter(([, x]) => !Number.isNaN(x)).map(([h, x]) => [h, Math.round((x / change) * 100) / 100])) } : r));
-  }
+  if (change) rows = rows.map((r) => (isPolish(m.country ? r[m.country] : list.answers.country)
+    ? { ...r, ...Object.fromEntries(money.filter((h) => typeof r[h] === "number").map((h) => [h, Math.round((r[h] / change) * 100) / 100])) } : r));
   const wanted = new Set(Object.values(mapping)), headers = table.headers.filter((h) => wanted.has(h) || (others && !fields.has(h)));
   return { name: list.name, company: list.company, saved: list.saved, mapping, left, answers: { ...list.answers, paid: part ? true : list.answers.paid, pln: change ? false : list.answers.pln },
     table: { headers, rows: rows.map((r) => Object.fromEntries(headers.map((h) => [h, r[h]]))), lines, decimalComma: dc } };
 }
-
-// The jobs, without the people in them: each title and level, with the department where it is most common.
-// Who is a woman and who a man depends on the codes used together: M is a man beside F, a woman beside H (Spanish).
-const WOMAN = /^(f|w|k|female|woman|women|donna|femmina|femminile|mujer|femenino|kobieta|frau|weiblich)$/, MAN = /^(m|male|man|men|uomo|maschio|maschile|hombre|masculino|mezczyzna|mann|mannlich)$/;
-export function genders(values) {
-  const codes = new Set(values.map(plain).filter(Boolean)), has = (c) => codes.has(c);
-  if (has("h") && !has("f")) return (v) => ({ m: "women", h: "men" })[plain(v)] ?? (WOMAN.test(plain(v)) ? "women" : MAN.test(plain(v)) ? "men" : "");
-  if (has("d") && has("u")) return (v) => ({ d: "women", u: "men" })[plain(v)] ?? "";
-  const known = [...codes];
-  return known.some((c) => WOMAN.test(c)) && known.some((c) => MAN.test(c)) ? (v) => (WOMAN.test(plain(v)) ? "women" : MAN.test(plain(v)) ? "men" : "") : null;
+const isDate = (v) => /^\d{4}-\d\d-\d\d$/.test(v);
+// Figures, dates and the codes for women and men are read here once, from the whole column, before anyone is left out:
+// the cells that tell 03/04 in March from 03/04 in April may belong to people a tool never sees. What cannot be read
+// stays as it was written, so the tool can show it.
+function settle(table, m, money, day) {
+  const how = new Map(), column = (h) => table.rows.map((r) => r[h]);
+  for (const h of new Set([...money, ...["fte", "weekly_hours", "age"].map((k) => m[k]).filter(Boolean)])) how.set(h, numbers(column(h), table.decimalComma));
+  for (const k of ["hire_date", "exit_date", "contract_end", "birth_date"]) if (m[k]) how.set(m[k], dates(column(m[k]), k === "birth_date" ? { latest: day } : {}));
+  if (m.gender) { const read = sexes(column(m.gender)); if (read.both) how.set(m.gender, read); }
+  return table.rows.map((r) => ({ ...r, ...Object.fromEntries([...how].map(([h, read]) => { const v = read(r[h]); return [h, v === undefined ? r[h] : v ?? ""]; })) }));
 }
+
+// "women", "men" or "" for each cell; null when the column does not tell the two apart.
+export function genders(values) {
+  const read = sexes(values);
+  return read.both ? (v) => ({ F: "women", M: "men" })[read(v)] ?? "" : null;
+}
+// The jobs, without the people in them: each title and level, with the department where it is most common.
 export function roles(list, day) {
   const v = view(list, { keys: ["role", "department", "level", "gender"], others: false, day }), m = v.mapping, out = new Map(), text = (r, k) => (m[k] ? String(r[m[k]] ?? "").trim() : "");
   if (!m.role) return [];
-  const is = m.gender && genders(v.table.rows.map((r) => r[m.gender]));
+  // the whole list says whether the codes are clear; view() has already turned them into F and M
+  const is = m.gender && sexes(list.table.rows.map((r) => r[m.gender])).both && ((v) => ({ F: "women", M: "men" })[v] ?? "");
   for (const r of v.table.rows) {
     const title = text(r, "role"), level = text(r, "level"), family = text(r, "department"), k = JSON.stringify([title, level]);
     if (!title) continue;

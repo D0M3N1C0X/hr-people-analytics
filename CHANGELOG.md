@@ -20,6 +20,8 @@ All notable changes to this project. Dates are when the change reached `main`.
 - `data/tool_sample.csv`, the tool's sample file: `employees.csv` with bonus and commission from the payroll extract.
 
 ### Changed
+- **Files are read by the same code in every HR tool** ([design/](https://github.com/D0M3N1C0X/d0m3n1c0x.github.io/tree/main/design)): figures, dates, women and men, countries. CI
+  checks that the copy here is the original.
 - The tool's odds ratios come from one regularised logistic model with department and country, so they differ slightly
   from the ones it showed before. The report's figures do not move.
 - Python and JavaScript are now compared on 14,334 values in 31 datasets (was 1,530).
@@ -38,6 +40,11 @@ All notable changes to this project. Dates are when the change reached `main`.
   3,531 hours of rework (was 3,548).
 - **Model card**: the date from which a significant change brings the AI Act's high-risk duties (2 December 2027), and the
   two sets of odds ratios share their first five factors, not the whole order.
+
+### Fixed
+- `0.8` in a file with decimal commas was read as 8, `1539.70` as 153,970, and `45000,50` in a file with points as 4,500,050.
+- American dates (`03/31/2024`), short years (`31.3.24`) and dates with a time are read; their rows were left out.
+- In Spanish files `M` (mujer) and `H` (hombre) were both read as men; in German files `D` (divers) was read as a woman.
 
 ## [1.2.0] - 2026-12-21
 
