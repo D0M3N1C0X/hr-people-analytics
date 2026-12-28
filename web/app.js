@@ -53,8 +53,7 @@ A.once = (key, make) => { if (!memo.has(key)) memo.set(key, make()); return memo
 A.read = () => A.once("read", () => {
   const { file, map, written } = A.S, rows = [], errors = [];
   if (!file || E.FIELDS.some((f) => f.required && !map[f.key])) return { rows, errors };
-  applyMapping(file.rows, map).forEach((raw, i) => {
-    const { row, error } = E.canonicalRow(raw, file.decimalComma);
+  E.canonicalRows(applyMapping(file.rows, map), file.decimalComma).forEach(({ row, error }, i) => {
     if (error) { errors.push({ line: file.lines?.[i] ?? i + 2, field: error[0], value: error[1] }); return; }
     if (row.salary != null) {
       const part = written.paid && row.fte ? row.fte : 1;
@@ -66,7 +65,7 @@ A.read = () => A.once("read", () => {
   return { rows, errors };
 });
 A.rows = () => A.read().rows;
-A.end = () => E.parseDate(`${A.S.end}-01`);
+A.end = () => E.dayOf(`${A.S.end}-01`);
 A.window = () => A.once("window", () => E.window(A.end()));
 A.result = () => A.once("result", () => E.analyse(A.rows(), A.end()));
 A.model = () => A.once("model", () => { const { start, end } = A.window(); return E.fit(A.rows(), start, end, end); });

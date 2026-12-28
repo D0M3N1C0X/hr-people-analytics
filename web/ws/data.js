@@ -1,8 +1,9 @@
 // Section 1: the file, its columns, how pay is written, the period, and what the check found.
 import { matchColumns, normalise, readTable } from "../design/table.js";
+import { dates } from "../design/values.js";
 import { view } from "../shelf/shelf.js";
 import { shelfStrip } from "../shelf/strip.js";
-import { FIELDS, SMALL_GROUP, iso, isVoluntary, parseDate } from "../engine.js";
+import { FIELDS, SMALL_GROUP, isVoluntary } from "../engine.js";
 
 const PERSONAL = /^(nome|cognome|nominativo|dipendente|name|surname|first_name|last_name|full_name|employee_name|nome_e_cognome|cognome_e_nome|email|e_mail|indirizzo_email|email_address|mail|telefono|cellulare|phone|imie|nazwisko|vorname|nachname|nombre|apellidos?|codice_fiscale|pesel|iban|data_di_nascita|date_of_birth)$/;
 const SHELF = { employee_id: "id", hire_date: "hire", exit_date: "exit", department: "department", country: "country", level: "level", gender: "gender", base_salary: "salary", bonus: "variable", fte: "fte" };
@@ -11,16 +12,14 @@ let A, strip;
 
 // The twelve months end with the last month the file has a hire or a leaver in, never after today.
 function guessEnd(rows, map) {
-  const now = parseDate(A.today());
-  let last = 0;
-  for (const r of rows) for (const k of ["hire", "exit"]) { const d = map[k] ? parseDate(r[map[k]]) : null; if (d && d <= now && d > last) last = d; }
-  return iso(last || now).slice(0, 7);
+  const now = A.today(), found = ["hire", "exit"].filter((k) => map[k]).flatMap((k) => { const cells = rows.map((r) => r[map[k]]); return cells.map(dates(cells)); });
+  return found.reduce((last, d) => (d && d <= now && d > last ? d : last), "").slice(0, 7) || now.slice(0, 7);
 }
 // Columns that name a person are dropped here, before anything is kept or saved.
 function put(name, table) {
   const S = A.S, dropped = table.headers.filter((h) => PERSONAL.test(normalise(h))), headers = table.headers.filter((h) => !dropped.includes(h));
   S.file = { name, headers, dropped, decimalComma: table.decimalComma, lines: table.lines, rows: table.rows.map((r) => Object.fromEntries(headers.map((h) => [h, r[h]]))) };
-  S.map = matchColumns(headers, FIELDS).mapping;
+  S.map = matchColumns(headers, FIELDS, undefined, { loose: true }).mapping;
   S.end = guessEnd(S.file.rows, S.map);
   settle();
 }
@@ -37,7 +36,7 @@ function settle() {
 }
 async function load(file, quiet) {
   try {
-    const table = await readTable(file, { fields: FIELDS });
+    const table = await readTable(file, { fields: FIELDS, loose: true });
     if (!table.rows.length) throw new Error(A.t("eEmpty"));
     if (!quiet) A.reset();
     put(file.name, table);

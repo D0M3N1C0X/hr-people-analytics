@@ -2,8 +2,10 @@
 // recomputes every Python case and fails at the first difference). Runs in the page; nothing is sent anywhere.
 //
 //   FIELDS                    the columns the tool reads, with the names it recognises them by
-//   canonicalRow(raw, comma)  one mapped row of the user's file -> the tool's own record, or an error
+//   canonicalRows(rows, comma)  the mapped rows of the user's file -> the tool's own records, or errors
 //   analyse, cross, payGroups, outlook, backtest       what the sections show; no result describes one person
+
+import { dates, genders, numbers } from "./design/values.js";
 
 export const MONTH = 30.4375;
 export const SMALL_GROUP = 5;
@@ -36,32 +38,7 @@ const ymd = (n) => { const d = new Date(n * DAY); return [d.getUTCFullYear(), d.
 export const iso = (n) => ymd(n).map((v, i) => String(v).padStart(i ? 2 : 4, "0")).join("-");
 const monthEnd = (y, m) => day(y, m + 1, 1) - 1;          // Date.UTC rolls month 13 over to January
 
-export function parseDate(v) {
-  if (v === null || v === undefined) return null;
-  if (typeof v === "number" && isFinite(v)) return v > 20000 && v < 80000 ? Math.round(v) - 25569 : null; // Excel serial
-  const s = String(v).trim();
-  if (!s) return null;
-  let m = s.match(/^(\d{4})-(\d{1,2})-(\d{1,2})/);
-  if (m) return valid(+m[1], +m[2], +m[3]);
-  m = s.match(/^(\d{1,2})[./-](\d{1,2})[./-](\d{4})$/);           // European order: day first
-  if (m) return valid(+m[3], +m[2], +m[1]);
-  if (/^\d{5}(\.\d+)?$/.test(s)) return parseDate(Number(s));
-  return undefined;                                               // present but unreadable
-}
-const valid = (y, mo, d) => {
-  const n = day(y, mo, d), [yy, mm, dd] = ymd(n);
-  return yy === y && mm === mo && dd === d ? n : undefined;
-};
-
-export function parseNumber(v, comma) {
-  if (v === null || v === undefined || v === "") return null;
-  if (typeof v === "number") return isFinite(v) ? v : null;
-  let s = String(v).trim().replace(/[\s€$£%]|EUR|PLN|zł/gi, "");
-  if (!s) return null;
-  s = comma ? s.replace(/\./g, "").replace(",", ".") : s.replace(/,/g, "");
-  const n = Number(s);
-  return isFinite(n) ? n : undefined;
-}
+export const dayOf = (text) => Math.round(Date.parse(text) / DAY);               // "2026-03-01" -> its day
 
 const has = (re) => (v) => re.test(String(v ?? "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase());
 const notVoluntary = has(/involunt|non.?volont|niedobrowol|unfreiwill|no.?voluntari|^no$|^0$/);
@@ -70,29 +47,29 @@ export const isVoluntary = (v) => !notVoluntary(v) && saysVoluntary(v);
 const openEnded = has(/indeterminat|unbefrist|nieokreslon|indefinid|permanent|^cdi/);
 export const isFixed = (v) => !openEnded(v) && has(/fixed|temporar|determinat|befrist|okreslon|temporal|^cdd|^ftc/)(v);
 export const isOnsite = has(/on.?site|office|presenza|ufficio|in sede|stacjonar|vor ort|buro|presencial/);
-export function gender(v) {
-  const s = String(v ?? "").normalize("NFD").replace(/[̀-ͯ]/g, "").trim().toLowerCase();
-  if (/^(f|female|woman|women|donna|femmina|d|k|kobieta|w|frau|weiblich|mujer|femenino)$/.test(s)) return "F";
-  if (/^(m|male|man|men|uomo|maschio|u|mezczyzna|mann|mannlich|hombre|masculino|h)$/.test(s)) return "M";
-  return null;
-}
 
-// raw: one row with the tool's keys (after the column mapping). Returns { row } or { error: [field, value] }.
-export function canonicalRow(raw, comma = false) {
+// rows: the user's rows with the tool's keys (after the column mapping), all of them, because a column is read as a
+// whole (design/values.js). Returns for each { row } or { error: [field, value] }.
+const FIGURES = ["salary", "band_mid", "compa", "msp", "fte", "variable", "commission"];
+export function canonicalRows(rows, comma = false) {
+  const column = (k) => rows.map((r) => r[k]), sex = genders(column("gender"));
+  const read = Object.fromEntries([...["hire", "exit"].map((k) => [k, dates(column(k))]), ...FIGURES.map((k) => [k, numbers(column(k), comma)])]);
+  return rows.map((raw) => canonicalRow(raw, read, sex));
+}
+function canonicalRow(raw, read, sex) {
   const id = String(raw.id ?? "").trim();
   if (!id) return { error: ["id", raw.id] };
-  const hire = parseDate(raw.hire);
-  if (hire == null) return { error: ["hire", raw.hire] };
-  const exit = parseDate(raw.exit);
-  if (exit === undefined) return { error: ["exit", raw.exit] };
-  const dept = String(raw.department ?? "").trim();
+  const start = read.hire(raw.hire), stop = read.exit(raw.exit);
+  if (!start) return { error: ["hire", raw.hire] };
+  if (stop === undefined) return { error: ["exit", raw.exit] };
+  const hire = dayOf(start), exit = stop && dayOf(stop), dept = String(raw.department ?? "").trim();
   if (!dept) return { error: ["department", raw.department] };
   const row = { id, hire, exit, department: dept,
     voluntary: exit != null && ("exit_type" in raw ? isVoluntary(raw.exit_type) : true) };
   for (const k of ["country", "level"]) if (k in raw) row[k] = String(raw[k] ?? "").trim() || null;
-  for (const k of ["salary", "band_mid", "compa", "msp", "fte", "variable", "commission"]) {
+  for (const k of FIGURES) {
     if (!(k in raw)) continue;
-    const n = parseNumber(raw[k], comma);
+    const n = read[k](raw[k]);
     if (n === undefined) return { error: [k, raw[k]] };
     row[k] = n;
   }
@@ -107,7 +84,7 @@ export function canonicalRow(raw, comma = false) {
   if ("msp" in raw && row.msp != null) row.msp = Math.round(row.msp);
   if ("contract" in raw) row.contract = String(raw.contract ?? "").trim() ? (isFixed(raw.contract) ? "fixed" : "permanent") : null;
   if ("work_model" in raw) row.work_model = String(raw.work_model ?? "").trim() ? (isOnsite(raw.work_model) ? "onsite" : "other") : null;
-  if ("gender" in raw) row.gender = gender(raw.gender);
+  if ("gender" in raw) row.gender = sex(raw.gender) ?? null;
   return { row };
 }
 
