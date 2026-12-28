@@ -34,6 +34,8 @@ test("the summary gives the figures the tool shows for the same list", async ({ 
   await expect(cards.nth(0)).toContainText(`${n(x.exits)} resignations`);
   await expect(cards.nth(2)).toContainText(pct(x.firstYear, 0));
   await expect(cards.nth(3)).toContainText(n(x.next.expected));
+  const bars = page.locator("#view-overview .split");
+  for (const g of [...x.departments, ...x.countries]) await expect(bars).toContainText(pct(g.rate, 1));
   expect(x.typed).toBe(false);
   expect(errors).toEqual([]);
 });

@@ -2,8 +2,9 @@
 // (https://d0m3n1c0x.github.io/staff/). The tool reads a file and the kept list with the functions below, so the figures
 // here are the ones it shows when it opens the same list. No page and no text.
 //
-//   summary(list) -> { start, end, headcount, exits, rate, typed, firstYear, departments, next, leftOut }
+//   summary(list) -> { start, end, headcount, exits, rate, typed, firstYear, departments, countries, next, leftOut }
 //   list: as shelf.open() returns it. typed: the list tells resignations from other exits; otherwise every exit counts.
+//   departments, countries: { name, headcount, exits, rate }, without the groups too small to show.
 //   next: the resignations to expect in twelve months { expected, lo, hi }, null when too few people left to say.
 import { applyMapping, matchColumns, normalise } from "./design/table.js";
 import { dates } from "./design/values.js";
@@ -50,11 +51,13 @@ export function read(file, map, written) {
   return { rows, errors };
 }
 
+const groups = (xs) => xs.filter((d) => d.avg_headcount >= SMALL_GROUP).map((d) => ({ name: d.name, headcount: d.avg_headcount, exits: d.voluntary, rate: d.rate }));
+
 export async function summary(list, { now = new Date().toISOString().slice(0, 10) } = {}) {
   const x = fromList(list, now);
   if (!x) throw new Error("no hire or leaving dates");
   const { rows, errors } = read(x.file, x.map, x.written), end = dayOf(`${x.end}-01`), r = analyse(rows, end), f = outlook(rows, end);
   return { start: r.start, end: r.end, headcount: r.avg_headcount, exits: r.voluntary, rate: r.voluntary_rate, typed: Boolean(x.map.exit_type), firstYear: r.survival?.["12"] ?? null,
-    departments: r.departments.filter((d) => d.avg_headcount >= SMALL_GROUP).map(({ name, voluntary, rate }) => ({ name, exits: voluntary, rate })),
+    departments: groups(r.departments), countries: groups(r.countries),
     next: f && { expected: f.expected, lo: f.lo, hi: f.hi }, leftOut: errors.length };
 }
