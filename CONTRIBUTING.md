@@ -21,6 +21,9 @@ python3 src/run_all.py                       # rebuild every output, no dependen
 python3 src/run_sql.py                       # the SQL layer
 python3 -m unittest discover -s tests        # the test suite
 node tests/js/check_engine.mjs               # the browser tool gives Python's answers
+node tests/js/check_table.mjs                # the browser tool reads files as Excel saves them
+npm ci && npx playwright install chromium    # only for the browser tests
+python3 tools/build_site.py && npm run test:e2e
 pip install ruff==0.16.10 && ruff check .    # style
 pip install -r tools/requirements.txt
 python tools/build_workbook.py               # the Excel workbook, only if a figure in it moved

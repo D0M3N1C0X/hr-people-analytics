@@ -10,7 +10,9 @@ on:
     paths:
       - reports/**
       - web/**
-      - data/employees.csv
+      - data/tool_sample.csv
+      - deliverables/brief.*
+      - tools/build_site.py
       - .github/workflows/pages.yml
       - site-assets/**
   workflow_dispatch:
@@ -31,27 +33,8 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - name: Assemble the site from the committed report
-        run: |
-          mkdir -p site
-          cp reports/findings.html site/index.html
-          cp -r reports site/reports
-          cp deliverables/brief.pdf deliverables/brief.html site/
-          mkdir -p site/tool
-          cp -R web/* site/tool/
-          cp data/employees.csv site/tool/sample_employees.csv
-
-      - name: Add the link preview
-        run: |
-          cp site-assets/og.png site/og.png
-          python3 - <<'PY'
-          from pathlib import Path
-          page = Path("site/index.html")
-          html = page.read_text(encoding="utf-8")
-          assert html.count("<head>") == 1, "expected one <head> tag"
-          meta = Path("site-assets/og-meta.html").read_text(encoding="utf-8")
-          page.write_text(html.replace("<head>", "<head>\n" + meta, 1), encoding="utf-8")
-          PY
+      - name: Assemble the site from the committed report and the tool
+        run: python3 tools/build_site.py
 
       - name: Check every link inside the site
         run: python3 tools/check_site.py site

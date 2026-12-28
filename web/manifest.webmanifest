@@ -1,0 +1,11 @@
+{
+  "name": "Retention check",
+  "short_name": "Retention check",
+  "description": "Who leaves, from where, what goes with it and what next year could look like, from a company's own staff file, without uploading it.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f5fa",
+  "theme_color": "#2440c8",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
