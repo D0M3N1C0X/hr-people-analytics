@@ -1,7 +1,7 @@
 // Keeps a copy of the page's own files so the tool opens without a connection. The network always comes first, so a new
 // version is never hidden by an old copy. It only sees this folder's files: what the person loads never passes here.
 const CACHE = "retention-check-tool", SCOPE = new URL(self.registration.scope);
-const FILES = ["./", "index.html", "app.css", "app.js", "engine.js", "text.js", "charts.js", "docx.js", "workfile.js",
+const FILES = ["./", "index.html", "app.css", "app.js", "engine.js", "summary.js", "text.js", "charts.js", "docx.js", "workfile.js",
   "ws/data.js", "ws/overview.js", "ws/cross.js", "ws/signs.js", "ws/pay.js", "ws/scenarios.js", "ws/documents.js",
   "shelf/peek.js", "shelf/shelf.js", "shelf/strip.js", "shelf/shelf.css", "design/strumenti.css", "design/i18n.js", "design/table.js", "design/values.js", "design/docx.js", "design/workfile.js", "design/xlsx.js",
   "sample_employees.csv", "template_employees.csv",
