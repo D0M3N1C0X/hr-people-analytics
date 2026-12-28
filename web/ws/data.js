@@ -1,26 +1,14 @@
 // Section 1: the file, its columns, how pay is written, the period, and what the check found.
-import { matchColumns, normalise, readTable } from "../design/table.js";
-import { dates } from "../design/values.js";
-import { view } from "../shelf/shelf.js";
+import { readTable } from "../design/table.js";
 import { shelfStrip } from "../shelf/strip.js";
 import { FIELDS, SMALL_GROUP, isVoluntary } from "../engine.js";
+import { SHELF, fromList, take } from "../summary.js";
 
-const PERSONAL = /^(nome|cognome|nominativo|dipendente|name|surname|first_name|last_name|full_name|employee_name|nome_e_cognome|cognome_e_nome|email|e_mail|indirizzo_email|email_address|mail|telefono|cellulare|phone|imie|nazwisko|vorname|nachname|nombre|apellidos?|codice_fiscale|pesel|iban|data_di_nascita|date_of_birth)$/;
-const SHELF = { employee_id: "id", hire_date: "hire", exit_date: "exit", department: "department", country: "country", level: "level", gender: "gender", base_salary: "salary", bonus: "variable", fte: "fte" };
 const $ = (id) => document.getElementById(id);
 let A, strip;
 
-// The twelve months end with the last month the file has a hire or a leaver in, never after today.
-function guessEnd(rows, map) {
-  const now = A.today(), found = ["hire", "exit"].filter((k) => map[k]).flatMap((k) => { const cells = rows.map((r) => r[map[k]]); return cells.map(dates(cells)); });
-  return found.reduce((last, d) => (d && d <= now && d > last ? d : last), "").slice(0, 7) || now.slice(0, 7);
-}
-// Columns that name a person are dropped here, before anything is kept or saved.
 function put(name, table) {
-  const S = A.S, dropped = table.headers.filter((h) => PERSONAL.test(normalise(h))), headers = table.headers.filter((h) => !dropped.includes(h));
-  S.file = { name, headers, dropped, decimalComma: table.decimalComma, lines: table.lines, rows: table.rows.map((r) => Object.fromEntries(headers.map((h) => [h, r[h]]))) };
-  S.map = matchColumns(headers, FIELDS, undefined, { loose: true }).mapping;
-  S.end = guessEnd(S.file.rows, S.map);
+  Object.assign(A.S, take(name, table, A.today()));
   settle();
 }
 // Choices that the new file cannot answer go back to one it can.
@@ -67,16 +55,11 @@ function shelf() {
       return { table: file, name: file.name, company, sample: isSample, extra, mapping: Object.fromEntries(used.filter(([k]) => back[k]).map(([k, h]) => [back[k], h])), answers: { multiplier: written.times, paid: written.paid, ...(end ? { snapshot: lastDay(end) } : {}) } };
     },
     use: (list) => {
-      const v = view(list, { gone: true, euro: true }), m = Object.fromEntries(Object.entries(v.mapping).filter(([k]) => SHELF[k]).map(([k, h]) => [SHELF[k], h]));
-      if (!m.hire || !m.exit) { A.fail(A.t("shelfShort")); return false; }
+      const x = fromList(list, A.today());
+      if (!x) { A.fail(A.t("shelfShort")); return false; }
       A.reset();
-      put(v.name, v.table);
-      const taken = new Set(Object.values(m));
-      A.S.map = { ...Object.fromEntries(Object.entries(A.S.map).filter(([k, h]) => !Object.values(SHELF).includes(k) && !taken.has(h))), ...m };
-      A.S.fromShelf = true;
-      A.S.written = { times: v.answers.multiplier || 1, paid: Boolean(v.answers.paid) };
-      if (v.answers.snapshot) A.S.end = v.answers.snapshot.slice(0, 7);
-      if (v.company) $("company").value = A.S.company = v.company;
+      Object.assign(A.S, { file: x.file, map: x.map, end: x.end, written: x.written, fromShelf: true });
+      if (x.company) $("company").value = A.S.company = x.company;
       settle();
       A.fail(""); A.render();
     } });

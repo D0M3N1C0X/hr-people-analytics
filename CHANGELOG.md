@@ -5,6 +5,8 @@ All notable changes to this project. Dates are when the change reached `main`.
 ## [Unreleased]
 
 ### Added
+- **The company at a glance** on [the shared staff list's page](https://d0m3n1c0x.github.io/staff/) takes its turnover from this tool:
+  `web/summary.js` reads the list and sets the defaults for both, and a browser test checks that the two say the same.
 - **The next twelve months, in the browser tool**: the resignations to expect, with an 80% range, by department and
   country, and what changes if the job market moves or the company acts on pay below band, promotions, fixed terms,
   first-year onboarding or on-site work. Each action has its cost and the replacement cost at which it pays for itself.

@@ -1,8 +1,9 @@
 // The page: what the person loaded and decided, kept in one object, and the seven sections that show it. The arithmetic is
 // in engine.js, checked against its Python twin. Nothing here talks to a server, and no section names a person.
 import { createI18n } from "./design/i18n.js";
-import { applyMapping, download } from "./design/table.js";
+import { download } from "./design/table.js";
 import * as E from "./engine.js";
+import { read } from "./summary.js";
 import { TEXT } from "./text.js";
 import * as wf from "./workfile.js";
 import * as data from "./ws/data.js";
@@ -50,20 +51,7 @@ A.empty = (text) => `<div class="s-card empty"><p>${esc(text)}</p><button type="
 let memo = new Map();
 A.once = (key, make) => { if (!memo.has(key)) memo.set(key, make()); return memo.get(key); };
 // The file as the engine reads it: { rows, errors }. Base pay becomes yearly full-time pay here, once.
-A.read = () => A.once("read", () => {
-  const { file, map, written } = A.S, rows = [], errors = [];
-  if (!file || E.FIELDS.some((f) => f.required && !map[f.key])) return { rows, errors };
-  E.canonicalRows(applyMapping(file.rows, map), file.decimalComma).forEach(({ row, error }, i) => {
-    if (error) { errors.push({ line: file.lines?.[i] ?? i + 2, field: error[0], value: error[1] }); return; }
-    if (row.salary != null) {
-      const part = written.paid && row.fte ? row.fte : 1;
-      row.salary = row.salary * written.times / part;
-      if (part !== 1 && row.compa != null && !map.compa) row.compa /= part;             // the band is for full time
-    }
-    rows.push(row);
-  });
-  return { rows, errors };
-});
+A.read = () => A.once("read", () => read(A.S.file, A.S.map, A.S.written));
 A.rows = () => A.read().rows;
 A.end = () => E.dayOf(`${A.S.end}-01`);
 A.window = () => A.once("window", () => E.window(A.end()));
