@@ -28,6 +28,7 @@ test("the kept list fills the columns, the period and how pay is written", async
   await expect(page.locator("#found")).not.toContainText("zloty");              // already turned into euro
   await page.locator("#to-results").click();
   await expect(page.locator("#view-overview .s-kpi").first()).toContainText("20 resignations");
+  await expect(page.locator("#view-overview [data-untyped]")).toContainText("every exit counts as a resignation"); // no such column in a staff list
 });
 
 test("a kept list without dates cannot give turnover, and the page says so", async ({ page }) => {

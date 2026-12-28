@@ -11,7 +11,7 @@ let open = false;
 const DOCX = "application/vnd.openxmlformats-officedocument.wordprocessingml.document", XLSX = "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet";
 export function note(A) {
   const { t, S } = A, r = A.result(), f = A.outlook(), d = r.drivers, p = overall(A), big = (x) => x.avg_headcount >= A.E.SMALL_GROUP;
-  const out = [{ h1: t("nTitle") }, { small: [S.company && `${S.company}.`, t("nDraft", { d: A.date(A.today()) }), t("ovSub", { a: A.date(r.start), b: A.date(r.end) })].filter(Boolean).join(" ") }, { h2: t("ovTitle") }, { p: `**${lead(A)}**` }];
+  const out = [{ h1: t("nTitle") }, { small: [S.company && `${S.company}.`, t("nDraft", { d: A.date(A.today()) }), t("ovSub", { a: A.date(r.start), b: A.date(r.end) })].filter(Boolean).join(" ") }, { h2: t("ovTitle") }, { p: `**${lead(A)}**` }, ...(S.map.exit_type ? [] : [{ p: t("k_notype") }])];
   for (const [key, dim] of [["departments", "department"], ["countries", "country"]]) if (r[key].filter(big).length > 1) out.push({ table: [[t(`d_${dim}`), t("avgHead"), t("resigned"), t("kVol")], ...r[key].filter(big).map((x) => [A.group(dim, x.name), A.n(x.avg_headcount), A.n(x.voluntary), A.pct(x.rate, 1)])] });
   if (r.survival) out.push({ p: t("nStay", { a: A.pct(r.survival["12"]), b: A.pct(r.survival["24"]), c: A.pct(r.survival["36"]) }) });
   if (A.dims().length > 1) out.push({ h2: t("crTitle") }, { p: crossSays(A) });

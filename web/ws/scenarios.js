@@ -1,6 +1,7 @@
 // Section 6: the resignations to expect in the next twelve months, and what up to three plans would change. The results are
 // drawn apart from the fields, so a field keeps the cursor while its figures change.
 import { ranges } from "../charts.js";
+import { untyped } from "./overview.js";
 
 const OWN = { below_band: ["target", "scTarget", 0.01], no_promotion: ["raise", "scRaise", 0.01], fixed_term: ["each", "scEach", 1], first_year: ["each", "scEach", 1], onsite: ["each", "scEach", 1] };
 let detail = "department";
@@ -51,7 +52,7 @@ export function render(A) {
     <div class="s-field"><label for="k-${i}">${esc(t("scMarket"))}</label><select id="k-${i}" data-f="market">${A.options([0.75, 0.9, 1, 1.1, 1.25, 1.5].map((m) => [m, m === 1 ? t("mkSame") : t(m > 1 ? "mkEasier" : "mkHarder", { x: A.pct(Math.abs(m - 1)) })]), s.market)}</select></div>
     ${["department", "country"].filter((d) => A.values(d).length > 1).map((d) => `<div class="s-field"><label for="${d}-${i}">${esc(t(`for_${d}`))}</label><select id="${d}-${i}" data-f="${d}">${A.options([["", t(d === "country" ? "allCountries" : "allDepts")], ...A.values(d).map((v) => [v, A.group(d, v)])], s[d])}</select></div>`).join("")}
     <h3>${esc(t("scDo"))}</h3>${used.length ? used.map((k) => lever(s, i, k)).join("") : `<p class="note">${esc(t("scNoSigns"))}</p>`}</fieldset>`;
-  $("view-scenarios").innerHTML = `${head}<p class="view-sub">${esc(t("scSub"))}</p>
+  $("view-scenarios").innerHTML = `${head}<p class="view-sub">${esc(t("scSub"))}</p>${untyped(A)}
   ${A.kpis([[t("kNext"), A.n(f.expected), t("kNextSub", { r: A.range(f) }), true], [t("kNow"), A.n(f.people), t("kNowSub", { d: A.date(A.result().end) })], [t("kOther"), f.other_exits === null ? "–" : A.n(f.other_exits), t("kOtherSub")], [t("kBack"), back ? A.n(back.happened) : "–", back ? t("kBackSub", { x: A.n(back.expected), r: A.range(back) }) : t("kBackNone")]])}
   <div class="s-card"><h2>${esc(t("asTitle"))}</h2><p class="s-sub">${esc(t("asSub"))}</p><div class="s-fields by-three">
     ${[["cause", "asCause", "asCauseH", 100], ["replacement", "asRepl", "asReplH", 300], ["oncost", "asOn", "asOnH", 100]].map(([k, l, h, max]) => `<div class="s-field"><label for="c-${k}">${esc(t(l))}</label>${number(`c-${k}`, `data-cost="${k}"`, Math.round(c[k] * 1000) / 10, 5, max, "%", t(l))}<small>${esc(t(h))}</small></div>`).join("")}</div></div>
