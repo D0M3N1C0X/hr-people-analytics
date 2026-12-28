@@ -160,7 +160,22 @@ Python is the reference. The Excel workbook recomputes the headline figures with
 Python in CI after LibreOffice recalculates it; the browser tool's engine is recomputed in Node and compared with
 Python. A number that differs between the tool an HR team uses and the report it reads is a number nobody trusts.
 
-## 13. What changes on real data
+## 13. The browser tool's own calculations ([src/tool_reference.py](../src/tool_reference.py))
+
+| Choice | Why | Alternative rejected |
+|---|---|---|
+| A logistic model with a normal prior of standard deviation 1 on every log odds ratio but the intercept | A company file may have thirty leavers: without a prior, a department nobody left gives an infinite estimate | Dropping small departments: the reader's own is often one of them |
+| One forecast range made of two parts: the model's uncertainty and the chance in who leaves | Either alone is too narrow | A single number |
+| The share of each link that is cause is an input, half by default | No HR file can tell it. The user sees the assumption and moves it | Reading odds ratios as effects |
+| Break-even replacement cost next to the saving | As in section 9: finance has its own replacement cost | A return figure alone |
+| Two characteristics at a time against the pattern that keeps both sets of totals (iterative proportional fitting), exact Poisson test, Holm correction | A department and a country can each run high without their combination being special | Colouring the highest cells |
+| Cells under five hidden, and a second one when the first could be worked out from the totals | One hidden cell in a row is a subtraction away | Hiding only the small ones |
+| Pay gap on base, variable and total pay, and inside groups of comparable work | The Directive asks for the variable part, and the widest gaps are often there | Base pay only |
+
+**Limit.** The forecast repeats the year it was built on: it does not know next year's job market, which is why the market
+is a lever. With two years of leavers in the file, the tool also shows what its forecast would have said a year ago.
+
+## 14. What changes on real data
 
 | Here | On a real HRIS |
 |---|---|

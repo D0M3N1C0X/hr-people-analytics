@@ -59,6 +59,31 @@ jobs:
           name: people-analytics-report
           path: reports/
 
+  tool:
+    # The browser tool as a person uses it, on the site as it is published.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: python3 tools/build_site.py
+      - run: python3 tools/check_site.py site
+      - run: npm run test:e2e
+      - uses: actions/upload-artifact@v7
+        if: failure()
+        with:
+          name: playwright-test-results
+          path: test-results/
+          if-no-files-found: ignore
+          retention-days: 7
+
   workbook:
     # The Excel twin: rebuilt from the data, compared with the committed file, recalculated by LibreOffice,
     # and every figure on its Reconciliation sheet checked against the Python pipeline.

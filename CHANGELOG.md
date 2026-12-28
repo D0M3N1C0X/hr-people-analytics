@@ -4,6 +4,26 @@ All notable changes to this project. Dates are when the change reached `main`.
 
 ## [Unreleased]
 
+### Added
+- **The next twelve months, in the browser tool**: the resignations to expect, with an 80% range, by department and
+  country, and what changes if the job market moves or the company acts on pay below band, promotions, fixed terms,
+  first-year onboarding or on-site work. Each action has its cost and the replacement cost at which it pays for itself.
+  How much of a link is cause is the user's assumption, half by default.
+- **Two at a time**: turnover by any two characteristics, against what each explains on its own, with an exact test,
+  a correction for the number of cells and small cells hidden so that they cannot be worked out from the totals.
+- **Country and variable pay**: country enters every reading; the pay gap is shown on base, variable and total pay,
+  and inside each group of comparable work.
+- **The tool in seven sections**, in English and Italian, with a Word note, an Excel workbook, an encrypted working
+  file, offline use and the staff list shared with the other HR tools.
+- **The forecast, tested** (`src/analysis_outlook.py`, report section 1): the tool's model against the
+  generator's own next year. The generator's figure is outside the 80% range in 1 of 10 groups.
+- `data/tool_sample.csv`, the tool's sample file: `employees.csv` with bonus and commission from the payroll extract.
+
+### Changed
+- The tool's odds ratios come from one regularised logistic model with department and country, so they differ slightly
+  from the ones it showed before. The report's figures do not move.
+- Python and JavaScript are now compared on 14,334 values in 31 datasets (was 1,530).
+
 ### Fixed
 - **The browser tool reads files as Excel saves them**: a CSV in Excel's own encoding kept its accents broken, and a tab-separated
   "Unicode text" file, a title above the columns or a workbook whose first sheet is a cover note stopped the page.

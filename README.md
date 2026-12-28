@@ -79,7 +79,7 @@ equal-value pay ranges and the workforce cost model in this portfolio.
 | Retention as a workforce-planning curve: how many of a hundred hires are still here after one, two, three years | Survival analysis from scratch: Kaplan-Meier with delayed entry, log-rank, Cox with Breslow ties, a time-varying effect | Cox fitted in one backward pass over the risk sets, tested against the log-rank identity |
 | What a risk score may and may not be used for, written as the AI Act's instructions for use | Out-of-time validation: AUC with intervals, capture, calibration, a checklist baseline and the data's own ceiling | The ceiling rebuilt from the generator in memory, so the benchmark cannot drift from the data |
 | The core figures as an Excel workbook an HR team can audit cell by cell | Turnover, warning signs and the Article 9 and 10 pay figures as live formulas | 121 figures reconciled with Python through [excel-twin](https://github.com/D0M3N1C0X/excel-twin), recalculated by LibreOffice in CI |
-| A tool an HR team can run on its own export: teams, never lists of names | The same definitions in JavaScript, checked against Python on 1,530 values in 31 datasets | Runs in the browser on the user's file, nothing uploaded; English and Italian |
+| A tool an HR team can run on its own export: teams, never lists of names | The same definitions in JavaScript, checked against Python on 14,334 values in 31 datasets | Runs in the browser on the user's file, nothing uploaded; English and Italian |
 | Fairness by sex, age, country and working time, and what an audit cannot see | Calibration by group with the gap in standard errors; catch and false-flag rates at one cut | The model card is generated from the same code, so it cannot quote a stale number |
 
 ---
@@ -87,16 +87,25 @@ equal-value pay ranges and the workforce cost model in this portfolio.
 ## Try it on your own file
 
 **[The retention check](https://d0m3n1c0x.github.io/hr-people-analytics/tool/)** runs the same analysis on
-any HRIS export, in the browser: one row per employee with hire date, leaving date and department is
-enough, and pay, contract and promotion columns add the rest. It gives turnover by department, how
-many hires are still there after one, two and three years (with delayed entry, as above), what goes
-with resigning, warning signs team by team, and the pay gap, and exports them to Excel. Columns are
-matched by name in English, Italian, Polish, German and Spanish.
+any HRIS export, in the browser, in English and Italian. Hire date, leaving date and department are enough to
+start; country, contract, promotion, base pay and variable pay each open more of it.
 
-What it does not do is by design: it never lists people, it hides teams under five, and it reads no
-engagement scores. The file stays on the computer. Its engine, [`web/engine.js`](web/engine.js), is
-checked on every change against [`src/tool_reference.py`](src/tool_reference.py) on this repository's
-data and 30 random files, 1,530 values in all.
+| Section | What it answers |
+|---|---|
+| Overview | Turnover by department and country, and how many hires are still there after one, two and three years (delayed entry, as above) |
+| Two at a time | Turnover by any two of department, country, level, contract, work model, sex and tenure: which combinations lose more people than the two explain on their own |
+| Signs | What goes with resigning, and where the signs pile up |
+| Pay gap | Women and men on base, variable and total pay, overall and inside each group of comparable work |
+| Next 12 months | The resignations to expect, with a range, and what changes if the job market moves or the company acts on pay, promotion, contracts, onboarding or remote work; what it costs and when it pays for itself |
+| Documents | A Word note, an Excel workbook and an encrypted working file to pick up again next quarter |
+
+What it does not do is by design: it never lists or scores a person, it hides groups under five, and it reads no
+engagement scores. The file stays on the computer, and the page works offline. How much of a link is cause is the
+user's assumption, on screen, not a claim of the tool.
+
+Its engine, [`web/engine.js`](web/engine.js), is checked on every change against
+[`src/tool_reference.py`](src/tool_reference.py): 14,334 values in 31 datasets. The forecast is tested
+[in the report](reports/findings.md) against a thousand simulated years of the organisation that generated the data.
 
 ## The workbook
 
@@ -123,7 +132,7 @@ python3 src/run_all.py
 ```
 
 That regenerates the data, rebuilds the SQLite warehouse, runs the four analyses and the
-out-of-time test, the fairness audit and the survival analysis, writes 20 charts and assembles [`reports/findings.md`](reports/findings.md) plus a self-contained
+out-of-time test, the fairness audit and the survival analysis, writes 21 charts and assembles [`reports/findings.md`](reports/findings.md) plus a self-contained
 [`reports/findings.html`](reports/findings.html) with every chart inlined. It takes a few
 seconds and needs **no packages installed** — Python 3.10 or newer and nothing else.
 
@@ -139,6 +148,14 @@ node tests/js/check_engine.mjs
 ```
 
 run the tests, also with no packages installed: the second checks the browser tool against Python.
+
+```bash
+npm ci && npx playwright install chromium
+python3 tools/build_site.py
+npm run test:e2e
+```
+
+builds the site as it is published and uses the tool as a person would, on a computer and on a phone.
 
 ---
 
@@ -158,6 +175,7 @@ run the tests, also with no packages installed: the second checks the browser to
 │   ├── analysis_validation.py    module 1b: the attrition model on quarters it never saw
 │   ├── analysis_fairness.py      module 1c: who the model reads right and who it does not
 │   ├── analysis_survival.py      module 1d: how long people stay, on tenure time
+│   ├── analysis_outlook.py       the tool's 12-month forecast, against the generator's own future
 │   ├── analysis_programme.py     module 4: did a retention programme work? four answers against a planted truth
 │   ├── build_model_card.py       docs/model_card.md, from the same numbers
 │   ├── tool_reference.py         the browser tool's calculations, and the cases it is checked on
@@ -168,11 +186,13 @@ run the tests, also with no packages installed: the second checks the browser to
 └── reports/
     ├── findings.md               the written report
     ├── findings.html             the same report as one shareable file
-    └── figures/                  20 SVG charts
+    └── figures/                  21 SVG charts
 docs/
     └── model_card.md             instructions for use, in the AI Act register's order
-web/                              the retention check: index.html, app.js, engine.js, shared design
+web/                              the retention check: engine.js (calculations), ws/ (one file a section), text.js (EN, IT)
 tests/js/check_engine.mjs         recomputes every Python case in JavaScript
+tests/e2e/                        the tool used as a person would (Playwright)
+tools/build_site.py               assembles the published site
 tools/build_workbook.py           the Excel twin (openpyxl and excel-twin: the only packages, and only here)
 deliverables/people_analytics.xlsx  121 figures as formulas, reconciled with Python
 ```

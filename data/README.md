@@ -100,6 +100,16 @@ Planted: promotion odds by level (15%, 13%, 11%, 8%, 5% at rating 3 and under tw
 point, 1.5 for two years in level, 0.6 for part-time, and **0.70 for women at L3** (the step into management);
 gender plays no part at any other level.
 
+## `tool_sample.csv` - the browser tool's sample file
+
+Written by [`../src/tool_reference.py`](../src/tool_reference.py): the columns of `employees.csv` the tool reads, plus
+`bonus_eur` and `commission_eur` for active employees. It holds no engagement score and no exit reason beyond the type.
+The variable pay comes from `source/payroll_extract.csv`, a copy of the payroll extract of
+[pay-transparency-readiness-kit](https://github.com/D0M3N1C0X/pay-transparency-readiness-kit), pinned by checksum in
+the same file. All of it is invented.
+
+---
+
 ## `org/` - the organisation the portfolio shares
 
 The employees above work for **Velatura**, a fictional group running customer operations and shared services for
