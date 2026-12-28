@@ -29,6 +29,8 @@ test("the kept list fills the columns, the period and how pay is written", async
   await page.locator("#to-results").click();
   await expect(page.locator("#view-overview .s-kpi").first()).toContainText("20 resignations");
   await expect(page.locator("#view-overview [data-untyped]")).toContainText("every exit counts as a resignation"); // no such column in a staff list
+  await page.locator("#line [data-v=scenarios]").click();
+  await expect(page.locator("#view-scenarios .s-kpi").nth(2)).toContainText("already counted as resignations");
 });
 
 test("a kept list without dates cannot give turnover, and the page says so", async ({ page }) => {
